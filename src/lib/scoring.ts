@@ -1,4 +1,5 @@
 import { CATEGORIES, MIN_COMPLETENESS_FOR_RANK } from "../config/weights.js";
+import { COST_BRACKETS, COST_METRIC_PATH, getCostValue } from "./cost.js";
 import { minMaxNormalize, weightedAverage } from "./normalize.js";
 import type { Program } from "./schema.js";
 import type { CategoryScore, MetricScore, RankingsOutput, ScoredProgram } from "./types.js";
@@ -16,6 +17,12 @@ function getByPath(obj: unknown, path: string): number | undefined {
   return undefined;
 }
 
+/** Like getByPath, but costOfAttendance.netPrice falls back to the sticker price (totalCost) when net price isn't sourced for this program — see lib/cost.ts. */
+function resolveRawValue(program: Program, path: string): number | undefined {
+  if (path === COST_METRIC_PATH) return getCostValue(program, "overall").value;
+  return getByPath(program, path);
+}
+
 const TIE_EPSILON = 1e-6;
 
 /**
@@ -29,10 +36,21 @@ export function scorePrograms(programs: Program[]): RankingsOutput {
   for (const category of CATEGORIES) {
     for (const m of category.metrics) {
       const values = programs
-        .map((p) => getByPath(p, m.path))
+        .map((p) => resolveRawValue(p, m.path))
         .filter((v): v is number => v !== undefined);
       rawByPath.set(m.path, values);
     }
+  }
+
+  // Cost-of-attendance needs the same cross-program min/max computed separately for each income
+  // bracket, so the client can re-score that one metric against a different bracket's field without
+  // a server round-trip (see the income-bracket selector in index.astro).
+  const rawByBracket = new Map<string, number[]>();
+  for (const b of COST_BRACKETS) {
+    const values = programs
+      .map((p) => getCostValue(p, b.key).value)
+      .filter((v): v is number => v !== undefined);
+    rawByBracket.set(b.key, values);
   }
 
   const scored: Omit<ScoredProgram, "rank">[] = programs.map((program) => {
@@ -42,7 +60,7 @@ export function scorePrograms(programs: Program[]): RankingsOutput {
     const categories: CategoryScore[] = CATEGORIES.map((category) => {
       const metricScores: MetricScore[] = category.metrics.map((m) => {
         totalMetrics += 1;
-        const rawValue = getByPath(program, m.path) ?? null;
+        const rawValue = resolveRawValue(program, m.path) ?? null;
         if (rawValue !== null) presentMetrics += 1;
 
         const field = rawByPath.get(m.path) ?? [];
@@ -52,7 +70,23 @@ export function scorePrograms(programs: Program[]): RankingsOutput {
           const max = Math.max(...field);
           normalized = minMaxNormalize(rawValue, min, max, m.direction);
         }
-        return { path: m.path, rawValue, normalized };
+
+        if (m.path !== COST_METRIC_PATH) {
+          return { path: m.path, rawValue, normalized };
+        }
+
+        const rawByBracketForRow: Record<string, number | null> = {};
+        const normalizedByBracket: Record<string, number | null> = {};
+        for (const b of COST_BRACKETS) {
+          const bv = getCostValue(program, b.key).value ?? null;
+          rawByBracketForRow[b.key] = bv;
+          const bField = rawByBracket.get(b.key) ?? [];
+          normalizedByBracket[b.key] =
+            bv !== null && bField.length > 0
+              ? minMaxNormalize(bv, Math.min(...bField), Math.max(...bField), m.direction)
+              : null;
+        }
+        return { path: m.path, rawValue, normalized, rawByBracket: rawByBracketForRow, normalizedByBracket };
       });
 
       const score = weightedAverage(

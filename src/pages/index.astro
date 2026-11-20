@@ -1,8 +1,11 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import StudentStories from "../components/StudentStories.astro";
+import StudentStoriesWide from "../components/StudentStoriesWide.astro";
 import rankingsData from "../../data/generated/rankings.json";
 import type { RankingsOutput } from "../lib/types";
 import { CATEGORIES, MIN_COMPLETENESS_FOR_RANK } from "../config/weights";
+import { COST_BRACKETS, COST_METRIC_PATH } from "../lib/cost";
 import { href } from "../lib/url";
 
 const data = rankingsData as RankingsOutput;
@@ -23,6 +26,15 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
   }
   return undefined;
 }
+
+/** The costOfAttendance.netPrice metric score for one row, or undefined if that row has no data for it (shouldn't happen — totalCost is the universal fallback). */
+function costMetricScore(r: RankingsOutput["rankings"][number]) {
+  for (const c of r.categories) {
+    const m = c.metrics.find((mm) => mm.path === COST_METRIC_PATH);
+    if (m) return m;
+  }
+  return undefined;
+}
 ---
 
 <Layout title="Compare">
@@ -40,6 +52,11 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
   </p>
 
   <p class="cta"><a class="btn-outline" href={href("/methodology/")}>How it's scored</a></p>
+
+  <StudentStories />
+
+  <p class="version-label">&#9662; Version 2 (full-width, for comparison)</p>
+  <StudentStoriesWide />
 
   <section class="customize" id="customize">
     <h2><span class="marker">&#9656;</span> Build your shortlist</h2>
@@ -83,6 +100,22 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
                 ))}
               </div>
             )}
+            {c.key === "costOfAttendance" && (
+              <div class="income-bracket-row">
+                <label for="income-bracket">See cost for a household income of</label>
+                <select id="income-bracket">
+                  {COST_BRACKETS.map((b) => (
+                    <option value={b.key}>{b.label}</option>
+                  ))}
+                </select>
+                <p class="income-bracket-hint">
+                  Most students don't pay sticker price. This switches the cost metric to each
+                  program's average net price (after grants/scholarships) for that income bracket,
+                  where available. International programs (no IPEDS data) keep showing sticker price,
+                  marked with *.
+                </p>
+              </div>
+            )}
           </div>
         ))
       }
@@ -113,7 +146,7 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
           <th data-key="academicResearch" class="mobile-hide">Research</th>
           <th data-key="academicQuality" class="mobile-hide">Academic Quality</th>
           <th data-key="admissions" class="mobile-hide">Admissions</th>
-          <th data-key="placement" class="mobile-hide">Placement</th>
+          <th data-key="costOfAttendance" class="mobile-hide">Cost of Attendance</th>
           <th data-key="completeness" class="mobile-hide">Data Completeness</th>
         </tr>
       </thead>
@@ -127,6 +160,12 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
                 metricAttrs[`data-m-${metricKey(m.path)}`] = metricNormalized(r, m.path) ?? "";
               }
             }
+            const costMetric = costMetricScore(r);
+            const isSticker = !r.program.costOfAttendance.netPrice;
+            for (const b of COST_BRACKETS) {
+              metricAttrs[`data-cost-score-${b.key}`] = costMetric?.normalizedByBracket?.[b.key] ?? "";
+              metricAttrs[`data-cost-raw-${b.key}`] = costMetric?.rawByBracket?.[b.key] ?? "";
+            }
             return (
               <tr
                 data-rank={r.rank ?? ""}
@@ -135,8 +174,9 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
                 data-academicresearch={cat("academicResearch") ?? ""}
                 data-academicquality={cat("academicQuality") ?? ""}
                 data-admissions={cat("admissions") ?? ""}
-                data-placement={cat("placement") ?? ""}
+                data-costofattendance={cat("costOfAttendance") ?? ""}
                 data-completeness={r.dataCompleteness}
+                data-cost-is-sticker={isSticker}
                 {...metricAttrs}
               >
                 <td>{r.rank ?? "—"}</td>
@@ -149,7 +189,14 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
                 <td class="mobile-hide" data-col="academicResearch">{cat("academicResearch")?.toFixed(0) ?? "—"}</td>
                 <td class="mobile-hide" data-col="academicQuality">{cat("academicQuality")?.toFixed(0) ?? "—"}</td>
                 <td class="mobile-hide" data-col="admissions">{cat("admissions")?.toFixed(0) ?? "—"}</td>
-                <td class="mobile-hide" data-col="placement">{cat("placement")?.toFixed(0) ?? "—"}</td>
+                <td class="mobile-hide" data-col="costOfAttendance">
+                  <span data-score-text>{cat("costOfAttendance")?.toFixed(0) ?? "—"}</span>
+                  <div class="cost-detail" data-cost-detail>
+                    {costMetric?.rawValue != null
+                      ? `$${costMetric.rawValue.toLocaleString()}${isSticker ? "*" : ""}`
+                      : ""}
+                  </div>
+                </td>
                 <td class="mobile-hide">{Math.round(r.dataCompleteness * 100)}%</td>
               </tr>
             );
@@ -157,6 +204,7 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
         }
       </tbody>
     </table>
+    <p class="cost-footnote">* sticker price shown — net price by income isn't available for this program (outside the US, or not yet researched).</p>
 
     {
       unranked.length > 0 && (
@@ -196,13 +244,17 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
 <script>
   import { weightedAverage } from "../lib/normalize";
   import { CATEGORIES } from "../config/weights";
+  import { COST_BRACKETS, COST_METRIC_PATH } from "../lib/cost";
 
   const metricKey = (path: string) => path.replace(/\./g, "-");
+  const COST_CATEGORY_KEY = "costOfAttendance";
+  const BRACKET_KEYS = COST_BRACKETS.map((b) => b.key);
 
   const table = document.getElementById("rankings-table") as HTMLTableElement;
   const headers = table.querySelectorAll<HTMLTableCellElement>("th[data-key]");
   const tbody = table.querySelector("tbody")!;
   const rows = Array.from(tbody.querySelectorAll<HTMLTableRowElement>("tr"));
+  const incomeSelect = document.getElementById("income-bracket") as HTMLSelectElement;
 
   const columnToAttr: Record<string, string> = {
     rank: "data-rank",
@@ -211,9 +263,20 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
     academicResearch: "data-academicresearch",
     academicQuality: "data-academicquality",
     admissions: "data-admissions",
-    placement: "data-placement",
+    costOfAttendance: "data-costofattendance",
     completeness: "data-completeness",
   };
+
+  let currentBracket = "overall";
+
+  function updateCostDetail(row: HTMLTableRowElement) {
+    const cell = row.querySelector<HTMLElement>("[data-cost-detail]");
+    if (!cell) return;
+    const raw = row.getAttribute(`data-cost-raw-${currentBracket}`);
+    const isSticker = row.getAttribute("data-cost-is-sticker") === "true";
+    const value = raw === null || raw === "" ? null : Number(raw);
+    cell.textContent = value === null ? "" : `$${value.toLocaleString()}${isSticker ? "*" : ""}`;
+  }
 
   // ---- Column sort (clicking a header) ----
   let currentKey = "rank";
@@ -310,14 +373,17 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
     }
   }
 
-  /** A category's score for one row, recomputed from its metrics using current sub-weights (falls back to the metric's default weight for categories with no sub-weight sliders, i.e. single-metric categories). */
+  /** A category's score for one row, recomputed from its metrics using current sub-weights (falls back to the metric's default weight for categories with no sub-weight sliders, i.e. single-metric categories). Reads the selected income bracket's score for the cost-of-attendance metric instead of the default (overall) one. */
   function categoryScoreForRow(
     row: HTMLTableRowElement,
     category: (typeof CATEGORIES)[number],
     subWeights: Record<string, number>,
   ): number | null {
     const pairs = category.metrics.map((m) => {
-      const raw = row.getAttribute(`data-m-${metricKey(m.path)}`);
+      const useBracket = category.key === COST_CATEGORY_KEY && m.path === COST_METRIC_PATH && currentBracket !== "overall";
+      const raw = useBracket
+        ? row.getAttribute(`data-cost-score-${currentBracket}`)
+        : row.getAttribute(`data-m-${metricKey(m.path)}`);
       const value = raw === null || raw === "" ? null : Number(raw);
       const weight = subWeights[m.path] ?? m.weight;
       return { value, weight };
@@ -337,8 +403,11 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
         categoryScores[c.key] = score;
         row.setAttribute(columnToAttr[c.key], score === null ? "" : String(score));
         const cell = row.querySelector<HTMLTableCellElement>(`td[data-col="${c.key}"]`);
-        if (cell) cell.textContent = score === null ? "—" : score.toFixed(0);
+        const scoreText = cell?.querySelector<HTMLElement>("[data-score-text]");
+        const target = scoreText ?? cell;
+        if (target) target.textContent = score === null ? "—" : score.toFixed(0);
       }
+      updateCostDetail(row);
 
       const composite = weightedAverage(CATEGORIES.map((c) => ({ value: categoryScores[c.key], weight: weights[c.key] })));
       row.setAttribute("data-composite", composite === null ? "" : String(composite));
@@ -383,6 +452,11 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
       params.set("m", order.map((path) => subWeights[path]).join(","));
     } else {
       params.delete("m");
+    }
+    if (currentBracket !== "overall") {
+      params.set("income", currentBracket);
+    } else {
+      params.delete("income");
     }
     const query = params.toString();
     history.replaceState(null, "", query ? `?${query}` : location.pathname);
@@ -437,16 +511,27 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
         hasSubWeights = true;
       }
     }
+    const income = params.get("income");
+    if (income && BRACKET_KEYS.includes(income)) {
+      currentBracket = income;
+      incomeSelect.value = income;
+    }
     return { hasWeights: totalWeight(readWeights()) > 0, hasSubWeights };
   }
 
   categorySliders.forEach((s) => s.addEventListener("input", onSliderInput));
   subSliders.forEach((s) => s.addEventListener("input", onSliderInput));
+  incomeSelect.addEventListener("change", () => {
+    currentBracket = incomeSelect.value;
+    if (hasBuilt) recompute();
+  });
   buildButton.addEventListener("click", revealResults);
   advancedToggle.addEventListener("click", () => setAdvancedMode(!advancedMode));
   resetButton.addEventListener("click", () => {
     categorySliders.forEach((s) => (s.value = "0"));
     subSliders.forEach((s) => (s.value = String(DEFAULT_SUBWEIGHTS[s.dataset.metric!])));
+    currentBracket = "overall";
+    incomeSelect.value = "overall";
     onSliderInput();
     hideResults();
     setAdvancedMode(false);
@@ -478,6 +563,17 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
 
   .cta {
     margin: 1.5rem 0 2rem;
+  }
+
+  .version-label {
+    margin: 0;
+    padding-top: 1.5rem;
+    border-top: 1px dashed var(--border);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
   }
 
   table {
@@ -623,6 +719,47 @@ function metricNormalized(r: RankingsOutput["rankings"][number], path: string): 
     font-weight: 600;
     letter-spacing: 0.04em;
     text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .income-bracket-row {
+    margin: 0.5rem 0 0.2rem 1rem;
+    display: grid;
+    gap: 0.3rem;
+  }
+
+  .income-bracket-row label {
+    font-size: 0.68rem;
+    font-weight: 400;
+    color: var(--muted);
+  }
+
+  .income-bracket-row select {
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    padding: 0.3rem 0.4rem;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--fg);
+    border-radius: 4px;
+    width: fit-content;
+  }
+
+  .income-bracket-hint {
+    margin: 0;
+    font-size: 0.68rem;
+    color: var(--muted);
+    max-width: 32em;
+  }
+
+  .cost-detail {
+    font-size: 0.72rem;
+    color: var(--muted);
+  }
+
+  .cost-footnote {
+    margin: 0.5rem 0 0;
+    font-size: 0.72rem;
     color: var(--muted);
   }
 

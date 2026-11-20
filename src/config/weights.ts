@@ -128,8 +128,8 @@ export const CATEGORIES: CategoryConfig[] = [
     weight: 0.1,
     metrics: [
       {
-        path: "costOfAttendance.totalCost",
-        label: "Total Cost of Attendance",
+        path: "costOfAttendance.netPrice",
+        label: "Net Price",
         weight: 1,
         direction: "lowerIsBetter",
       },

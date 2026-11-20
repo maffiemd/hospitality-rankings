@@ -45,8 +45,33 @@ export const academicQualityMetrics = z.object({
   facultyDoctorateRate: metric, // %, higher is better — share of named faculty roster holding a doctorate (PhD/EdD/DBA/JD/equivalent)
 });
 
+export const incomeBracketKeys = [
+  "0-30000",
+  "30001-48000",
+  "48001-75000",
+  "75001-110000",
+  "110001-plus",
+] as const;
+
+export const netPriceMetric = metric.extend({
+  // value = overall average net price (IPEDS College Navigator), same shape as `metric` otherwise
+  byIncomeBracket: z
+    .object({
+      "0-30000": z.number().optional(),
+      "30001-48000": z.number().optional(),
+      "48001-75000": z.number().optional(),
+      "75001-110000": z.number().optional(),
+      "110001-plus": z.number().optional(),
+    })
+    .optional(),
+});
+
 export const costOfAttendanceMetrics = z.object({
   totalCost: metric, // USD/year, lower is better — published sticker price (tuition + fees + room & board)
+  // US-only (IPEDS doesn't cover international institutions): average net price after grant/scholarship
+  // aid, overall and by family income bracket. Absent for international programs and for a US program
+  // not yet researched — getCostValue() in lib/cost.ts falls back to totalCost for those.
+  netPrice: netPriceMetric.optional(),
 });
 
 export const programSchema = z.object({

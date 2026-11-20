@@ -119,17 +119,20 @@ import { href } from "../lib/url";
   </p>
   <p>
     <strong>Cost of attendance (10%)</strong> is the newest category, added because what a program
-    costs is a decision input in its own right, not just a footnote to its outcomes. The metric is
-    each school's published total cost of attendance (tuition, fees, books, and food &amp; housing)
-    for one year, lower is better. For the 11 US programs this comes from IPEDS/College Navigator —
-    the in-state, on-campus figure for public universities, matching NCES's own primary net-price
-    convention, since out-of-state students would pay more. IPEDS doesn't cover institutions outside
-    the US, so the 9 international programs aren't yet scored on this metric; each one's own
-    published tuition and estimated living costs still need to be sourced directly, flagged as such
-    on their profile pages rather than left unstated. Given this gap, this category's weight was
-    deliberately kept modest (and the other four categories' weights trimmed proportionally to make
-    room for it) rather than given outsized influence while a third of the roster can't yet be scored
-    on it.
+    costs is a decision input in its own right, not just a footnote to its outcomes. Most students
+    don't pay sticker price, so the metric scored is each program's <strong>net price</strong> —
+    published total cost of attendance minus grant/scholarship aid — not the published sticker
+    price itself, lower is better. For US programs this comes from IPEDS/College Navigator's own
+    Net Price figures (full-time, first-time, in-state where applicable), which are also broken out
+    by family income bracket; the homepage's "Build your shortlist" tool lets you switch the scored
+    figure to a specific income bracket instead of the overall average, since what a given student
+    actually pays can differ sharply by bracket. IPEDS doesn't cover institutions outside the US, and
+    a couple of US programs' net price hasn't been sourced yet — those programs fall back to their
+    published sticker-price total cost of attendance for this metric (flagged with an asterisk in the
+    shortlist table) rather than being excluded, since a program's own tuition page is still a real,
+    if less precise, cost signal. Given that gap, this category's weight was deliberately kept modest
+    (and the other four categories' weights trimmed proportionally to make room for it) rather than
+    given outsized influence while part of the roster is scored on sticker price instead of net price.
   </p>
 
   <h2><span class="marker">&#9656;</span> Normalization</h2>

@@ -252,3 +252,26 @@ costOfAttendance:
     lastVerified: "2026-11-02"
     confidence: medium
     notes: Published on-campus total cost of attendance (tuition, fees, books, food & housing, other expenses) for the 2024-2025 academic year, per IPEDS/College Navigator; private institution, so there's no in-state/out-of-state distinction. University-wide (Providence campus), not College-of-Hospitality-Management-specific.
+  netPrice:
+    value: 32057
+    unit: USD/year
+    byIncomeBracket:
+      "0-30000": 25530
+      "30001-48000": 25443
+      "48001-75000": 28088
+      "75001-110000": 31803
+      "110001-plus": 35464
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 217235), Net Price section"
+      url: https://nces.ed.gov/collegenavigator/?id=217235
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-11-20"
+    confidence: medium
+    notes: >-
+      IPEDS average net price (total cost of attendance minus grant/scholarship aid) for full-time,
+      first-time undergraduates who received grant/scholarship aid, 2023-24, with its breakdown by
+      family income bracket (Title IV aid recipients), per College Navigator; private institution, so
+      no in-state/out-of-state distinction. University-wide (Providence campus), not
+      College-of-Hospitality-Management-specific. This is the figure actually scored for Cost of
+      Attendance (see methodology); totalCost (sticker price) above is kept for reference.

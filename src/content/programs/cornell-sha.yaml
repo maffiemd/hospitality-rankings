@@ -188,3 +188,26 @@ costOfAttendance:
     lastVerified: "2026-11-02"
     confidence: medium
     notes: Published on-campus total cost of attendance (tuition, fees, books, food & housing, other expenses) for the 2024-2025 academic year, per IPEDS/College Navigator; private institution, so there's no in-state/out-of-state distinction. University-wide, not SHA-specific.
+  netPrice:
+    value: 26361
+    unit: USD/year
+    byIncomeBracket:
+      "0-30000": 1776
+      "30001-48000": 4070
+      "48001-75000": 6796
+      "75001-110000": 14311
+      "110001-plus": 49992
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 190415), Net Price section"
+      url: https://nces.ed.gov/collegenavigator/?id=190415
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-11-20"
+    confidence: medium
+    notes: >-
+      IPEDS average net price (total cost of attendance minus grant/scholarship aid) for full-time,
+      first-time undergraduates who received grant/scholarship aid, 2023-24, with its breakdown by
+      family income bracket (Title IV aid recipients), per College Navigator; private institution, so
+      no in-state/out-of-state distinction. University-wide, not SHA-specific — same caveat as this
+      file's other IPEDS-sourced metrics. This is the figure actually scored for Cost of Attendance
+      (see methodology); totalCost (sticker price) above is kept for reference.

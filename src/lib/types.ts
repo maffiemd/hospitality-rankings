@@ -4,6 +4,11 @@ export interface MetricScore {
   path: string;
   rawValue: number | null;
   normalized: number | null; // 0-100, null if missing or no spread in the field
+  // Only populated for the costOfAttendance.netPrice metric: the same rawValue/normalized
+  // pair recomputed for each income bracket, keyed by CostBracket (see lib/cost.ts).
+  // "overall" duplicates rawValue/normalized above.
+  rawByBracket?: Record<string, number | null>;
+  normalizedByBracket?: Record<string, number | null>;
 }
 
 export interface CategoryScore {

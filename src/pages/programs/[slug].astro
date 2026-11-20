@@ -3,7 +3,15 @@ import Layout from "../../layouts/Layout.astro";
 import rankingsData from "../../../data/generated/rankings.json";
 import type { RankingsOutput } from "../../lib/types";
 import { getMetric } from "../../lib/metricPath";
+import { COST_BRACKETS, COST_METRIC_PATH } from "../../lib/cost";
 import { href } from "../../lib/url";
+
+/** For the cost metric, falls back to the sticker-price (totalCost) metric's source/confidence/notes when net price isn't sourced for this program — same fallback as the value itself (see lib/cost.ts). */
+function metricForDisplay(program: RankingsOutput["rankings"][number]["program"], path: string) {
+  const m = getMetric(program, path);
+  if (m || path !== COST_METRIC_PATH) return m;
+  return getMetric(program, "costOfAttendance.totalCost");
+}
 
 export function getStaticPaths() {
   const data = rankingsData as RankingsOutput;
@@ -67,7 +75,7 @@ const { program } = ranking;
           </thead>
           <tbody>
             {category.metrics.map((m) => {
-              const metric = getMetric(program, m.path);
+              const metric = metricForDisplay(program, m.path);
               return (
                 <tr>
                   <td>{m.path}</td>
@@ -88,16 +96,36 @@ const { program } = ranking;
             })}
           </tbody>
         </table>
-        {category.metrics.some((m) => getMetric(program, m.path)?.notes) && (
+        {category.metrics.some((m) => metricForDisplay(program, m.path)?.notes) && (
           <ul class="notes">
             {category.metrics
-              .filter((m) => getMetric(program, m.path)?.notes)
+              .filter((m) => metricForDisplay(program, m.path)?.notes)
               .map((m) => (
                 <li>
-                  <strong>{m.path}:</strong> {getMetric(program, m.path)?.notes}
+                  <strong>{m.path}:</strong> {metricForDisplay(program, m.path)?.notes}
                 </li>
               ))}
           </ul>
+        )}
+        {category.key === "costOfAttendance" && program.costOfAttendance.netPrice?.byIncomeBracket && (
+          <table class="income-table">
+            <caption>Average net price by household income</caption>
+            <thead>
+              <tr>
+                {COST_BRACKETS.filter((b) => b.key !== "overall").map((b) => (
+                  <th>{b.label.replace("Household income ", "")}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                {COST_BRACKETS.filter((b) => b.key !== "overall").map((b) => {
+                  const v = program.costOfAttendance.netPrice?.byIncomeBracket?.[b.key as keyof typeof program.costOfAttendance.netPrice.byIncomeBracket];
+                  return <td>{v !== undefined ? `$${v.toLocaleString()}` : "—"}</td>;
+                })}
+              </tr>
+            </tbody>
+          </table>
         )}
       </section>
     ))
@@ -200,5 +228,19 @@ const { program } = ranking;
     font-size: 0.85rem;
     color: var(--muted);
     padding-left: 1.1rem;
+  }
+
+  .income-table {
+    margin-top: 0.75rem;
+    font-size: 0.8rem;
+  }
+
+  .income-table caption {
+    text-align: left;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    margin-bottom: 0.3rem;
   }
 </style>
