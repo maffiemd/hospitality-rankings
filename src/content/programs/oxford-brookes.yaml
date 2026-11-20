@@ -195,3 +195,16 @@ costOfAttendance:
       for visa approval, not an estimate of typical/average living costs, so this total likely
       understates real cost of attendance. £17,600 + £10,539 = £28,139, converted to USD at an
       approximate rate of £1 = $1.27 (as of 2026) ≈ $35,737.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Checked 2026-11-20 via sub-agent research: not found. Oxford Brookes's international scholarships
+      page lists only two fixed £2,000 awards (one deposit-deadline-based, one restricted to "selected"
+      degrees) — no average. Its Access and Participation Plan (read in full) is explicitly scoped to
+      UK/home-fee-status students only, confirmed directly in the plan's own text ("Our undergraduate
+      tuition fees for UK students are usually £9,250... The Oxford Brookes Bursary is available to UK
+      students..."), so it carries no international figure to even check — consistent with this
+      regulatory mechanism being domestic-only across the whole UK sector, not specific to this
+      institution. Left blank; this program continues to be scored on sticker price (totalCost above)
+      for Cost of Attendance, per this project's fallback rule (see lib/cost.ts).

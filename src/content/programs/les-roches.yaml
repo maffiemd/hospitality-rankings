@@ -313,3 +313,16 @@ costOfAttendance:
       single uniform "per year" sticker price the way US schools publish one. The ~US$69,570/year
       figure computed the same way for sister school Glion is a reasonable consistency check, given
       the near-identical fee structure.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Checked 2026-11-20 via sub-agent research, extending the prior two gap-research rounds on this
+      program to this new metric: not found. Les Roches' own scholarships page (lesroches.edu/apply/
+      scholarships) lists only fixed/capped percentage awards (GEMS 10-25%, alumni/family/sponsor
+      discounts 5-10%, a Spain-specific 50% academic award), explicitly case-by-case and capped — no
+      average actually paid. The College Board's BigFuture international profile for Les Roches lists
+      "Average Net Price" and every aid field as "Not available," same as sister school EHL. An
+      unsourced third-party "$21,800 average aid package" claim was excluded. Consistent with this
+      program's established pattern of unavailable gaps; left blank, scored on sticker price
+      (totalCost above) per this project's fallback rule (see lib/cost.ts).

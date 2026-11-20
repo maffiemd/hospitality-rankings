@@ -209,3 +209,15 @@ costOfAttendance:
       comparable to the other programs' figures but not perfectly like-for-like. Sister-school Les
       Roches's equivalent calculation (see les-roches.yaml) comes out to ~US$67,793/year using the same
       methodology and FX rate, a reasonable consistency check given the similar fee structures.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Checked 2026-11-20 via sub-agent research: not found. Glion's own scholarships/tuition pages
+      (glion.edu/scholarships-financial-aid, /apply-to-glion/tuition-fees) list only fixed percentage
+      awards tied to specific eligibility (35% Swiss-national, 15% Nordic, 10% hospitality-sponsor) and
+      state aid "varies... reviewed case by case" — no average/typical/median figure. Not covered by
+      Swiss public-university financial-aid statistics (a private Sommet Education institution). An
+      unsourced third-party "$24,900 average grant aid" claim was excluded as not traceable to an
+      official source. Left blank; this program continues to be scored on sticker price (totalCost
+      above) for Cost of Attendance, per this project's fallback rule (see lib/cost.ts).

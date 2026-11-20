@@ -230,3 +230,17 @@ costOfAttendance:
       "~USD42,343." Not all components are tied to the same stated year (only the accommodation figure
       explicitly says 2026/27), and from year two students must arrange their own housing off-campus,
       so actual cost may differ after year one.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Checked 2026-11-20 via sub-agent research: not found. PolyU/SHTM's non-local scholarship pages
+      list only fixed-tier awards (two conflicting SHTM-specific figures found across different
+      pages — a flat HK$225,000 renewable award per one, HK$160,000/HK$80,000 tiers per another, not
+      reconciled with each other), plus a flat HK$80,000 HKSAR Government Scholarship for non-local
+      students — none described as an average. No PolyU annual report, UGC, or Student Finance Office
+      source discloses an average non-local net price. (Separately, a sub-agent independently confirmed
+      the totalCost figure above is genuinely PolyU's own published non-local cost-of-attendance
+      estimate, matching this file's sourcing exactly.) Left blank; this program continues to be
+      scored on sticker price (totalCost above) for Cost of Attendance, per this project's fallback
+      rule (see lib/cost.ts).

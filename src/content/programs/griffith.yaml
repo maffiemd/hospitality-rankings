@@ -238,3 +238,18 @@ costOfAttendance:
       Confidence kept at medium rather than high because the living-cost half of the total is still a
       visa-minimum floor rather than an institution-published typical-expense figure, and it excludes
       OSHC health cover, airfare, and visa fees — likely understates true total cost of attendance.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Checked 2026-11-20 via sub-agent research: not found. Griffith's international scholarship pages
+      list only fixed-percentage, eligibility-gated awards (20%, 25%, 50% of tuition), none described
+      as an average amount received across the student population. Griffith's domain blocks automated
+      fetches (HTTP 403 — a real browser session was needed for the tuition figure above too), so this
+      pass checked indexed search excerpts of Griffith's 2023/2025 annual reports rather than the full
+      PDFs; no "average scholarship"/"average net price" language surfaced in what was readable, though
+      a buried figure deeper in financial-statement notes can't be fully ruled out without a full
+      browser-retrieved read. No Australian government source (Dept. of Education, TEQSA, QILT)
+      publishes an IPEDS-equivalent average net-price-by-institution dataset for international
+      students. Left blank; this program continues to be scored on sticker price (totalCost above) for
+      Cost of Attendance, per this project's fallback rule (see lib/cost.ts).

@@ -227,3 +227,18 @@ costOfAttendance:
       half is confirmed against primary legislation; the tuition figure still rests on a government
       aggregator rather than jcu.edu.au directly (HTTP 403 site-wide, not yet re-checked via a real
       browser session), and the total excludes OSHC health cover, airfare, and visa fees.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Checked 2026-11-20 via sub-agent research: not found. JCU's international scholarships page
+      lists only fixed/ceiling awards (a flat 25% tuition reduction, "up to 100%" invitation-only, a
+      flat $15,000 Destination Australia award not applicable to this program) — no average actually
+      received. JCU's full 2025 Annual Report (read via a reader proxy, since jcu.edu.au blocks
+      automated fetches) contains only aggregate scholarship revenue/expense totals, no per-student or
+      average breakdown. No Australian government dataset publishes an average international net price
+      by institution. (A sub-agent also surfaced a current jcu.edu.au tuition-only quote of $38,192 —
+      a different year/snapshot than, and not directly comparable to, this file's tuition+living-cost
+      total above; not used as a net price, since it isn't net of aid either.) Left blank; this program
+      continues to be scored on sticker price (totalCost above) for Cost of Attendance, per this
+      project's fallback rule (see lib/cost.ts).

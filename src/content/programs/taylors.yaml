@@ -326,3 +326,15 @@ costOfAttendance:
       understates true total cost of attendance. Flagged low confidence both for that reason and
       because the total-vs-per-year reading, while well corroborated by independent third parties, is
       an inference rather than an explicit label on Taylor's own page.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Checked 2026-11-20 via sub-agent research: not found. Taylor's own scholarships/financial-aid
+      page lists only "up to" ceiling amounts (e.g. "Up to RM15,000," fixed 70%/50% waivers) and a
+      total funding-pool figure ("over RM60 million available"), not a per-student average. No Taylor's
+      annual report with aid-disbursement statistics was found (Taylor's Education Group is privately
+      held). No Malaysian government source (Ministry of Higher Education, Malaysian Qualifications
+      Agency) publishes an average-aid/net-price dataset. Left blank; this program continues to be
+      scored on sticker price (totalCost above) for Cost of Attendance, per this project's fallback
+      rule (see lib/cost.ts).

@@ -294,3 +294,18 @@ costOfAttendance:
       uneven schedule, the cantonal living-cost document is seven years old (though reportedly still
       current), housing is excluded from the living-cost half (likely understating true cost), and
       EHL's own tuition figures are explicitly labeled indicative/non-contractual.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Checked 2026-11-20 via sub-agent research for an average net price (the IPEDS-equivalent
+      concept): not found. EHL's own financial aid page (ehl.edu/en/study/scholarships-and-financial-aid)
+      and tuition PDFs describe only a tuition-waiver range (CHF 5,000-20,000, Preparatory Year) and
+      named loan/scholarship programs, never an average actually paid. The College Board's BigFuture
+      international-institution profile for EHL explicitly lists "Average Net Price" and every
+      income-bracket breakdown as "Not available" — direct confirmation nothing is disclosed into that
+      channel either. No EHL Group annual report or Swiss federal/HES-SO student-aid statistic covers
+      this private, non-HES-SO-track program. An unsourced third-party "$20k-$40k+ in merit aid" claim
+      was excluded as not official and not stated as an average. Left blank; this program continues to
+      be scored on sticker price (totalCost above) for Cost of Attendance, per this project's fallback
+      rule (see lib/cost.ts).
