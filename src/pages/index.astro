@@ -1,7 +1,5 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import StudentStories from "../components/StudentStories.astro";
-import StudentStoriesWide from "../components/StudentStoriesWide.astro";
 import rankingsData from "../../data/generated/rankings.json";
 import type { RankingsOutput } from "../lib/types";
 import { CATEGORIES, MIN_COMPLETENESS_FOR_RANK } from "../config/weights";
@@ -52,11 +50,6 @@ function costMetricScore(r: RankingsOutput["rankings"][number]) {
   </p>
 
   <p class="cta"><a class="btn-outline" href={href("/methodology/")}>How it's scored</a></p>
-
-  <StudentStories />
-
-  <p class="version-label">&#9662; Version 2 (full-width, for comparison)</p>
-  <StudentStoriesWide />
 
   <section class="customize" id="customize">
     <h2><span class="marker">&#9656;</span> Build your shortlist</h2>
@@ -563,17 +556,6 @@ function costMetricScore(r: RankingsOutput["rankings"][number]) {
 
   .cta {
     margin: 1.5rem 0 2rem;
-  }
-
-  .version-label {
-    margin: 0;
-    padding-top: 1.5rem;
-    border-top: 1px dashed var(--border);
-    font-size: 0.72rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--muted);
   }
 
   table {
