@@ -16,19 +16,19 @@ import { href } from "../lib/url";
   </p>
 
   <p>
-    This tool combines five categories into a single fit score (0-100) per program. Every weight
-    below lives in one config file in the source code
-    (<code>src/config/weights.ts</code>), so it can be retuned without touching any scoring logic.
-    This page is generated from that same file, so it never drifts out of sync with what was
-    actually computed. These weights aren't shown by default; the <a href={href("/#customize")}>comparison page</a> asks
-    you to set your own priorities with live sliders before showing any results at all.
+    This tool combines five categories into a single fit score (0-100) per program. How much each
+    one counts is entirely up to you: the <a href={href("/#customize")}>comparison page</a> doesn't
+    rank anything until you set your own priorities with live sliders — there's no default weighting
+    baked into this tool. The categories and the metrics inside each one are listed below; the full
+    configuration (including each metric's own weight within its category) lives in one file in the
+    source code (<code>src/config/weights.ts</code>), so this page always matches what's actually
+    computed.
   </p>
 
   <table>
     <thead>
       <tr>
         <th>Category</th>
-        <th>Weight</th>
         <th>Metrics (weight within category)</th>
       </tr>
     </thead>
@@ -37,7 +37,6 @@ import { href } from "../lib/url";
         CATEGORIES.map((c) => (
           <tr>
             <td>{c.label}</td>
-            <td>{Math.round(c.weight * 100)}%</td>
             <td>
               <ul>
                 {c.metrics.map((m) => (
@@ -54,85 +53,56 @@ import { href } from "../lib/url";
     </tbody>
   </table>
 
-  <h2><span class="marker">&#9656;</span> Why this split</h2>
+  <h2><span class="marker">&#9656;</span> What each category measures</h2>
   <p>
-    <strong>Career outcomes &amp; industry reputation (40.5%)</strong> is the largest single bucket,
-    echoing how US News weights undergraduate outcomes most heavily in its own methodology: for a
-    professional degree like hospitality administration, what happens to graduates is the most
-    direct signal of program quality. This category absorbs what was previously a standalone
-    "Internship / Placement Pipeline" category: <code>internshipPlacementRate</code> turned out to
-    have near-zero real disclosure across the dataset — almost no institution publishes a placement
-    percentage — so it was dropped as a scored metric (the raw data point is still tracked and shown
-    on each program's profile page, just no longer scored). In its place,
-    <code>requiredInternshipHours</code> measures the curriculum's own required internship or
-    work-experience hours: a measure of how much hands-on, supervised experience is actually built
-    into the degree, which most schools do disclose, even when a completion/placement rate isn't
-    available.
+    <strong>Career outcomes &amp; industry reputation</strong> looks at what happens to the people who
+    actually graduate: their starting salary, how many land a job, how recruiters in the hospitality
+    industry rate the program's reputation, and how many hours of supervised, hands-on internship or
+    work experience the curriculum requires. For a professional field like hospitality, what graduates
+    go on to do is the clearest sign of a program's real-world value. We looked for a simple internship
+    "placement rate" too, but almost no program actually publishes one — required internship hours is
+    the closest thing most schools do disclose, so it stands in as a measure of how much practical
+    experience is actually built into the degree.
   </p>
   <p>
-    <strong>Academic research (22.5%)</strong> mirrors US News's faculty-resources
-    and peer-assessment buckets, and QS's academic-reputation and citations-per-faculty categories,
-    but weighted lower than QS's combined ~60% research/reputation emphasis, since hospitality is a
-    vocational, apprenticeship-driven field rather than a pure research discipline. The dominant metric
-    in this category, <code>facultyPubCitationIndex</code>, is a named-faculty citation count: for each
-    program, we compile the current, named faculty roster from the program's own official directory,
-    match each person to an OpenAlex author record (by name and institution, excluding unmatched
-    people from the sum rather than guessing), and total their career citations across every
-    publication. This covers any journal or field, not just hospitality-tagged ones, since a faculty
-    member's broader research record is still evidence of their caliber, and counts a faculty member's
-    whole career rather than a fixed recent window. A handful of programs' totals are still partial,
-    pending a follow-up pass blocked by an external API's daily rate limit, and are flagged as such on
-    their profile pages rather than treated as a completed result.
+    <strong>Academic research</strong> reflects the research strength of each program's faculty: the
+    combined career citation count of a program's current, named instructors, drawn from each person's
+    own publication record. It counts for less here than it typically would in a general university
+    ranking, since hospitality is a hands-on, apprenticeship-driven field rather than a pure research
+    discipline — but a faculty's scholarly standing is still a real signal of who is actually teaching
+    a program's students.
   </p>
   <p>
-    <strong>Academic quality &amp; completion (13.5%)</strong> tracks whether students who enroll
-    actually finish, and the caliber of the people teaching them: six-year graduation rate,
-    first-to-second-year retention, faculty-student ratio, and the share of each program's named
-    faculty roster holding a doctorate (PhD, EdD, DBA, or an equivalent like a J.D. or PolyU's own
-    D.HTM), each weighted equally within the category. Graduation and retention echo US News's own
-    undergraduate methodology (together typically 17-20% there): a program can have excellent
-    outcomes for the students who make it to graduation while still losing a large share of its
-    cohort along the way, which outcomes and admissions data alone wouldn't surface. That data comes
-    from IPEDS/College Navigator and is university-wide rather than program-specific, since the
-    federal data doesn't break completion out by major; that's flagged on every program's profile
-    page. The faculty-doctorate metric reuses the same named-faculty roster compiled for
-    <code>facultyPubCitationIndex</code> above; a faculty member's degree is counted only when it was
-    individually confirmed (or, for some programs, carried by an unambiguous title convention that
-    was itself spot-checked and held up) rather than assumed from rank alone — a plain "Professor" or
-    department-chair title turned out NOT to reliably imply a doctorate at several institutions during
-    this project's research, so titles alone were not trusted as a shortcut once that pattern emerged.
-    Faculty whose degree couldn't be determined are excluded from both the numerator and denominator
-    rather than guessed, which is flagged as partial coverage on a handful of profile pages where a
-    large share of the roster couldn't be confirmed either way.
+    <strong>Academic quality &amp; completion</strong> asks whether the students who enroll actually
+    finish, and how much individual attention they get along the way: six-year graduation rate,
+    first-to-second-year retention, the ratio of students to faculty, and the share of named faculty
+    holding a doctorate. A program can look excellent on paper for the students who make it to
+    graduation while quietly losing a large share of its starting class — this category is meant to
+    catch that. Two notes worth knowing: graduation and retention figures are reported at the
+    university level, not broken out by individual program, since that's the level most schools report
+    them at; and a faculty member only counts as a doctorate-holder once that could actually be
+    confirmed, never assumed just from a title like "Professor."
   </p>
   <p>
-    <strong>Admissions selectivity (13.5%)</strong> is deliberately modest, echoing US News's own recent
-    de-emphasis of test-score-driven selectivity in its undergraduate methodology. Its test-score metric
-    <code>satActEquivalent</code> compares programs on each one's percentile within its own country's
-    test-taking cohort rather than a raw score, so a program using one country's test doesn't get
-    compared on a different, incompatible numeric scale than a program using another's. US schools' SAT
-    composites are converted via the College Board's own published "SAT Nationally Representative
-    Percentiles" table; Australian ATAR values are already a percentile by definition, so they're
-    recorded directly with no conversion needed. No equivalent official percentile distribution exists
-    for the UK's UCAS Tariff or Hong Kong's JUPAS/HKDSE composite, so programs using those systems are
-    left unscored on this metric rather than estimated, per this project's sourcing standard.
+    <strong>Admissions selectivity</strong> covers how competitive a program is to get into — its
+    acceptance rate, and how incoming students' standardized test scores compare to others applying in
+    their own country. This one counts for relatively little: a program's selectivity says more about
+    its applicant pool than about the education it actually delivers. Because countries use
+    incompatible test scales (the SAT, the UK's UCAS Tariff, Hong Kong's HKDSE, and so on), scores are
+    converted to a percentile within each test's own national cohort so programs can be compared fairly
+    on one common scale. A couple of test systems don't have an official percentile conversion
+    available yet, so those programs are simply left unscored on this one metric rather than guessed.
   </p>
   <p>
-    <strong>Cost of attendance (10%)</strong> is the newest category, added because what a program
-    costs is a decision input in its own right, not just a footnote to its outcomes. Most students
-    don't pay sticker price, so the metric scored is each program's <strong>net price</strong> —
-    published total cost of attendance minus grant/scholarship aid — not the published sticker
-    price itself, lower is better. For US programs this comes from IPEDS/College Navigator's own
-    Net Price figures (full-time, first-time, in-state where applicable), which are also broken out
-    by family income bracket; the homepage's "Build your shortlist" tool lets you switch the scored
-    figure to a specific income bracket instead of the overall average, since what a given student
-    actually pays can differ sharply by bracket. IPEDS doesn't cover institutions outside the US, so
-    the 9 non-US programs fall back to their published sticker-price total cost of attendance for
-    this metric (flagged with an asterisk in the shortlist table) rather than being excluded, since a
-    program's own tuition page is still a real, if less precise, cost signal. Given that gap, this
-    category's weight was deliberately kept modest (and the other four categories' weights trimmed
-    proportionally to make room for it) rather than given outsized influence while nearly half the
-    roster is scored on sticker price instead of net price.
+    <strong>Cost of attendance</strong> is what a program actually costs you. Since most students don't
+    pay the published sticker price, we score each program's <strong>net price</strong> — the average
+    amount students actually pay after financial aid and scholarships — instead of the list price,
+    lower is better. For US programs, this comes from the federal government's own net price data,
+    which is also broken out by family income, so the homepage's "Build your shortlist" tool lets you
+    see the figure for your own household income bracket instead of just an overall average. No
+    equivalent disclosure exists outside the US, so the 9 non-US programs show their published sticker
+    price instead — clearly flagged with an asterisk in the table, since it's a real number, just a
+    less precise one.
   </p>
 
   <h2><span class="marker">&#9656;</span> Normalization</h2>
