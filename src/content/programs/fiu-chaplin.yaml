@@ -70,6 +70,17 @@ outcomes:
       which states the same "300 hours and 10 weeks minimum... to fulfill the HFT 4945" requirement.
       Recorded value is the specific internship-course requirement (300 hours), not the broader
       1,000-hour cumulative prerequisite.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked 2026-11-30 via sub-agent research across a neutrally selected sample of 45 major
+      hospitality, gaming, cruise, OTA, and foodservice companies (not an exhaustive alumni
+      census): no current C-suite/EVP executive's public bio credited a degree from this program
+      specifically. Left unscored rather than scored at zero — the search space (all executives at
+      all companies) is effectively unbounded, so a 45-company sample can show a hit but can't
+      confirm an absence. See the industryLeadershipCount comment in lib/schema.ts for how this
+      metric is defined.
 
 admissions:
   acceptanceRate:

@@ -96,6 +96,22 @@ outcomes:
       assuming a standard 40-hour work week (48 weeks x 40 = 1,920), stated explicitly as an
       assumption since neither page states total hours directly. Recorded value reflects the full
       4-year track this project's costOfAttendance figure is also based on.
+  industryLeadershipCount:
+    value: 2
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: medium
+    lastVerified: "2026-11-30"
+    notes: >-
+      Checked 2026-11-30 via sub-agent research across a neutrally selected sample of 45 major
+      hospitality, gaming, cruise, OTA, and foodservice companies: 2 named, currently sitting
+      executives whose public bio credits an EHL degree — Thomas B. Meier, CEO, Jumeirah Group
+      ("studied at the Ecole Hotelière de Lausanne," per Jumeirah's own official executive-team
+      page); Alfonso Paredes, President, B2B & Chief Commercial Officer, Expedia Group ("graduated
+      from Ecole hôtelière de Lausanne," per Expedia's own official bio page). A Disney Experiences
+      executive's bio also mentions a non-degree "business certification" from the "Hotel School of
+      Lausanne" alongside his primary Innsbruck degree — excluded here as a short certification, not
+      a full program. This is a sample-based count, not a census; see the industryLeadershipCount
+      comment in lib/schema.ts.
 
 admissions:
   acceptanceRate:

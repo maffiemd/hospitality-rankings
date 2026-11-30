@@ -25,6 +25,14 @@ export const outcomesMetrics = z.object({
   recruiterReputationScore: metric, // 0-100, provisional proxy
   internshipPlacementRate: metric, // %, kept as a data point but not scored — see weights.ts
   requiredInternshipHours: metric, // hours, higher = more experiential rigor built into the curriculum
+  // Count of named, currently sitting senior executives (C-suite/EVP) at major hospitality,
+  // gaming, cruise, OTA, and foodservice companies whose public bio credits this program's
+  // degree specifically (not just the parent university's general undergrad program). Found
+  // via a fixed, neutrally selected sample of ~45 major companies, not an exhaustive alumni
+  // census — named individuals, roles, and per-person source quality are listed in `notes`
+  // rather than a single structured `source` (one count, many citations). Absent (not zero)
+  // for a program means no hit turned up in that sample, not confirmed zero such alumni.
+  industryLeadershipCount: metric,
 });
 
 export const admissionsMetrics = z.object({

@@ -68,6 +68,20 @@ outcomes:
       states total hours directly. Direct-entry students who skip the Experiential Year would only
       have the one 24-week BSc-internal internship — the recorded value reflects the full 4-year track
       this project's costOfAttendance figure is also based on.
+  industryLeadershipCount:
+    value: 1
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    lastVerified: "2026-11-30"
+    notes: >-
+      Checked 2026-11-30 via sub-agent research across a neutrally selected sample of 45 major
+      hospitality, gaming, cruise, OTA, and foodservice companies: 1 named, currently sitting
+      executive whose public bio credits a Glion degree — Gaurav Pokhariyal, EVP Human Resources,
+      Indian Hotels Company Limited (IHCL/Taj Hotels) ("MBA in International Hospitality – Marketing
+      and Innovation from the Glion Institute of Higher Education, Switzerland"). Sourced via a
+      Google-indexed snippet of IHCL's own official bio page, which blocks direct automated fetch —
+      flagged for a human spot-check before treating as fully confirmed. This is a sample-based
+      count, not a census; see the industryLeadershipCount comment in lib/schema.ts.
 
 admissions:
   acceptanceRate:

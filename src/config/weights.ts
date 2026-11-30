@@ -46,17 +46,23 @@ export const CATEGORIES: CategoryConfig[] = [
     // that most schools DO disclose — replaces it here instead.
     weight: 0.405,
     metrics: [
-      { path: "outcomes.startingSalary", label: "Starting Salary", weight: 0.35, direction: "higherIsBetter" },
-      { path: "outcomes.employmentRate", label: "Employment Rate", weight: 0.25, direction: "higherIsBetter" },
+      { path: "outcomes.startingSalary", label: "Starting Salary", weight: 0.3, direction: "higherIsBetter" },
+      { path: "outcomes.employmentRate", label: "Employment Rate", weight: 0.2, direction: "higherIsBetter" },
       {
         path: "outcomes.recruiterReputationScore",
         label: "Recruiter Reputation",
-        weight: 0.25,
+        weight: 0.2,
         direction: "higherIsBetter",
       },
       {
         path: "outcomes.requiredInternshipHours",
         label: "Required Internship Hours",
+        weight: 0.15,
+        direction: "higherIsBetter",
+      },
+      {
+        path: "outcomes.industryLeadershipCount",
+        label: "Alumni in Industry Leadership",
         weight: 0.15,
         direction: "higherIsBetter",
       },

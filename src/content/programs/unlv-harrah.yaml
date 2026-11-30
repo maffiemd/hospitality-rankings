@@ -77,6 +77,24 @@ outcomes:
       cannot be double-counted toward this requirement, per the same page — this is a distinct
       work-experience requirement, not specifically an "internship" in course form, but serves the same
       experiential-learning purpose as other schools' internship-hour requirements in this dataset.
+  industryLeadershipCount:
+    value: 2
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: medium
+    lastVerified: "2026-11-30"
+    notes: >-
+      Checked 2026-11-30 via sub-agent research across a neutrally selected sample of 45 major
+      hospitality, gaming, cruise, OTA, and foodservice companies: 2 named, currently sitting
+      executives whose public bio credits a hotel-administration degree from UNLV specifically —
+      William (Bill) Hornbuckle, CEO & President, MGM Resorts International ("Bachelor's degree in
+      hotel administration from the University of Nevada, Las Vegas," per MGM's own 2025 SEC proxy
+      statement, corroborated by a UNLV News profile); Steve Zanella, President, MGM Resorts
+      Operations ("BS Hotel Administration, University of Nevada," per a third-party aggregator, not
+      independently re-verified against an official source). One additional case — Wynn Resorts CEO
+      Craig Billings, also a UNLV graduate per SEC filing — is excluded because his degree is "B.S.
+      cum laude in Accounting," an unrelated field, not from the Harrah College of Hospitality. This
+      is a sample-based count, not a census; see the industryLeadershipCount comment in
+      lib/schema.ts.
 
 admissions:
   acceptanceRate:

@@ -67,6 +67,19 @@ outcomes:
     lastVerified: "2026-11-09"
     confidence: medium
     notes: HTM requires at least one internship (HTM 302), with a minimum of 320 paid work hours, as part of the curriculum, per the HTM Career Center's own internships page.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked 2026-11-30 via sub-agent research across a neutrally selected sample of 45 major
+      hospitality, gaming, cruise, OTA, and foodservice companies: the one Purdue-linked hit found
+      (Caesars Entertainment Chief Legal Officer Ed Quatmann) could not be confirmed as a match. A
+      dedicated follow-up check of his official Caesars bio, a Sigma Chi alumni profile, and several
+      financial-data aggregators found every source stating only "a graduate of Purdue University,"
+      with no major or school ever named — so this cannot be credited to HTM specifically rather
+      than another Purdue program. Left unscored rather than scored at zero, both for this
+      unconfirmed case and because no other bio in the sample credited this program — see the
+      industryLeadershipCount comment in lib/schema.ts.
 
 admissions:
   acceptanceRate:
