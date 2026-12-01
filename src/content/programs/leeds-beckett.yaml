@@ -1,0 +1,206 @@
+slug: leeds-beckett
+name: BSc (Hons) Hospitality Business Management
+institution: Leeds Beckett University — Carnegie School of Sport, Events, Tourism and Hospitality Management
+country: United Kingdom
+region: Europe
+website: https://www.leedsbeckett.ac.uk/courses/hospitality-business-management-bsc/
+degreeName: BSc (Hons) Hospitality Business Management
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. Discover Uni's course page shows no 15-months-after-graduation earnings figure for
+      this course ("no data available"); the only nearby figures (£22,500 at 3 years, £28,000 at 5
+      years) are explicitly labeled as covering all "Tourism, transport and travel" graduates from
+      Leeds Beckett, a subject-area aggregate, not this specific course — not substituted, same
+      convention as this dataset's other UK programs.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: Not found, same reason as startingSalary — Discover Uni suppresses the 15-months "in work or further study" figure, attributed to small course size (~15-20 students in the outcomes sample).
+  recruiterReputationScore:
+    unit: "0-100"
+    confidence: low
+    notes: >-
+      Not found. QS's Hospitality & Leisure Management subject table (topuniversities.com) returned
+      HTTP 403 to both an automated fetch and a direct curl attempt (bot-blocking), and no browser
+      tool was available to load it interactively this session — couldn't confirm whether Leeds
+      Beckett appears in the table or its Employer Reputation score. Flagged for a human/browser
+      follow-up.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: >-
+      Leeds Beckett's own 2026/27 course specification states an "Optional Placement Year: Minimum
+      40 weeks, undertaken between year 2 and year 3," corroborated by Discover Uni's "Placement
+      year: Optional" field. No weekly-hour figure is stated anywhere checked, so per this project's
+      convention the week count is reported in notes but no hours value is entered.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked 2026-11-30 via sub-agent research: a general sweep of Leeds Beckett's own
+      alumni-success blog archive (which actively publicizes notable alumni) surfaced only mid-level
+      industry roles (a Hyatt/Crowne Plaza regional sales & marketing director, a Marriott hotel
+      sales leader), nothing at C-suite/EVP level at any of the 45 companies. IHG Hotels & Resorts'
+      current executive committee was individually checked by name and background (Barr, Macpherson,
+      Balsley, Hoare, Khanna) — none has a Leeds Beckett/Leeds Metropolitan connection. This check
+      did not complete a full sweep of all 45 companies before the research session's search budget
+      ran out — a partial, not exhaustive, negative result. Left unscored rather than scored at
+      zero — see the industryLeadershipCount comment in lib/schema.ts.
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: Not found. Leeds Beckett, like other UK universities, doesn't publish per-course acceptance rates — same convention as this dataset's other UK programs.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: >-
+      Leeds Beckett uses the UK UCAS Tariff system. The course's own entry requirements list 104-120
+      UCAS Tariff points (minimum 64-80 from two A-Levels, excluding General Studies, plus GCSE
+      English/Maths at Grade 4+; an IB route accepts 104-120 points or a score of 28). No official UK
+      percentile table exists for UCAS Tariff points among accepted applicants, same convention
+      already used for Surrey/Oxford Brookes in this dataset. Left blank; see methodology.
+
+academicResearch:
+  facultyPubCitationIndex:
+    value: 18313
+    unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex author records matched to this program's current faculty directory"
+      url: https://openalex.org
+      publisher: OpenAlex (processed by this project's pipeline — see methodology)
+      asOfDate: "2026-11-30"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      Sum of career cited_by_count across 20 of 26 current named Events, Tourism and Hospitality
+      Management faculty (one university-wide research-support staff listing excluded from the
+      27-name directory) matched to an OpenAlex author record by name + institution — covers ALL of
+      each person's publications, not just hospitality-tagged ones. 2 had no Leeds Beckett OpenAlex
+      profile and were excluded, not counted as zero; 4 more (Tian Ye, Tim Yeardley, Chen Zheng,
+      Getrude Poku) couldn't be queried at all because OpenAlex's shared daily API budget ran out
+      mid-lookup — a tool-access gap, not a null result, also excluded rather than counted as zero.
+      Where a name returned multiple OpenAlex profiles, the single highest-citation
+      Leeds-Beckett-affiliated profile was used. Top contributors: Rhodri Thomas (3,887 citations);
+      Kate Dashper (2,761); Emma Wood (2,473); Thomas Fletcher (1,911); Neelu Seetaram (1,874).
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Research degrees — Events, tourism and hospitality management"
+      url: https://www.leedsbeckett.ac.uk/research/events-tourism-and-hospitality-management-research/
+      publisher: Leeds Beckett University
+      asOfDate: "2026-11-30"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      Corroborated by the department's International Centre for Research in Events, Tourism and
+      Hospitality (ICRETH), which hosts active PhD students, and by faculty (e.g. Professor Rhodri
+      Thomas) listing PhD supervision among their current activities.
+
+academicQuality:
+  sixYearGraduationRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found. The Office for Students has discontinued its Tableau-based Student Outcomes Data
+      Dashboard; the current release publishes this only as a bulk CSV keyed by UKPRN rather than
+      institution name, and Leeds Beckett's UKPRN couldn't be reliably established this session
+      (checked Wikidata, ROR, and several OfS/UKRLP register URLs without success; no browser tool
+      was available to use OfS's own interactive lookup). Left blank rather than guessing a UKPRN and
+      risking a wrong institution's figure.
+  retentionRate:
+    value: 70
+    unit: "%"
+    source:
+      label: "BSc (Hons) Hospitality Business Management — course data"
+      url: https://discoveruni.gov.uk/course-details/10003861/BSHBM_A355/FullTime/
+      publisher: Discover Uni (Office for Students / HESA)
+      asOfDate: "2025-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: Discover Uni's "after 1 year on the course" continuation figure (70% still on the course or completed), 2023-24 entrant cohort, n=20 — a small cohort, per Discover Uni's own caveat.
+  facultyStudentRatio:
+    value: 17.1
+    unit: students per faculty
+    source:
+      label: "Times Higher Education — World University Rankings 2027, Leeds Beckett University profile ('Students per staff')"
+      url: https://www.timeshighereducation.com/world-university-rankings/leeds-beckett-university
+      publisher: Times Higher Education
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: University-wide figure (20,650 total students, 26% international per the 2027 profile), not broken out for the hospitality program specifically.
+  facultyDoctorateRate:
+    value: 73.1
+    unit: "%"
+    source:
+      label: "Carnegie School of Sport's own Events, Tourism and Hospitality Management staff directory"
+      url: https://www.leedsbeckett.ac.uk/carnegie-school-of-sport/our-people/events-tourism-and-hospitality-management/
+      publisher: Leeds Beckett University — Carnegie School of Sport
+      asOfDate: "2026-11-30"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      19 of 26 named faculty carry a "Dr" or "Professor" title prefix on the department's own
+      directory. Two of the remaining 7 were individually bio-spot-checked and correctly excluded
+      (Glenn Bowdin's own profile describes a PhD still in progress; Patricia Coll is listed as a
+      current part-time PhD student) — both genuinely not yet doctorate-holders. The other 5
+      non-titled names weren't individually bio-verified beyond the title convention, unlike this
+      dataset's Surrey/Oxford Brookes entries, which bio-checked every name — treat this figure as
+      somewhat lower-confidence for that reason.
+
+costOfAttendance:
+  totalCost:
+    value: 35413
+    unit: USD/year
+    source:
+      label: "Hospitality Business Management — Course fees, combined with UK student-visa minimum maintenance funding"
+      url: https://www.leedsbeckett.ac.uk/courses/hospitality-business-management-bsc/
+      publisher: Leeds Beckett University (tuition) and UK Government/Home Office (maintenance funding minimum)
+      asOfDate: "2027-09-01"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: >-
+      Composite, not a single published total — same approach as this project's Surrey/Oxford
+      Brookes entries. Tuition: the live course page's fee table has already rolled forward to a
+      forward-dated "International 2027" figure of £17,345/year (UK home rate £10,050/year, for
+      reference only). Living costs: no official Leeds Beckett living-cost total was found, so this
+      uses the UK Home Office's student-visa minimum maintenance funding from gov.uk/student-visa/
+      money: £1,171/month for up to 9 months outside London (Leeds counts as outside London) =
+      £10,539/year — a regulatory visa-eligibility floor, not a cost-of-living estimate, so this
+      total likely understates real cost of attendance. £17,345 + £10,539 = £27,884, converted to
+      USD at an approximate rate of £1 = $1.27 ≈ $35,413. Because the tuition figure is explicitly
+      for 2027/28 entry, treat this as a near-term estimate rather than a 2026/27 actual rate.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. Leeds Beckett's international-students scholarships page is structured as a
+      per-country selector with award amounts loaded dynamically, not a published average or named
+      fixed amount retrievable via automated fetch. Unlike this dataset's Surrey/Oxford Brookes
+      entries, Leeds Beckett's own Access and Participation Plan document wasn't independently
+      checked this round — flagging that as an unverified assumption rather than claiming it matches
+      the domestic-only pattern seen at those two institutions. Left blank; this program continues to
+      be scored on sticker price (totalCost above) for Cost of Attendance, per this project's
+      fallback rule (see lib/cost.ts).

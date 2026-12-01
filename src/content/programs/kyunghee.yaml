@@ -1,0 +1,154 @@
+slug: kyunghee
+name: Hospitality Management
+institution: Kyung Hee University — College of Hotel & Tourism Management, Department of Hospitality Management
+country: South Korea
+region: Asia-Pacific
+website: https://hot.khu.ac.kr/hot20_eng/user/contents/view.do?menuNo=13800008
+degreeName: B.A./B.S. in Hospitality Management
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. Checked Korean-language search terms for Hotel & Tourism Management graduate
+      starting salary; academyinfo.go.kr (대학알리미), Korea's official university-disclosure portal
+      and the correct named source for this, is a JavaScript search application that returned no
+      results to automated fetch, so its department-level disclosures weren't retrievable this
+      session. No alternate verifiable figure found — this is a tool-access block on the correct
+      source, not a confirmed absence.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found at the department level, for the same academyinfo.go.kr access reason as
+      startingSalary. Only university-wide and graduate-school-level figures turned up via
+      third-party mirrors (not undergraduate Hospitality Management specifically, and in one case
+      with ambiguous year labeling), so none were used.
+  recruiterReputationScore:
+    value: 41.1
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2025 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://www.topuniversities.com/university-subject-rankings/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data aggregator; QS's own site returned HTTP 403 to automated fetch)
+      asOfDate: "2025-03-25"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: Kyung Hee's full 2025 row per the aggregator mirror — overall rank 42, overall score 55.1, Academic Reputation 67.1, Citations per Paper 86.3, Employer Reputation 41.1 — not independently cross-checked against QS's own site directly.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: The department's own page states the program includes "mandatory internship programs and academic field trips" every semester, but gives no hour or credit figure. Left blank.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked 2026-11-30 via sub-agent research across the same neutrally selected 45-company
+      sample used for every program in this dataset: no current C-suite/EVP executive's public bio
+      credited a Kyung Hee Hotel & Tourism Management degree. One near-miss was found and excluded:
+      Suh Jung-ho, Chairman of Ambassador Hotel Group (a Korean domestic chain, not one of the 45
+      companies), holds only an *honorary* doctorate from Kyung Hee — his actual hospitality degree
+      is from UNLV. Left unscored rather than scored at zero — see the industryLeadershipCount
+      comment in lib/schema.ts.
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: Not found. Korean universities don't publish a Western-style acceptance rate; only an applicant-to-seat competition ratio for the university overall was found, which isn't a comparable figure and wasn't used.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: Korea uses the CSAT (수능) and school-record-based admission, not SAT/ACT; no official percentile conversion exists. Left blank.
+
+academicResearch:
+  facultyPubCitationIndex:
+    value: 65195
+    unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex author records matched to this program's current faculty directory"
+      url: https://openalex.org
+      publisher: OpenAlex (processed by this project's pipeline — see methodology)
+      asOfDate: "2026-11-30"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      Sum of career cited_by_count across 13 of 19 current named faculty (from the department's own
+      directory) matched to an OpenAlex author record by name + institution, individually
+      cross-checked to rule out common-surname false positives. Top contributors: Chulmo Koo (16,407
+      citations); Namho Chung (16,092); Yooshik Yoon (10,838); Sangwon Park (10,308); Meehee Cho
+      (4,651). 6 of 19 names were skipped as unmatched/ambiguous rather than guessed — several
+      OpenAlex candidates under these names clearly belonged to researchers at other institutions or
+      unrelated fields (e.g., a pulmonologist, an international-business researcher at a different
+      university). One entry (Won Seok Seo, the dean) merges two OpenAlex author-ID fragments that
+      both show Kyung Hee as last-known institution and near-identical topics — likely the same
+      person split by OpenAlex's name disambiguation, a judgment call flagged here. Korean-name
+      disambiguation on OpenAlex is noisier than this project's typical Western-name matches.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: Not found. No disclosed Korean National Research Foundation grant total or university annual-report research-funding figure specific to this college was located.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Organization chart — graduate departments"
+      url: https://hot.khu.ac.kr/hot20_eng/user/contents/view.do?menuNo=13800027
+      publisher: Kyung Hee University — College of Hotel & Tourism Management
+      asOfDate: "2026-11-30"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      The college's graduate-school organization chart lists a combined Hotel Management PhD/Master's
+      track among its graduate departments; a specific "PhD in Global Hospitality & Tourism
+      Management" (English-taught, 3 years) is also independently listed by a third-party
+      study-abroad aggregator. The primary graduate-school page (graduate.khu.ac.kr) couldn't be
+      reached directly to fully confirm degree levels per department, so treat as likely-true but not
+      fully primary-source-confirmed.
+
+academicQuality:
+  sixYearGraduationRate:
+    unit: "%"
+    confidence: low
+    notes: Not found. academyinfo.go.kr, the correct named source, is a JavaScript portal that returned no results to automated fetch; no alternate figure found.
+  retentionRate:
+    unit: "%"
+    confidence: low
+    notes: Not found, same academyinfo.go.kr access limitation as sixYearGraduationRate.
+  facultyStudentRatio:
+    value: 17.4
+    unit: students per faculty
+    source:
+      label: "Times Higher Education — World University Rankings 2026, Kyung Hee University profile ('Students per staff')"
+      url: https://timeshighereducation.com/world-university-rankings/kyung-hee-university
+      publisher: Times Higher Education
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: University-wide figure, not department-specific. The 2025 edition of the same profile showed a close 17.6.
+  facultyDoctorateRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found. The department's own faculty-listing page names 19 faculty but gives no individual
+      bios, titles, or degree credentials, and individual bio pages weren't locatable within the
+      research session's budget — left blank rather than guessing from titles alone.
+
+costOfAttendance:
+  totalCost:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found to this project's required standard. A commercial study-abroad agency page cites an
+      approximate tuition-only figure (~5,000,000 KRW/year) with no official university source and an
+      unverified exchange rate, and Kyung Hee's own official tuition-notice pages for this college
+      couldn't be reached. Left blank rather than reporting an unverified third-party estimate.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: Not found, as expected — Korean universities don't publish IPEDS-style net-price data.

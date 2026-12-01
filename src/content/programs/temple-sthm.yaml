@@ -1,0 +1,221 @@
+slug: temple-sthm
+name: B.S. in Tourism, Hospitality, and Event Management
+institution: Temple University — School of Sport, Tourism and Hospitality Management (STHM)
+country: United States
+region: US
+website: https://sthm.temple.edu/undergraduate-programs/bachelor-of-science-in-tourism-hospitality-and-event-management/
+degreeName: B.S. in Tourism, Hospitality, and Event Management
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found as a true starting salary. The only program-specific figure located (via College
+      Scorecard-derived aggregator degrees.org) is median earnings 4 years after completion
+      ($60,347, n=47) — not a starting-salary measure, so it wasn't used. A separate College Factual
+      figure ($48,818) appeared under an apparently mislabeled "master's degrees" heading and was
+      rejected as unreliable. STHM's own career-services pages publish no salary figures.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: Not found. No First-Destination-Survey-style placement rate for STHM or this major specifically was located on the school's career-services or industry-engagement pages.
+  recruiterReputationScore:
+    value: 34.8
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2025 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://www.topuniversities.com/university-subject-rankings/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data aggregator; QS's own site returned HTTP 403 to automated fetch)
+      asOfDate: "2025-03-25"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: Temple placed in the 51-100 band in the 2025 edition per the aggregator mirror (Academic Reputation 65.1, Citations per Paper 81.0, Employer Reputation 34.8), not independently cross-checked against QS's own site directly.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    value: 780
+    unit: hours
+    source:
+      label: "Undergraduate Internship Program"
+      url: https://sthm.temple.edu/current-students/center-for-industry-engagement/undergraduate-internship-program/
+      publisher: Temple University School of Sport, Tourism and Hospitality Management
+      asOfDate: "2025-11-30"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      Two required sequential courses: Internship I (STHM 3185, minimum 180 hours, 3 credits) and
+      Internship II (STHM 4185, minimum 600 hours over 15 weeks, or 480 hours over a 12-week summer
+      term; the Center for Industry Engagement page lists this as a flat 12 credits, while a separate
+      bulletin search snippet suggests a 6-12 credit range — this discrepancy wasn't resolved).
+      Reported total (180+600=780) uses each course's stated minimum.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked 2026-11-30 via sub-agent research: no current C-suite/EVP executive's public bio
+      credited a Temple STHM degree, based on checking STHM's own alumni-association messaging and
+      the leadership pages of Marriott, Hilton, and Aramark (the largest/most Philadelphia-proximate
+      companies on the sample). This check did not complete a full sweep of all 45 companies before
+      the research session's search budget ran out — a partial, not exhaustive, negative result.
+      Left unscored rather than scored at zero — see the industryLeadershipCount comment in
+      lib/schema.ts.
+
+admissions:
+  acceptanceRate:
+    value: 86.2
+    unit: "%"
+    source:
+      label: "Temple University Common Data Set 2025-2026, Section C1"
+      url: "https://ira.temple.edu/sites/ira/files/media/document/CDS%202025-26_Temple%20University_0.pdf"
+      publisher: Temple University Institutional Research & Assessment
+      asOfDate: "2026-04-09"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide rate (36,922 admitted of 42,824 first-time first-year applicants, Fall 2025 cycle); STHM does not publish a program-specific rate.
+  satActEquivalent:
+    value: 81
+    unit: "percentile, national test-taking cohort (SAT Nationally Representative table, College Board)"
+    source:
+      label: "Temple University Common Data Set 2025-2026, Section C9"
+      url: "https://ira.temple.edu/sites/ira/files/media/document/CDS%202025-26_Temple%20University_0.pdf"
+      publisher: Temple University Institutional Research & Assessment
+      asOfDate: "2026-04-09"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      University-wide SAT composite median 1200 (Fall 2025 enrolled first-time first-years, only 19%
+      of the cohort submitted SAT) converts to the 81st percentile via the College Board's own SAT
+      Nationally Representative Percentiles table. The equivalent median ACT composite (27, only 1%
+      submitted) converts to a similar band via ACT's own National Ranks table.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: >-
+      Not sourced this check — OpenAlex's public API returned HTTP 429 (shared-IP free daily budget
+      exhausted) on every attempt against STHM's 26-name faculty directory. STHM's own site doesn't
+      label any individual as "hospitality" faculty specifically (titles span the combined Sport/
+      Tourism/Hospitality school), so even a successful OpenAlex pass would still need the same
+      ambiguous-name judgment calls used elsewhere in this dataset. A retry after the daily reset (or
+      with an API key) is the way to complete this field.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
+  hasPhDProgram:
+    value: 0
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "PhD in Business Administration, concentration in Tourism and Sport"
+      url: https://bulletin.temple.edu/graduate/scd/fox/business-admin-tourism-sport-phd/
+      publisher: Temple University (Fox School of Business, jointly with STHM)
+      asOfDate: "2025-11-30"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      Temple's only directly relevant doctorate is scoped and named as "Tourism and Sport," not
+      hospitality management specifically, though its own description says it prepares faculty for
+      "sport, recreation, tourism and hospitality" programs generally — a judgment call to score this
+      0 rather than 1, flagged explicitly rather than hidden. A separate M.S. in Hospitality
+      Management exists but isn't accepting applications and is not a PhD regardless.
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 73
+    unit: "%"
+    source:
+      label: "Temple University Common Data Set 2025-2026, Sections B4-B21"
+      url: "https://ira.temple.edu/sites/ira/files/media/document/CDS%202025-26_Temple%20University_0.pdf"
+      publisher: Temple University Institutional Research & Assessment
+      asOfDate: "2026-04-09"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide, 150%-of-normal-time rate for the Fall 2019 cohort; the Fall 2018 cohort (75%) matches NCES College Navigator's figure for the same cohort. Not STHM-specific.
+  retentionRate:
+    value: 82
+    unit: "%"
+    source:
+      label: "Temple University Common Data Set 2025-2026, Section B22"
+      url: "https://ira.temple.edu/sites/ira/files/media/document/CDS%202025-26_Temple%20University_0.pdf"
+      publisher: Temple University Institutional Research & Assessment
+      asOfDate: "2026-04-09"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide full-time first-to-second-year retention, Fall 2024 cohort (4,850 entering, 3,966 retained to Fall 2025); NCES College Navigator shows a close 83% for the one-year-older cohort. Not STHM-specific.
+  facultyStudentRatio:
+    value: 15
+    unit: students per faculty
+    source:
+      label: "Temple University Common Data Set 2025-2026, Section I-2"
+      url: "https://ira.temple.edu/sites/ira/files/media/document/CDS%202025-26_Temple%20University_0.pdf"
+      publisher: Temple University Institutional Research & Assessment
+      asOfDate: "2026-04-09"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide figure (Fall 2025, FTE basis, excludes stand-alone graduate/professional programs). NCES College Navigator separately shows 12:1, likely a CDS-vs-IPEDS methodology difference; the more recent, explicitly-dated CDS figure was used as primary.
+  facultyDoctorateRate:
+    value: 65.4
+    unit: "%"
+    source:
+      label: "STHM's own faculty directory"
+      url: https://sthm.temple.edu/directory/
+      publisher: Temple University School of Sport, Tourism and Hospitality Management
+      asOfDate: "2025-11-30"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      17 of 26 named STHM faculty individually bio-verified as holding an earned doctorate (not
+      title-guessed): Benjamin Altschuler, Bradley Baker, Betsy Barber, Heather Blackburn, Debra
+      Blair, George Diemer, Daniel Funk, Jonathan Howe, Thilo Kunkel, Lindsey Lee, Xiang Li, Lu Lu, A.
+      Jaime Morales Jr., Chihyung Ok, Elizabeth Taylor, Laurie Wu, Yang Yang. One (Lindsay
+      Martin-Bilbrey, Master's only) is confirmed NOT a doctorate. The remaining 8 of 26 have no
+      degree stated on their bio page (several carry a "Dr." honorific that was deliberately not
+      treated as proof, per this project's no-title-guessing rule) and are excluded from the
+      numerator rather than assumed. Note STHM has no hospitality-only faculty subset on its own
+      site, so this count covers the whole combined Sport/Tourism/Hospitality roster.
+
+costOfAttendance:
+  totalCost:
+    value: 46506
+    unit: USD/year
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 216339)"
+      url: "https://nces.ed.gov/collegenavigator/?q=Temple+University&s=all&id=216339"
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      In-state, 2024-2025 total cost of attendance (on-campus/off-campus-not-with-family figure; a
+      separate $28,816/year figure applies for students living with family). Temple's own 2025-2026
+      Common Data Set left its cost-of-attendance section blank this cycle (deferred to July 2026),
+      so NCES College Navigator was used per this project's fallback convention; not independently
+      cross-checked against a second source. University-wide, not STHM-specific.
+  netPrice:
+    value: 28088
+    unit: USD/year
+    byIncomeBracket:
+      "0-30000": 22694
+      "30001-48000": 23431
+      "48001-75000": 26534
+      "75001-110000": 29397
+      "110001-plus": 34947
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 216339), Net Price section"
+      url: "https://nces.ed.gov/collegenavigator/?q=Temple+University&s=all&id=216339"
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: IPEDS average net price for full-time, first-time, in-state undergraduates receiving grant/scholarship aid, 2023-24. University-wide, not STHM-specific.

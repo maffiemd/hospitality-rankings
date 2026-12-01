@@ -1,0 +1,195 @@
+slug: must-macau
+name: Bachelor of Hotel Management
+institution: Macau University of Science and Technology — Faculty of Hospitality and Tourism Management (FHTM)
+country: China (Macau)
+region: Asia-Pacific
+website: https://fhtm.must.edu.mo/
+degreeName: Bachelor of Hotel Management (BHM)
+
+outcomes:
+  startingSalary:
+    value: 21070
+    unit: USD/year
+    source:
+      label: "2021/2022 Academic Year Graduate Employment Survey Summary"
+      url: "https://www.must.edu.mo/images/CECP/2021-2022畢業生問卷調查報告_網上公開中文英版.pdf"
+      publisher: MUST Centre for Entrepreneurship and Career Planning (CECP)
+      asOfDate: "2023-12-01"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: >-
+      Computed by weighting the survey's binned MOP monthly-salary ranges against the 15 FHTM
+      bachelor's-degree respondents only (the report's undergraduate column, separate from 38
+      master's/doctoral respondents), then converting MOP to USD at an approximate rate of ≈8.03
+      MOP/USD. This is FHTM-wide (covers the faculty's three bachelor's programs, not BHM
+      specifically), a small sample (n=15), and based on bracket-midpoint estimation, not an exact
+      figure.
+  employmentRate:
+    value: 55.79
+    unit: "%"
+    source:
+      label: "2021/2022 Academic Year Graduate Employment Survey Summary"
+      url: "https://www.must.edu.mo/images/CECP/2021-2022畢業生問卷調查報告_網上公開中文英版.pdf"
+      publisher: MUST Centre for Entrepreneurship and Career Planning (CECP)
+      asOfDate: "2023-12-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      Sum of "Employment" (52.63%), "Further Study & Employment," and "Employment &
+      Entrepreneurship" statuses among FHTM respondents one year after graduation (2021/2022
+      cohort); the narrower "Employment" status alone is 52.63%. Remaining respondents: 34.74%
+      further study only, 8.42% between jobs/seeking, 1.05% entrepreneurship only. FHTM-wide, not
+      BHM-specific.
+  recruiterReputationScore:
+    value: 38.5
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2026 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://www.topuniversities.com/university-subject-rankings/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data aggregator; QS's own site returned HTTP 403 to automated fetch)
+      asOfDate: "2026-03-25"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: MUST's full 2026 row per the aggregator mirror — Academic Reputation 48.2, Citations per Paper 69.1, Employer Reputation 38.5 — sits in the unranked 51-100 band; not independently cross-checked against QS's own site directly.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    value: 800
+    unit: hours
+    source:
+      label: "Bachelor of Hotel Management — program page"
+      url: https://fhtm.must.edu.mo/id-1725/program/view/id-265.html?locale=en_US
+      publisher: MUST Faculty of Hospitality and Tourism Management
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      "Advanced Internship and Project" (BHM1944, 15 credits, Year 4 Semester 2) requires 800 hours
+      of off-campus internship plus an internship report, per the current study plan. Two shorter
+      on-campus practicums (≤90 hours each) are course-embedded and not included in this figure. A
+      separate, unrelated "Bachelor of Hospitality Management" run by MUST's School of Liberal Arts
+      also uses an 800-hour internship — not conflated with this BHM program.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked 2026-11-30 via sub-agent research, with Galaxy Entertainment, SJM Holdings, and Melco
+      Resorts specifically targeted given MUST's Macau location: no current C-suite/EVP executive's
+      public bio credited an FHTM degree. One near-miss was found and excluded — a Wynn Resorts
+      (Macau) "Director of Mass Marketing" with a MUST-affiliated bio, below the C-suite/EVP bar.
+      This check did not complete a full sweep of all 45 companies before the research session's
+      search budget ran out — a partial, not exhaustive, negative result. Left unscored rather than
+      scored at zero — see the industryLeadershipCount comment in lib/schema.ts.
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: Not found. MUST's own admissions/regulations pages give the application process but no admit-rate statistic; third-party aggregator estimates (uniRank "50-59%," EduRank "~40%") aren't sourced to MUST data and weren't used.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: Not applicable. Macau undergraduate admission at MUST runs through its own direct-admission process and separate examination tracks for mainland/local students; no official SAT/ACT percentile-equivalence table was located.
+
+academicResearch:
+  facultyPubCitationIndex:
+    value: 23456
+    unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex author records matched to this program's current faculty directory"
+      url: https://openalex.org
+      publisher: OpenAlex (processed by this project's pipeline — see methodology)
+      asOfDate: "2026-11-30"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      Sum of career cited_by_count across 23 of 51 current named FHTM academic staff matched to an
+      OpenAlex author record by name + institution, individually cross-checked against research
+      topics to exclude field-mismatched homonyms (common for Chinese/Korean surnames) — catches
+      included excluding a Korean food scientist, an entomologist, and an automotive/robotics
+      researcher who all surfaced as top namesake matches but clearly weren't the intended FHTM
+      faculty member. 28 of 51 names were skipped as unmatched or ambiguous rather than guessed. Top
+      contributors: Kim Jinkyung "Jenny" Kim (5,457 citations); Amr Al-Ansi (4,759); Dean Ben K. Goh
+      (2,652); Wong Weng Chou "Jose" (2,451); Felix Elvis Otoo (1,459). Given the unmatched majority,
+      treat this total as a conservative lower bound, not a complete count.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. A named, dated fund exists (the SEG-FHTM Research Fund, a Swiss Education Group
+      collaboration with César Ritz Colleges Switzerland, awarded Nov 2026) but its article discloses
+      no funding amount. Macau's Science and Technology Development Fund (FDCT) grant registry shows
+      several grants that couldn't be confidently attributed to FHTM/tourism research without opening
+      each grant's own page.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Doctor of Philosophy in Tourism Management (DPTM)"
+      url: "https://www.must.edu.mo/images/Admission/files/FHTM_2024.pdf"
+      publisher: MUST Faculty of Hospitality and Tourism Management
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: TedQual-certified 3-year PhD with specializations including Hospitality Management, MICE Management, Gaming Management, Cultural Heritage Management, and Sustainable Tourism Development.
+
+academicQuality:
+  sixYearGraduationRate:
+    unit: "%"
+    confidence: low
+    notes: Not found. Macau government yearbook (DSEDJ/GCS) tertiary-education statistics include enrollment/graduate-count figures but no cohort graduation-rate percentage, for MUST or system-wide, within the research session's budget.
+  retentionRate:
+    unit: "%"
+    confidence: low
+    notes: Not found. The only "retention" data surfaced in Macau government statistics concerned K-12 grade repetition, not university retention.
+  facultyStudentRatio:
+    value: 44.4
+    unit: students per faculty
+    source:
+      label: "Times Higher Education — World University Rankings 2027, Macau University of Science and Technology profile ('Students per staff')"
+      url: https://www.timeshighereducation.com/world-university-rankings/macau-university-science-and-technology
+      publisher: Times Higher Education
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: University-wide figure; THE doesn't publish a faculty-level ratio for FHTM/BHM specifically.
+  facultyDoctorateRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not reliably found. Only 7 of 51 named FHTM academic staff were individually bio-verified:
+      5 held a doctorate (Wong Weng Chou/Jose, Pan Su Ying, Yang Kaihan/Khan, Zhou Yang, Chau Shuk
+      Mun/Salott, all Professor/Associate/Assistant Professor rank) and 2 did not (Teng Shu-Peng/
+      Clark and Mary Judalee Pestano Ote, both Instructor rank, master's/bachelor's only). A
+      rank-based extrapolation to the full 51-person roster was considered but not used — reporting a
+      rate from this small, non-random 7-person sample as if it represented the whole faculty would
+      overstate precision, consistent with this dataset's convention elsewhere. Left blank.
+
+costOfAttendance:
+  totalCost:
+    value: 26667
+    unit: USD/year
+    source:
+      label: "Tuition Fee Table for Pre-University and Undergraduate Programmes 2026/2027 (non-Macao residents), combined with an international-student living-cost estimate"
+      url: "https://www.must.edu.mo/images/Admission/files/PreUBachelorFT_Non_Macao_residents_EN.pdf"
+      publisher: Macau University of Science and Technology
+      asOfDate: "2026-06-17"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: >-
+      Composite, with a real data-vintage mismatch flagged explicitly. Tuition: current, official,
+      non-Macao-resident rate of HKD 163,000/year (first year; the fee schedule notes ~5%/year
+      increases), effective 17 June 2026. Living costs: no current bundled figure exists, so this
+      uses MUST's own international-admissions estimate of ~HKD 30,000/year living expenses +
+      ~HKD 15,000/year dormitory = HKD 45,000/year — but that page is dated 2017/2018 and is very
+      likely understated at 2026 prices, so mixing it with the current tuition figure materially
+      understates the true current total. Combined: HKD 208,000/year, converted to USD at the fixed
+      HKD/USD peg of 7.8 ≈ $26,667. For context, the Macao-resident rate is far lower (MOP
+      41,800/year tuition), giving an estimated combined total of ≈$10,978/year on the same stale
+      living-cost assumption.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: Not found. No aid, discount, or average-net-price data for this program was located.

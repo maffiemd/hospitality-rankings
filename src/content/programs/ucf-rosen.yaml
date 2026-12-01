@@ -1,0 +1,229 @@
+slug: ucf-rosen
+name: B.S. in Hospitality Management
+institution: University of Central Florida — Rosen College of Hospitality Management
+country: United States
+region: US
+website: https://hospitality.ucf.edu/
+degreeName: B.S. in Hospitality Management
+
+outcomes:
+  startingSalary:
+    value: 62500
+    unit: USD/year
+    source:
+      label: "Rosen College — Facts"
+      url: https://hospitality.ucf.edu/facts/
+      publisher: UCF Rosen College of Hospitality Management (self-reported)
+      asOfDate: "2024-07-01"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: >-
+      Rosen's own "Facts" page (also reproduced in its Summer 2024 Fact Sheet PDF) states a range of
+      $50,000-$75,000/year rather than a single point estimate; this entry records the range's
+      midpoint. Self-reported by the college with no disclosed survey methodology. A separately
+      cited $57,000 NACE figure on the same page is a national hospitality-major average, not a
+      UCF-specific number, and wasn't used.
+  employmentRate:
+    value: 97
+    unit: "%"
+    source:
+      label: "Rosen College — Facts"
+      url: https://hospitality.ucf.edu/facts/
+      publisher: UCF Rosen College of Hospitality Management (self-reported)
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: Self-reported by the college (Fall 2024 data per the Facts page), with no disclosed survey methodology or response rate.
+  recruiterReputationScore:
+    value: 42.5
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2026 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://www.topuniversities.com/university-subject-rankings/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data aggregator; QS's own site returned HTTP 403 to automated fetch)
+      asOfDate: "2026-03-25"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: UCF ranked 27th overall in the 2026 Hospitality & Leisure Management subject table per the aggregator mirror; the specific Employer Reputation sub-score (42.5) couldn't be cross-checked against QS's own site directly due to the 403 block, so treat as provisional pending a manual check.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    value: 500
+    unit: hours
+    source:
+      label: "Rosen College — Internships & Jobs"
+      url: https://hospitality.ucf.edu/students/internships-jobs/
+      publisher: UCF Rosen College of Hospitality Management
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      Hospitality Management BS requires a three-course internship sequence: Internship I (HFT 3940,
+      career-prep only, 0 work hours), Internship II (HFT 4941, 250 hours), Internship III (HFT 4944,
+      250 hours) — total 500 required work hours, cross-checked against an archived degree sheet
+      confirming the three-course structure. Exact current credit-hour value per course not
+      independently re-confirmed against the live catalog (an older sheet lists 1 credit hour each).
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked 2026-11-30 via sub-agent research across the same neutrally selected 45-company
+      sample used for every program in this dataset, including Rosen's own Dean's Advisory Board
+      and alumni pages: no current C-suite/EVP executive's public bio credited a Rosen College
+      degree. Several near-misses were found and excluded as not meeting the bar: Derek De Salvia
+      (EVP/Chief Customer Officer at Hilton Grand Vacations — a separate public company from
+      "Hilton Worldwide" on the sample list), Barry Bloom (EVP/COO at Xenia Hotels & Resorts, not
+      on the list), and Frank Santos (CEO of the separate private company Rosen Hotels & Resorts,
+      not on the list). Left unscored rather than scored at zero — see the industryLeadershipCount
+      comment in lib/schema.ts.
+
+admissions:
+  acceptanceRate:
+    value: 42.8
+    unit: "%"
+    source:
+      label: "University of Central Florida Common Data Set 2025-2026, Section C1"
+      url: https://analytics.ucf.edu/wp-content/uploads/2026/07/Common-Data-Set-2025-2026.pdf
+      publisher: UCF Institutional Research / Analytics and Integrated Planning
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide rate (25,522 admitted of 59,629 first-time first-year applicants, Fall 2025 cohort); Rosen College does not publish its own acceptance rate.
+  satActEquivalent:
+    value: 89
+    unit: "percentile, national test-taking cohort (SAT Nationally Representative table, College Board)"
+    source:
+      label: "University of Central Florida Common Data Set 2025-2026, Section C9"
+      url: https://analytics.ucf.edu/wp-content/uploads/2026/07/Common-Data-Set-2025-2026.pdf
+      publisher: UCF Institutional Research / Analytics and Integrated Planning
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      University-wide SAT composite median 1280 (Fall 2025 enrolled first-time first-years, 73.9% of
+      cohort submitted SAT) converted via the College Board's own SAT Nationally Representative
+      Percentiles table to the 89th percentile. The same cohort's median ACT composite (28, 25.8%
+      submitted) converts to the 91st percentile via ACT's own National Ranks table; SAT was used as
+      the reported value since it's the majority submission method.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: >-
+      Not sourced this check — OpenAlex's public API returned HTTP 429 (shared-IP free daily budget
+      exhausted, ~22-hour reset window) on every attempt against Rosen's 62-name faculty directory,
+      so no lookups could be completed. This is a tool-access block, not a confirmed absence; a
+      retry after the daily reset (or with an API key) against the pulled roster is the way to
+      complete this field. Faculty most likely to carry high totals, worth prioritizing on retry:
+      Cynthia Mejia (Dean), Manuel Rivera, Alan Fyall, Ady Milman, Abraham Pizam (Emeritus), Robertico
+      Croes (Emeritus), Stephen Pratt, Youcheng Wang, Murat Hancer, Nan Hua, Kevin S. Murphy, Denver
+      Severt.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Hospitality Management (PhD)"
+      url: https://www.ucf.edu/degree/hospitality-management-phd
+      publisher: University of Central Florida
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: Florida's first freestanding doctoral program of this kind, offered directly by Rosen College (60 total credit hours).
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 78
+    unit: "%"
+    source:
+      label: "University of Central Florida Common Data Set 2025-2026, Sections B4-B21"
+      url: https://analytics.ucf.edu/wp-content/uploads/2026/07/Common-Data-Set-2025-2026.pdf
+      publisher: UCF Institutional Research
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide, 150%-of-normal-time rate for the Fall 2019 entering cohort; independently cross-checked at 78% for the Fall 2018 cohort via NCES College Navigator.
+  retentionRate:
+    value: 93.3
+    unit: "%"
+    source:
+      label: "University of Central Florida Common Data Set 2025-2026, Section B22"
+      url: https://analytics.ucf.edu/wp-content/uploads/2026/07/Common-Data-Set-2025-2026.pdf
+      publisher: UCF Institutional Research
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide full-time first-to-second-year retention (6,963 entering Fall 2024, 6,496 retained to Fall 2025); NCES College Navigator shows a close 92% for the same measure.
+  facultyStudentRatio:
+    value: 28
+    unit: students per faculty
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 132903)"
+      url: https://nces.ed.gov/collegenavigator/?id=132903
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      University-wide figure. A rough, unreliable Rosen-specific estimate (~42:1) surfaced from a
+      mismatched-year calculation (2019 faculty headcount against 2021-22 enrollment) and was
+      deliberately not used.
+  facultyDoctorateRate:
+    value: 82.3
+    unit: "%"
+    source:
+      label: "Rosen College of Hospitality Management's own faculty directory"
+      url: https://hospitality.ucf.edu/about/our-people/faculty-directory/
+      publisher: UCF Rosen College of Hospitality Management
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      51 of 62 listed faculty carry a "Dr." title in the college's own directory (School of
+      Hospitality Leadership 26/33; Universal School of Experience Leadership and Innovation 22/26;
+      leadership team 3/3). This is the directory's own title-prefix convention, not an
+      individual-bio-by-bio doctorate-type confirmation for all 62 people, unlike this dataset's usual
+      bar — flagged explicitly rather than presented as fully bio-verified.
+
+costOfAttendance:
+  totalCost:
+    value: 25250
+    unit: USD/year
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 132903)"
+      url: https://nces.ed.gov/collegenavigator/?id=132903
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: In-state, on-campus total cost of attendance (tuition, fees, books, food & housing, other expenses) for the 2024-2025 academic year. University-wide, not Rosen-specific.
+  netPrice:
+    value: 13351
+    unit: USD/year
+    byIncomeBracket:
+      "0-30000": 5816
+      "30001-48000": 7174
+      "48001-75000": 10128
+      "75001-110000": 14902
+      "110001-plus": 17681
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 132903), Net Price section"
+      url: https://nces.ed.gov/collegenavigator/?id=132903
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: IPEDS average net price for full-time, first-time, in-state undergraduates receiving grant/scholarship aid, 2023-24, with its breakdown by family income bracket. University-wide, not Rosen-specific.

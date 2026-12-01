@@ -1,0 +1,240 @@
+slug: okstate-htm
+name: Hospitality and Tourism Management, BSBA
+institution: Oklahoma State University — School of Hospitality and Tourism Management, Spears School of Business
+country: United States
+region: US
+website: https://business.okstate.edu/htm
+degreeName: Bachelor of Science in Business Administration (BSBA) in Hospitality and Tourism Management
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. Checked College Factual's OSU hospitality-management pages three separate times and
+      got three mutually inconsistent figures ($35,878 / $57,048 / $47,756) with no stated cohort
+      year or methodology — a reliability red flag, not a usable source, so none were used. No OSU
+      career-services page discloses a program-specific salary.
+  employmentRate:
+    value: 91
+    unit: "%"
+    source:
+      label: "AACSB Accreditation — Spears School of Business"
+      url: https://business.okstate.edu/about/accreditation
+      publisher: Oklahoma State University, Spears School of Business
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      "91% of the students we have information on had employment, job offers or other plans (such as
+      graduate school) within six months of graduation" — Class of 2023 BSBA graduates, 68.5%
+      response rate (769 of 1,120). This is Spears School-wide across all BSBA majors, not
+      HTM-specific.
+  recruiterReputationScore:
+    unit: "0-100"
+    confidence: low
+    notes: >-
+      OSU's Hospitality & Leisure Management program is confirmed in the QS World University
+      Rankings by Subject 2024 table, rank band 51-100 (OSU's own release; cross-checked against a
+      topuniversities.com search snippet), but the specific Employer Reputation indicator score
+      couldn't be reliably extracted — topuniversities.com's subject table is heavily JS-rendered and
+      five separate page fetches never aligned OSU's row with its per-indicator scores. One unverified
+      layout-based guess (37.3) surfaced during research but is explicitly not reported, per the
+      tool's own flag that it was unconfirmed. Left blank rather than using an unconfirmed number.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: >-
+      A required internship course is confirmed — HTM 3443 "Hospitality and Tourism Industry
+      Internship," 3 credit hours, prerequisite BADM 2111 and instructor permission (per the official
+      course catalog and the current BSBA degree sheet) — but no specific hour count is stated in the
+      course description itself. A secondary mirror page once showed a "480 hours" prior-work-
+      experience prerequisite, but a direct re-fetch of the production internship-information page
+      didn't reproduce that text; a separately seen "320 hours" figure couldn't be independently
+      verified via a direct quote from any page fetched. The 3-credit course requirement itself is
+      confirmed; no hour value is entered given the conflicting, unverified figures.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked 2026-11-30 via sub-agent research, prioritizing the US-headquartered companies in the
+      45-company sample: no current C-suite/EVP executive's public bio credited an OSU hospitality
+      degree. Two near-misses were found and excluded — Jeff McIntyre (OSU Hospitality Hall of Fame
+      honoree, partner/president of Benchmark Hospitality, a company not on the sample list) and
+      Robert Watson (GM of Hilton Austin, a property-level not corporate-executive role). The
+      mostly non-US-headquartered companies on the list weren't separately checked — a narrower
+      sweep than the full 45-company checks done for some other programs in this dataset. Left
+      unscored rather than scored at zero — see the industryLeadershipCount comment in
+      lib/schema.ts.
+
+admissions:
+  acceptanceRate:
+    value: 75.0
+    unit: "%"
+    source:
+      label: "Oklahoma State University Common Data Set 2024-2025, Part C1"
+      url: https://ira.okstate.edu/site-files/documents/cds/cds2425.pdf
+      publisher: OSU Institutional Research & Analytics
+      asOfDate: "2024-09-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide rate (18,693 admitted of 24,910 first-time first-year applicants, Fall 2024 cycle); HTM-specific rate not published.
+  satActEquivalent:
+    value: 77
+    unit: "percentile, national test-taking cohort (ACT National Ranks table)"
+    source:
+      label: "Oklahoma State University Common Data Set 2024-2025, Part C9"
+      url: https://ira.okstate.edu/site-files/documents/cds/cds2425.pdf
+      publisher: OSU Institutional Research & Analytics
+      asOfDate: "2024-09-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      University-wide ACT composite median 23 (Fall 2024 entering class, 64.8% of enrollees
+      submitted ACT — the majority submission method) converts to the 77th percentile via ACT's own
+      current National Ranks table (2026-2027 edition, based on 2024-2026 HS graduate cohorts — a
+      slight 1-2 year cohort mismatch with OSU's Fall 2024 class). The same cohort's median SAT
+      composite (1150, only 20.4% submitted) converts to the 74th percentile nationally via the
+      College Board's own table.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: >-
+      Not sourced this check — OpenAlex's public API returned HTTP 429 (shared-IP free daily budget
+      exhausted, ~22-hour reset window) on every attempt against the School of HTM's 16-name faculty
+      directory (Kyle Bunds, Silvio Ceschini, Yeasun Chung, Mark Cochran, Tony Collins, Matt Coyne,
+      Jinyoung Im, Ashley Peterson, Hailin Qu, Courtney Suess Raeisinafchi, Steve Ruby, Bill Ryan,
+      Lisa Slevitch, Willie Tao, Brij Thapa, Steven West). A Semantic Scholar fallback was tried but
+      returned multiple same-named, unaffiliated author records too ambiguous to match reliably. A
+      retry after the daily reset (or with an API key) against this named roster is the way to
+      complete this field.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Future Graduate Students — Business Administration, Hospitality and Tourism Management option"
+      url: https://business.okstate.edu/htm/future-graduate-students/
+      publisher: Oklahoma State University, School of Hospitality and Tourism Management
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: A Doctoral program in Business Administration with a Hospitality and Tourism Management option is listed on the school's own graduate-programs page.
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 68.61
+    unit: "%"
+    source:
+      label: "Oklahoma State University Common Data Set 2024-2025, Part B"
+      url: https://ira.okstate.edu/site-files/documents/cds/cds2425.pdf
+      publisher: OSU Institutional Research & Analytics
+      asOfDate: "2024-09-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      University-wide, 150%-of-normal-time rate for the 2018 entering cohort; cross-checked at a
+      close 68.77% via the US Dept of Education College Scorecard API. NCES College Navigator itself
+      was unreachable this research session (persistent timeouts/422s), so these IPEDS-sourced
+      equivalents were used instead. Not HTM-specific.
+  retentionRate:
+    value: 84.80
+    unit: "%"
+    source:
+      label: "Oklahoma State University Common Data Set 2024-2025, Part B22"
+      url: https://ira.okstate.edu/site-files/documents/cds/cds2425.pdf
+      publisher: OSU Institutional Research & Analytics
+      asOfDate: "2024-09-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide full-time first-to-second-year retention, Fall 2023 cohort to Fall 2024; cross-checked at a close 84.78% via the College Scorecard API. Not HTM-specific.
+  facultyStudentRatio:
+    value: 19
+    unit: students per faculty
+    source:
+      label: "Oklahoma State University Common Data Set 2024-2025, Part I-2"
+      url: https://ira.okstate.edu/site-files/documents/cds/cds2425.pdf
+      publisher: OSU Institutional Research & Analytics
+      asOfDate: "2024-09-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide figure (23,241 students / 1,207 faculty, Fall 2024); cross-checked exactly via the College Scorecard API. Not HTM-specific.
+  facultyDoctorateRate:
+    value: 37.5
+    unit: "%"
+    source:
+      label: "School of Hospitality and Tourism Management's own faculty directory"
+      url: https://business.okstate.edu/departments_programs/htm/meet_the_department
+      publisher: Oklahoma State University, School of Hospitality and Tourism Management
+      asOfDate: "2026-11-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      6 of 16 named faculty individually bio-verified as holding a research doctorate (Yeasun Chung,
+      Lisa Slevitch, Brij Thapa, Willie Tao, Jinyoung Im, and Courtney Suess Raeisinafchi on a weaker
+      "Dr." title basis without a named institution/year). 6 of 16 are individually confirmed NOT to
+      hold one (Silvio Ceschini and Mark Cochran hold master's degrees; Tony Collins and Ashley
+      Peterson hold MBAs; Steven West is an in-progress doctoral candidate; Steve Ruby holds a JD, a
+      professional not research doctorate). The remaining 4 of 16 (Kyle Bunds, Matt Coyne, Hailin Qu,
+      Bill Ryan) couldn't be individually bio-verified — their department-page listings link only to
+      LinkedIn or have no bio link — and are excluded from the numerator rather than assumed, even
+      though all four hold senior tenure-track or emeritus titles that would typically require a
+      terminal doctorate at an AACSB-accredited R1 business school. The true rate likely undercounts
+      for this reason.
+
+costOfAttendance:
+  totalCost:
+    value: 28615
+    unit: USD/year
+    source:
+      label: "College Scorecard API — cost of attendance (academic year)"
+      url: https://collegescorecard.ed.gov/data/
+      publisher: U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      NCES College Navigator was unreachable this research session (persistent timeouts/422s on
+      every attempt), so the College Scorecard API's cost-of-attendance field was used instead; its
+      exact vintage year isn't independently confirmed (likely 2023-24 or 2024-25). A separately
+      computed sum of individual Common Data Set 2024-25 line items (tuition + required fees + food &
+      housing + books/supplies + transportation + other) gives a lower $25,955 — the two diverge by
+      about $2,700 and neither is a single clean citable "total" line; this entry uses the Scorecard
+      figure as the more directly comparable single-field value. University-wide, not HTM-specific.
+  netPrice:
+    value: 17058
+    unit: USD/year
+    byIncomeBracket:
+      "0-30000": 12518
+      "30001-48000": 12445
+      "48001-75000": 13913
+      "75001-110000": 19296
+      "110001-plus": 24910
+    source:
+      label: "College Scorecard API — net price by income bracket"
+      url: https://collegescorecard.ed.gov/data/
+      publisher: U.S. Department of Education
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      Official federal data, but the exact vintage year of the API's "latest" snapshot isn't
+      independently pinned down — comparing against the API's discrete-year fields ($13,188 for
+      2021, $14,505 for 2022, $16,378 for 2023, none matching $17,058 exactly) implies "latest" is a
+      newer year than any of those three. University-wide, not HTM-specific.

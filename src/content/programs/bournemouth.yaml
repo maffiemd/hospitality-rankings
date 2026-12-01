@@ -1,0 +1,203 @@
+slug: bournemouth
+name: BA (Hons) International Tourism & Hospitality Management
+institution: Bournemouth University — Department of Tourism and Hospitality, Bournemouth University Business School
+country: United Kingdom
+region: Europe
+website: https://www.bournemouth.ac.uk/study/courses/ba-hons-international-tourism-hospitality-management-0
+degreeName: BA (Hons) International Tourism & Hospitality Management
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. Discover Uni's course page for this course explicitly states no 15-months-after-
+      graduation salary figure is available, citing small course size/insufficient survey responses.
+      The only nearby figure on the same page (median £26,000, 3 years after graduation, 2015-17
+      cohorts) measures a different time window than this project's convention and wasn't used.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: Not found, same reason as startingSalary — Discover Uni states no 15-months "in work or further study" figure is available for this specific course.
+  recruiterReputationScore:
+    value: 49.1
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2025 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://www.topuniversities.com/university-subject-rankings/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data aggregator; QS's own site returned HTTP 403 to automated fetch)
+      asOfDate: "2025-03-25"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: >-
+      Per the aggregator mirror, Bournemouth tied 23rd overall (score 61.3) in the 2025 edition, with
+      an Employer Reputation sub-score of 49.1. This conflicts with Bournemouth's own marketing claim
+      of "17th in the world" for this subject found elsewhere — the discrepancy is unresolved since
+      QS's own site couldn't be loaded directly to arbitrate.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: >-
+      Discover Uni's "Placement year" field for this course is "Optional." Bournemouth's own course
+      materials (via aggregator mirrors, since the university's course pages block automated fetch)
+      describe an optional 4-year route with a minimum 30-week work placement, versus a standard
+      3-year route with no placement requirement. No specific weekly-hours figure is published
+      anywhere found (only the 30-week minimum), so left blank per this project's convention.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked 2026-11-30 via sub-agent research: no current C-suite/EVP executive's public bio
+      credited a Bournemouth hospitality degree, based on checking IHG, Compass Group, TUI Group, and
+      Mandarin Oriental specifically (the UK-headquartered companies in the sample) plus a general
+      search for Bournemouth-credentialed executives. This check did not complete a full sweep of all
+      45 companies before the research session's web-search budget ran out — a partial, not
+      exhaustive, negative result. Left unscored rather than scored at zero — see the
+      industryLeadershipCount comment in lib/schema.ts.
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: Not found. Bournemouth, like other UK universities, doesn't publish an admissions acceptance rate — same convention as this dataset's other UK programs.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: >-
+      Bournemouth uses UK A-Levels/UCAS Tariff, not SAT/ACT. The typical offer for 2026 entry is
+      104-120 UCAS Tariff points (A-Level grades BCC-BBB, minimum of two A-Levels), consistent across
+      UCAS and two independent course-aggregator listings (a 2027-entry listing shows a higher
+      112-128/BBC-ABB band for the following cycle). No official UK national percentile table exists
+      for A-Level grades or UCAS Tariff points, so the percentile value is left blank; see
+      methodology.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: >-
+      Not sourced this check — OpenAlex's public API returned HTTP 429 (shared-IP free daily budget
+      exhausted) on every attempt against the department's 32-name faculty directory (pulled from the
+      department's own staff page, which itself carries no visible as-of date — a related page on the
+      same subdomain is dated 2016, so some staleness risk exists, though a spot-check of several
+      names against 2025-dated conference materials corroborated them as still active). As unverified
+      context only (not an OpenAlex figure, not used as the reported value): conflicting Google
+      Scholar citation totals for Prof. Dimitrios Buhalis alone ranged from ~12,000 to ~79,000 across
+      different undated BU profile pages — too inconsistent to use. A retry after OpenAlex's daily
+      reset (or with an API key) against the named roster is the way to complete this field.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Department of Tourism and Hospitality — research degrees"
+      url: https://microsites.bournemouth.ac.uk/tourism/?p=3390
+      publisher: Bournemouth University
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: The department describes "a long history of tourism and hospitality PhD provision," corroborated by UCAS's current PhD course listing for Bournemouth University Business School.
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 88.3
+    unit: "%"
+    source:
+      label: "Student Outcomes Data Dashboard, 2026-2 release — Completion indicator (UKPRN 10000824)"
+      url: https://www.officeforstudents.org.uk/data-and-analysis/student-outcomes-data-dashboard/
+      publisher: Office for Students (OfS)
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      Full-time, First Degree, "Taught"-population completion rate (OfS's genuine UK equivalent of
+      IPEDS's 150%-of-normal-time measure) for the 2017-2020 entrant cohort (n=15,650) — the most
+      recent cohort year the current OfS release covers, against a sector benchmark of 87.8%.
+      University-wide, not department-specific. A separate "Partnership" population row for BU's
+      partner-college students (91.7%) wasn't used since this field asks for the university-wide
+      figure.
+  retentionRate:
+    value: 93
+    unit: "%"
+    source:
+      label: "BA (Hons) International Tourism & Hospitality Management — course data"
+      url: https://www.discoveruni.gov.uk/course-details/10000824/BAITHMS_N840/FullTime
+      publisher: Discover Uni (Office for Students / HESA)
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: Discover Uni's "after 1 year on the course" continuation figure (93% still on the course or completed), 2023-24 entrant cohort, n=70 — course-specific.
+  facultyStudentRatio:
+    value: 18.8
+    unit: students per faculty
+    source:
+      label: "Times Higher Education — World University Rankings 2027, Bournemouth University profile ('Students per staff')"
+      url: https://timeshighereducation.com/world-university-rankings/bournemouth-university
+      publisher: Times Higher Education
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: University-wide figure, not department-specific (15,605 total students, 24% international per the 2027 profile). A 2025-edition capture of the same profile showed a slightly different 18.3.
+  facultyDoctorateRate:
+    value: 78.1
+    unit: "%"
+    source:
+      label: "Department of Tourism and Hospitality's own staff directory"
+      url: https://microsites.bournemouth.ac.uk/tourism/staff/
+      publisher: Bournemouth University
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: >-
+      25 of 32 named staff carry a "Dr" (19) or "Professor" (6) title in the department's own
+      directory — a title-prefix inference, not an individual bio-by-bio doctorate-type confirmation
+      for all 32, unlike this dataset's usual bar. The directory page also carries no visible as-of
+      date, so some roster-staleness risk exists. Flagged explicitly as an estimate pending fuller
+      verification.
+
+costOfAttendance:
+  totalCost:
+    value: 38687
+    unit: USD/year
+    source:
+      label: "BA (Hons) International Tourism & Hospitality Management — Fees, combined with UK student-visa minimum maintenance funding"
+      url: https://www.bournemouth.ac.uk/study/courses/ba-hons-international-tourism-hospitality-management-0
+      publisher: Bournemouth University (tuition) and UK Government/Home Office (maintenance funding minimum)
+      asOfDate: "2026-11-30"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      Composite, not a single published total. Tuition: £19,635/year international, 2026/27 entry
+      (UK home rate £9,790/year, for reference only), per UCAS and Complete University Guide course
+      listings (Bournemouth's own course page blocks automated fetch). Living costs: no official
+      university figure was found, so this uses the UK Home Office's student-visa minimum maintenance
+      funding from gov.uk/student-visa/money: £1,203/month for up to 9 months outside London
+      (Bournemouth counts as outside London) = £10,827/year — a regulatory visa-eligibility floor,
+      not a cost-of-living estimate, so this total likely understates real cost of attendance, same
+      caveat as this project's Surrey entry. Note this rate was reportedly about to rise (to a
+      London-equivalent of £1,570/month per third-party reports) right around the date this was
+      checked, though gov.uk's own live page still showed the lower rate at the time of reading.
+      £19,635 + £10,827 = £30,462, converted to USD at an approximate rate of £1 = $1.27 ≈ $38,687.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. Bournemouth's international scholarship pages list only named, fixed-value awards (a
+      £4,500 BU Academic Excellence Scholarship International; a £2,500 BU International Partnership
+      Scholarship tied to specific partner institutions) — no page describes an average net price.
+      Consistent with this dataset's convention for Surrey, Oxford Brookes, and PolyU, which all came
+      back not found here too.

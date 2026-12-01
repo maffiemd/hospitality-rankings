@@ -1,0 +1,247 @@
+slug: manchester-met
+name: BSc (Hons) International Hospitality and Tourism Business Management
+institution: Manchester Metropolitan University — Department of Operations, Technology, Events and Hospitality Management (OTEHM), Business School
+country: United Kingdom
+region: Europe
+website: https://www.mmu.ac.uk/study/undergraduate/course/bsc-international-hospitality-and-tourism-business-management
+degreeName: BSc (Hons) International Hospitality and Tourism Business Management
+
+outcomes:
+  startingSalary:
+    value: 34290
+    unit: USD/year
+    source:
+      label: "International Hospitality and Tourism Business Management — course data"
+      url: https://www.discoveruni.gov.uk/course-details/10004180/K1103/Full-time
+      publisher: Discover Uni (Office for Students / HESA Graduate Outcomes survey)
+      asOfDate: "2025-01-01"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: >-
+      Discover Uni explicitly states this median-£27,000 figure is substituted from "all full-time
+      Business and management graduates from the university" (365 respondents, 53% response rate,
+      2023-24 graduating cohort, surveyed 15 months out) rather than this specific course's own
+      number, because the course is too new/small for its own reliable figure. Converted to USD at
+      an approximate rate of £1 = $1.27 (consistent with the rate used elsewhere in this project).
+  employmentRate:
+    value: 88
+    unit: "%"
+    source:
+      label: "International Hospitality and Tourism Business Management — course data"
+      url: https://www.discoveruni.gov.uk/course-details/10004180/K1103/Full-time
+      publisher: Discover Uni (Office for Students / HESA Graduate Outcomes survey)
+      asOfDate: "2025-01-01"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: >-
+      Same substitution caveat as startingSalary: this is the university-wide Business and
+      management subject-group figure (720 respondents, 53% response rate, 2023-24 cohort), not a
+      course-specific number — Discover Uni states the course itself is too new to have its own
+      figure yet.
+  recruiterReputationScore:
+    value: 44.0
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2025 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://www.topuniversities.com/university-subject-rankings/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data aggregator; QS's own site returned HTTP 403 to automated fetch)
+      asOfDate: "2025-03-25"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: >-
+      QS's Employer Reputation indicator score (not the composite subject rank) for the 2025
+      Hospitality & Leisure Management subject table, where Manchester Met placed in the 51-100
+      band (Academic Reputation 51.9, Employer Reputation 44.0, Citations per Paper 84.2). Sourced
+      via a third-party aggregator across two independent fetches with matching numbers, since
+      QS's own site blocked automated access — flagged for a manual browser double-check before
+      being treated as fully confirmed. A separate, apparently newer 2026-edition band (also
+      51-100) showed different unlabeled score pairs (46.4/36.5) that couldn't be confidently
+      mapped to indicator names, so it wasn't used.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: >-
+      Discover Uni's course-details field lists "Placement year: Not available" (no data). MMU's
+      own course page describes "work-integrated learning through business simulations,
+      industry-led projects, internships, and placements" plus a discretionary "Rise at Manchester
+      Met" credit scheme for internships/volunteering, but states no compulsory/optional
+      designation and no hour or week count anywhere found. Left blank.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked 2026-11-30 via sub-agent research across the same neutrally selected 45-company
+      sample used for every program in this dataset: no current C-suite/EVP executive's public bio
+      credited a Manchester Met hospitality degree specifically. Two non-executive hospitality
+      alumni were found and excluded as not meeting the bar (General Manager and Business
+      Development Manager roles, not C-suite/EVP, and not at one of the 45 companies); IHG's actual
+      senior leadership was individually checked by name and none holds a Manchester Met degree
+      (one, Richard Solomons, attended the separate University of Manchester). Left unscored rather
+      than scored at zero — see the industryLeadershipCount comment in lib/schema.ts.
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not publicly disclosed by Manchester Met or UCAS. Only conflicting third-party aggregator
+      estimates exist (ranging roughly 53%-81% across different sites), none citing a primary
+      university or UCAS source, so none were used — same convention as this dataset's other UK
+      programs (Surrey, Oxford Brookes). Left blank.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: >-
+      Manchester Met uses the UK A-Level/UCAS Tariff system, not SAT/ACT. The course's own entry
+      requirements list a typical offer of 104-112 UCAS Tariff points (roughly BCC-BBC at
+      A-Level), for the current displayed (2027) entry cycle. No official UK national percentile
+      table exists for A-Level grades or UCAS Tariff points among accepted applicants — same
+      convention already used for Surrey/Oxford Brookes in this dataset. Left blank rather than
+      estimating one; see methodology.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: >-
+      Checked against the 5 staff grouped under the "Hospitality" heading within the department's
+      own staff directory (Sonia Anderson, Chiranjeewa Atapattu, Cara Johnson, Christopher
+      Mitchell, Stewart Morrell) — the department itself (OTEHM) also covers Events,
+      Operations/Project Management, and Technology/Analytics staff unrelated to hospitality, so
+      only the hospitality-labeled subgroup was used. None could be confidently matched to a
+      genuine, attributable OpenAlex author record: Anderson and Mitchell returned zero matches;
+      Johnson has no discoverable staff bio page at all; Atapattu's only OpenAlex records (2) are
+      low-confidence/ambiguous (no institution listed, 0-2 works); Morrell's one OpenAlex record
+      carries a stale 1999 MMU affiliation inconsistent with his own bio (FHEA fellowship only
+      since 2022), so it was treated as a different person. Left unsourced rather than reporting 0,
+      since 0 would misleadingly imply confirmed zero research output rather than a matching
+      failure across every name checked.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Research degrees — Operations, Technology, Events and Hospitality Management"
+      url: https://www2.mmu.ac.uk/study/postgraduate/research/research-degree-list/7114.php
+      publisher: Manchester Metropolitan University
+      asOfDate: "2026-11-30"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      A direct fetch of MMU's own page returned a 403/404 (likely bot-blocking), so this is sourced
+      via a search-engine cached excerpt of that page (listing "hotel strategic management" and
+      "virtual and augmented reality in tourism and hospitality" among the department's PhD/MPhil
+      supervision topics, with a named Postgraduate Research Degrees Lead). Independently
+      corroborated by The Complete University Guide and PhDportal.com listings for an MPhil/PhD in
+      Operations, Technology, Events and Hospitality Management at MMU, and by an active jobs.ac.uk
+      studentship advert in the same department.
+
+academicQuality:
+  sixYearGraduationRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found. The Office for Students' Student Outcomes Data Dashboard states it "no longer
+      provides this data in dashboard form" as of this check — the latest B3 completion data was
+      published as raw datafiles (05 November 2026) rather than an interactive dashboard, and
+      searches for a Manchester Met-specific completion percentage returned only sector-wide
+      benchmarks, never an MMU number. Discover Uni's MMU institution page shows only TEF ratings
+      (Overall: Gold, Student Experience: Gold, Student Outcomes: Silver), not a completion rate.
+      Left blank; a human/browser session against OfS's raw datafiles might resolve this.
+  retentionRate:
+    value: 87
+    unit: "%"
+    source:
+      label: "International Hospitality and Tourism Business Management — course data"
+      url: https://www.discoveruni.gov.uk/course-details/10004180/K1103/Full-time
+      publisher: Discover Uni (individual student data from universities/colleges)
+      asOfDate: "2025-01-01"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: >-
+      Discover Uni's "after 1 year on the course" continuation figure (87% still on the course or
+      completed), 2023-24 entrant cohort, n=320 — explicitly substituted from "other Tourism,
+      transport and travel courses" at the university rather than this specific course, since
+      Discover Uni states the course is too new to have its own figure.
+  facultyStudentRatio:
+    value: 17.9
+    unit: students per faculty
+    source:
+      label: "Times Higher Education — World University Rankings 2027, Manchester Metropolitan University profile ('Students per staff')"
+      url: https://www.timeshighereducation.com/world-university-rankings/manchester-metropolitan-university
+      publisher: Times Higher Education
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      University-wide figure, not broken out for the hospitality department specifically. THE's own
+      profile page showed different values across recent rankings editions on re-fetch (18.0 for
+      2025, 18.1 for 2026, 17.9 for 2027, no explicit data-collection date stated on any version) —
+      used the most current (2027) figure; flagging the instability for a re-check close to
+      publication.
+  facultyDoctorateRate:
+    value: 0
+    unit: "%"
+    source:
+      label: "Department of Operations, Technology, Events and Hospitality Management's own staff directory ('Hospitality' staff group)"
+      url: https://www.mmu.ac.uk/about-us/faculties/business-law/business-school/staff/operations-technology-events-hospitality-management
+      publisher: Manchester Metropolitan University
+      asOfDate: "2026-11-30"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      0 of 4 individually bio-verified named hospitality-group faculty hold a doctorate — Sonia
+      Anderson (MSc/PGCE/Cert Ed/BA Hons), Chiranjeewa Atapattu (PGCERT/MA/BSc/CIM Diploma),
+      Christopher Mitchell, and Stewart Morrell (BA Hons/Dip Ed/MSc) all list a highest
+      qualification below doctorate level. A fifth group member, Cara Johnson, has no locatable
+      public staff bio page and is excluded from this count entirely (reported as 0 of 4, not 0 of
+      5) rather than assumed either way.
+
+costOfAttendance:
+  totalCost:
+    value: 39150
+    unit: USD/year
+    source:
+      label: "International Hospitality and Tourism Business Management — Fees, combined with UK student-visa minimum maintenance funding"
+      url: https://www.mmu.ac.uk/study/undergraduate/course/bsc-international-hospitality-and-tourism-business-management
+      publisher: Manchester Metropolitan University (tuition) and UK Government/Home Office (maintenance funding minimum)
+      asOfDate: "2026-11-30"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: >-
+      Composite, not a single published total. Tuition: the course's own fee table lists
+      £20,000/year international full-time (2027 entry cycle; UK home-student rate is £10,050/year
+      for reference only, not used here). Living costs: no official university living-cost figure
+      was found (MMU's international-fees page links out to an external calculator and a city
+      guide rather than publishing its own number), so this uses the UK Home Office's student-visa
+      minimum maintenance funding directly from gov.uk/student-visa/money: £1,203/month for up to 9
+      months outside London (Manchester counts as outside London) = £10,827/year. That figure is a
+      regulatory visa-eligibility floor, not an estimate of typical living costs, so this total
+      likely understates real cost of attendance — same caveat as this project's Surrey entry.
+      £20,000 + £10,827 = £30,827, converted to USD at an approximate rate of £1 = $1.27 ≈ $39,150.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. Manchester Met's international scholarship/bursary pages list only named,
+      fixed-value awards (a 50% Vice-Chancellor's International Regional Scholarship, a fixed
+      £2,500 International Undergraduate Scholarship, a fixed £5,000 Business School Postgraduate
+      Scholarship) — no page describes an average net price across the student population.
+      Consistent with this dataset's convention for Surrey, Oxford Brookes, and PolyU, which all
+      came back not found here too. Left blank; this program continues to be scored on sticker
+      price (totalCost above) for Cost of Attendance, per this project's fallback rule (see
+      lib/cost.ts).

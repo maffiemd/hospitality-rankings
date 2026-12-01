@@ -1,0 +1,238 @@
+slug: fsu-dedman
+name: B.S. in Hospitality Management (Hospitality and Tourism Management major)
+institution: Florida State University — Dedman College of Hospitality
+country: United States
+region: US
+website: https://dedman.fsu.edu/
+degreeName: B.S. in Hospitality Management, Hospitality and Tourism Management major
+
+outcomes:
+  startingSalary:
+    value: 37752
+    unit: USD/year
+    source:
+      label: "Table 4: Post-Graduation Outcomes of Undergraduate Students, College of Hospitality (CIP 52.0901)"
+      url: https://www.ir.fsu.edu/qer/2021/spring_2022/Table_4/Table_4_Hospitality.pdf
+      publisher: FSU Office of Institutional Research (Quality Enhancement Review, Spring 2022 edition)
+      asOfDate: "2021-09-28"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      Program-specific mean starting salary ($37,752; median was $40,000) from FSU's own 2019-20
+      Graduating Senior Survey (n=100 reported salaries of 213 respondents). Real, program-specific
+      disclosure, but the surveyed cohort is now 6+ years old and no newer program-specific release
+      was found. A separate CIP 31.0301 (Recreation & Tourism) table in the same PDF shows a lower
+      figure for a different Dedman major and was not used.
+  employmentRate:
+    value: 90
+    unit: "%"
+    source:
+      label: "Table 4: Post-Graduation Outcomes of Undergraduate Students, College of Hospitality (CIP 52.0901)"
+      url: https://www.ir.fsu.edu/qer/2021/spring_2022/Table_4/Table_4_Hospitality.pdf
+      publisher: FSU Office of Institutional Research (Quality Enhancement Review, Spring 2022 edition)
+      asOfDate: "2021-09-28"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      191 of 213 respondents reported "Employment" as their primary post-graduation plan (2019-20
+      Graduating Senior Survey). Same aged-cohort caveat as startingSalary. The table also shows a
+      job-search funnel among those with an employment plan (94% applied, 72% of those got offers,
+      86% of offers converted to a secured position).
+  recruiterReputationScore:
+    value: 30.7
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2026 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://www.topuniversities.com/university-subject-rankings/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data aggregator; QS's own site returned HTTP 403 to automated fetch)
+      asOfDate: "2026-03-25"
+    lastVerified: "2026-11-30"
+    confidence: low
+    notes: >-
+      FSU placed in the 51-100 band in the 2026 edition per the aggregator mirror. The same mirror's
+      2025-edition figure (36.0) and an unverified 2024 search snippet (55.6, rank 29) are notably
+      higher, an inconsistency across editions/mirror captures that couldn't be resolved — treat this
+      number as provisional pending a direct check against topuniversities.com.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    value: 1000
+    unit: hours
+    source:
+      label: "Hospitality & Tourism Management — program page"
+      url: https://dedman.fsu.edu/node/921
+      publisher: Dedman College of Hospitality, Florida State University
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      Students must work a total of 1,000 hours in any area of the hospitality industry, of which at
+      least 250 hours must be an approved internship (academic credit via HFT 3941, Management
+      Internship), corroborated by the 2026-27 curriculum PDF.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked 2026-11-30 via sub-agent research across the same neutrally selected 45-company
+      sample used for every program in this dataset, including Dedman's own Hall of Fame and
+      alumni-honors pages: no current C-suite/EVP executive's public bio credited a Dedman degree.
+      The closest match, Kelly Blakely ('94, VP of Hotels & Resorts and Premium Services at The Walt
+      Disney Company), falls below the C-suite/EVP bar and was excluded. Left unscored rather than
+      scored at zero — see the industryLeadershipCount comment in lib/schema.ts.
+
+admissions:
+  acceptanceRate:
+    value: 23.8
+    unit: "%"
+    source:
+      label: "2025-26 Pocket Fact Book — FTIC Admission Statistics"
+      url: "https://www.ir.fsu.edu/pocketfactbooks/2025-26%20Pocket%20Fact%20Book.pdf"
+      publisher: FSU Office of Institutional Research
+      asOfDate: "2026-03-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      University-wide rate for the full Summer/Fall 2025 admission cycle (20,364 admitted of 85,469
+      applied); corroborated by NCES College Navigator's close 24% for Fall 2024. Dedman College
+      does not publish a program-specific rate.
+  satActEquivalent:
+    value: 94
+    unit: "percentile, national test-taking cohort (SAT Nationally Representative table, College Board)"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 134097), Admissions section"
+      url: https://nces.ed.gov/collegenavigator/?id=134097
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      University-wide SAT composite midpoint (1340, within the Fall 2024 enrolled middle-50% range
+      of 1270-1410) converts to the 94th percentile via the College Board's own SAT Nationally
+      Representative Percentiles table, matching FSU's own reported Fall 2025 average SAT (1340.7).
+      The equivalent ACT composite midpoint (30, within a 29-32 middle-50% range) also converts to
+      the 94th percentile via ACT's own National Ranks table.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: >-
+      Not sourced this check — OpenAlex's public API returned HTTP 429 (shared-IP free daily budget
+      exhausted, ~22-hour reset window) on every attempt against Dedman's 24-name faculty directory,
+      confirmed via three independent attempts. A retry after the daily reset (or with an API key) is
+      the way to complete this field. Research-active faculty most likely to carry real citation
+      records, worth prioritizing: Don Farr, Adiyukh Berbekova, Robert A. Brymer, Tarik Dogru, Lydia
+      Hanks, Kim Harris, Woody Kim, Nathan Line, Becky Liu-Lastres, Sean McGinley, Milly Njeri,
+      Danielle Park, Abhinav Sharma, Jieun Song.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
+  hasPhDProgram:
+    value: 0
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Dedman College of Hospitality — Bulletin/Catalog program listing"
+      url: https://hp.bulletin.fsu.edu/
+      publisher: Florida State University
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      Dedman's own complete program listing shows only a BS in Hospitality & Tourism Management (and
+      Global Club Management & Leadership), a BS in Recreation & Tourism, and a Graduate Certificate
+      in Special Events — no master's or doctoral degree. Confirmed absence via the school's own
+      listing, not just a failed search.
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 86
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 134097)"
+      url: https://nces.ed.gov/collegenavigator/?id=134097
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide, 150%-of-normal-time rate for the Fall 2018 cohort (the Fall 2016 cohort shown for comparison was 85%). Not Dedman-specific.
+  retentionRate:
+    value: 96
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 134097)"
+      url: https://nces.ed.gov/collegenavigator/?id=134097
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide full-time first-to-second-year retention, Fall 2023 cohort returning Fall 2024 (part-time retention shown separately at 92%). Not Dedman-specific.
+  facultyStudentRatio:
+    value: 17
+    unit: students per faculty
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 134097)"
+      url: https://nces.ed.gov/collegenavigator/?id=134097
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide figure; a secondary aggregator (College Factual) separately shows 22:1 but wasn't used since NCES was the specified preferred source.
+  facultyDoctorateRate:
+    value: 62.5
+    unit: "%"
+    source:
+      label: "Dedman College of Hospitality's own faculty directory"
+      url: https://dedman.fsu.edu/directory
+      publisher: Dedman College of Hospitality, Florida State University
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: >-
+      15 of 24 named faculty/scholars individually bio-verified as holding a doctorate (PhD or EdD):
+      Don Farr, Adiyukh Berbekova, Robert A. Brymer, Tarik Dogru, Lydia Hanks, Kim Harris, Woody Kim,
+      Nathan Line, Becky Liu-Lastres, Sean McGinley, Milly Njeri, Danielle Park, Alishia Piotrowski,
+      Abhinav Sharma, Jieun Song. One (Gentry Leonard, MS from Texas A&M) is individually confirmed
+      NOT to hold a doctorate. The remaining 8 of 24 (Kavitha Haldorai, Cynthia Johnson, Libby Lewis,
+      Kerry McElroy, Omar Parvez, Matt Thompson, Zach Weston, Aubrey Zurek) are genuinely unresolved
+      after an individual check — several are adjunct/visiting-scholar roles — and are excluded from
+      the numerator rather than assumed either way, so the true rate could be somewhat higher.
+
+costOfAttendance:
+  totalCost:
+    value: 25400
+    unit: USD/year
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 134097)"
+      url: https://nces.ed.gov/collegenavigator/?id=134097
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: In-state, on-campus total cost of attendance (tuition & fees $5,656 + books/supplies $1,200 + room & board $13,474 + other $5,070) for 2024-2025. University-wide, not Dedman-specific.
+  netPrice:
+    value: 15815
+    unit: USD/year
+    byIncomeBracket:
+      "0-30000": 5938
+      "30001-48000": 6963
+      "48001-75000": 10496
+      "75001-110000": 14991
+      "110001-plus": 19239
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 134097), Net Price section"
+      url: https://nces.ed.gov/collegenavigator/?id=134097
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: IPEDS average net price for full-time, first-time, in-state undergraduates receiving grant/scholarship aid, 2023-24. University-wide, not Dedman-specific.

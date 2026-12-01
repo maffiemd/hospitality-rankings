@@ -1,0 +1,222 @@
+slug: umass-isenberg
+name: BS in Hospitality & Tourism Management
+institution: University of Massachusetts Amherst — Isenberg School of Management, Department of Hospitality & Tourism Management
+country: United States
+region: US
+website: https://www.isenberg.umass.edu/programs/undergraduate/on-campus/majors/htm
+degreeName: BS in Hospitality & Tourism Management
+
+outcomes:
+  startingSalary:
+    value: 60000
+    unit: USD/year
+    source:
+      label: "Hospitality & Tourism Management — major page"
+      url: https://www.isenberg.umass.edu/programs/undergraduate/on-campus/majors/htm
+      publisher: Isenberg School of Management, UMass Amherst
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: Program's own disclosed median starting salary for the Class of 2024, program-specific.
+  employmentRate:
+    value: 97
+    unit: "%"
+    source:
+      label: "Hospitality & Tourism Management — major page"
+      url: https://www.isenberg.umass.edu/programs/undergraduate/on-campus/majors/htm
+      publisher: Isenberg School of Management, UMass Amherst
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: Program's own disclosed share of job-seeking Class of 2024 graduates hired within 6 months, program-specific.
+  recruiterReputationScore:
+    unit: "0-100"
+    confidence: low
+    notes: >-
+      UMass Amherst is confirmed "tied for 10th in the U.S." for Hospitality & Leisure Management in
+      the QS World University Rankings by Subject 2026 (per UMass's own news release), but the
+      specific Employer Reputation indicator score and global rank/band couldn't be retrieved —
+      QS's own site (topuniversities.com) returned HTTP 403 to automated fetch and no mirror with
+      the exact score was found before the research session's search budget ran out. Left blank
+      rather than reporting only a rank context without the actual indicator value.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    value: 400
+    unit: hours
+    source:
+      label: "Work Experience Guidelines and Verification Process"
+      url: https://www.isenberg.umass.edu/work-experience-guidelines-and-verification-process
+      publisher: Isenberg School of Management, UMass Amherst — Department of Hospitality & Tourism Management
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      HTM majors must complete a minimum of 400 hours of hospitality/tourism-industry work
+      experience before enrolling in the required 1-credit core practicum course HT-MGT 298W
+      (reduced to 200 hours for NCAA athletes; double-majors/dual-degree students may credit up to
+      200 non-HTM hours from their second major with preapproval), corroborated by the department's
+      own BS-HTM curriculum sheet.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked 2026-11-30 via sub-agent research across the same neutrally selected 45-company
+      sample used for every program in this dataset, cross-checking the department's own publicized
+      alumni/industry-award honorees by name: no current C-suite/EVP executive's public bio credited
+      a UMass Amherst HTM degree. Four named alumni were individually checked and excluded — Geoff
+      Ballotti (President/CEO, Wyndham Hotels & Resorts, on the sample list, but his own bio shows a
+      Colby College/Harvard MBA background, not a UMass alum); Bob Epstein ('67, UMass HTM alum, now
+      CEO of Horizon Beverage Company, not on the sample list); Lou Carrier ('88, UMass HTM alum,
+      formerly EVP of brand development for Hard Rock International's hotel brand, but now leads an
+      unlisted private company — not currently sitting at a listed company); Denise Coll ('75, UMass
+      HTM alum, retired President of Starwood Hotels & Resorts North America, now part of Marriott
+      International, but retired, not currently sitting). Left unscored rather than scored at zero —
+      see the industryLeadershipCount comment in lib/schema.ts.
+
+admissions:
+  acceptanceRate:
+    value: 59.9
+    unit: "%"
+    source:
+      label: "University of Massachusetts Amherst Common Data Set 2025-2026, Section C1"
+      url: https://www.umass.edu/uair/media/1062/download
+      publisher: UMass Amherst Office of Institutional Research (UAIR)
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide rate (31,813 admitted of 53,117 first-time first-year applicants, Fall 2025); no HTM-specific rate is published.
+  satActEquivalent:
+    value: 97
+    unit: "percentile, national test-taking cohort (SAT Nationally Representative table, College Board)"
+    source:
+      label: "University of Massachusetts Amherst Common Data Set 2025-2026, Section C9"
+      url: https://www.umass.edu/uair/media/1062/download
+      publisher: UMass Amherst Office of Institutional Research (UAIR)
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      University-wide SAT composite median 1410 (Fall 2025 enrolled first-time first-years, only
+      24.9% of the cohort submitted SAT) converts to the 97th percentile via the College Board's own
+      SAT Nationally Representative Percentiles table. The same cohort's median ACT composite (32,
+      only 0.3% submitted) also converts to the 97th percentile via ACT's own National Ranks table —
+      both land at the same value given UMass's largely test-optional applicant pool.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: >-
+      Not sourced this check — OpenAlex's public API returned HTTP 429 (shared-IP free daily budget
+      exhausted, ~22-hour reset window) on every attempt against the department's 11-name faculty
+      directory. As unverified qualitative context only (not a citation count): Isenberg's own news
+      page states four HTM faculty are on the Elsevier/Stanford "Top 2% most-cited scientists" list;
+      bios identify three of them as Albert Assaf, Melissa Baker, and Muzaffer Uysal. A retry after
+      the daily reset (or with an API key) against the named roster is the way to complete this
+      field.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Doctoral Concentrations — Hospitality and Tourism Management"
+      url: https://www.isenberg.umass.edu/programs/doctoral/concentrations/hospitality-and-tourism-management
+      publisher: Isenberg School of Management, UMass Amherst
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: A Hospitality & Tourism Management concentration within Isenberg's PhD in Management, coordinated by named HTM faculty.
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 81.3
+    unit: "%"
+    source:
+      label: "University of Massachusetts Amherst Common Data Set 2025-2026, Sections B4-B21"
+      url: https://www.umass.edu/uair/media/1062/download
+      publisher: UMass Amherst Office of Institutional Research (UAIR)
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide, 150%-of-normal-time rate for the Fall 2019 entering cohort; the prior Fall 2018 cohort (83.4%) matches NCES College Navigator's 83% for the same cohort.
+  retentionRate:
+    value: 92.3
+    unit: "%"
+    source:
+      label: "University of Massachusetts Amherst Common Data Set 2025-2026, Section B22"
+      url: https://www.umass.edu/uair/media/1062/download
+      publisher: UMass Amherst Office of Institutional Research (UAIR)
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: University-wide full-time first-to-second-year retention, Fall 2024 cohort retained to Fall 2025; consistent with NCES College Navigator's rounded 92%.
+  facultyStudentRatio:
+    value: 17
+    unit: students per faculty
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 166629)"
+      url: https://nces.ed.gov/collegenavigator/?id=166629
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: medium
+    notes: University-wide figure; the Navigator page did not show an explicit as-of year for this specific statistic beyond the current profile.
+  facultyDoctorateRate:
+    value: 81.8
+    unit: "%"
+    source:
+      label: "Hospitality & Tourism Management department's own faculty directory"
+      url: https://www.isenberg.umass.edu/programs/depts/hospitality-tourism-management
+      publisher: Isenberg School of Management, UMass Amherst
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: >-
+      9 of 11 named faculty hold a research doctorate (PhD), individually bio-verified: Albert G.
+      Assaf, Melissa Baker, Jennifer (Jiyoon) Han, Irem Onder Neuhofer, Lavi Peng, Atul Sheel, Erin
+      Tierney, Muzaffer Uysal, Rod Warnick. Jenafer Andrén-Kazunas holds an MS (not a doctorate);
+      Laurie Salame holds a JD (a professional, not research, doctorate) — both excluded from the
+      count.
+
+costOfAttendance:
+  totalCost:
+    value: 37122
+    unit: USD/year
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 166629)"
+      url: https://nces.ed.gov/collegenavigator/?id=166629
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: In-state, on-campus total cost of attendance for the 2024-2025 academic year. University-wide, not HTM-specific.
+  netPrice:
+    value: 22948
+    unit: USD/year
+    byIncomeBracket:
+      "0-30000": 10164
+      "30001-48000": 10456
+      "48001-75000": 12932
+      "75001-110000": 18964
+      "110001-plus": 30793
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 166629), Net Price section"
+      url: https://nces.ed.gov/collegenavigator/?id=166629
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-11-30"
+    confidence: high
+    notes: IPEDS average net price for full-time, first-time, in-state undergraduates receiving grant/scholarship aid, 2023-24. University-wide, not HTM-specific.
