@@ -93,22 +93,16 @@ academicResearch:
       institution filter. The cause of that discrepancy (different query method, a transient API
       issue, or a difference in exactly which 11 names were queried) was not independently diagnosed.
   researchFundingUSD:
-    value: 9535160
     unit: USD/year
-    source:
-      label: "Oxford Brookes University Financial Statements 2024/25 — Consolidated and University statement of comprehensive income and expenditure, Note 3 (Research grants and contracts)"
-      url: https://www.brookes.ac.uk/getmedia/adc77f18-7873-408f-b3b8-74acf08d7d2d/2024-25-final-digital.pdf
-      publisher: Oxford Brookes University
-      asOfDate: "2025-07-31"
-    lastVerified: "2026-11-03"
-    confidence: medium
+    confidence: low
     notes: >-
-      "Research grants and contracts" income from the audited Consolidated and University statement
-      of comprehensive income and expenditure, year ended 31 July 2025: £7,508,000 (both Consolidated
-      and University columns; prior year 2023/24, restated, was £8,267,000). University-wide figure,
-      not broken out for the hospitality/tourism program specifically — same caveat as this file's
-      facultyStudentRatio entry. Converted to USD at an approximate rate of £1 = $1.27 (as of 2026,
-      consistent with the rate used elsewhere in this project): £7,508,000 × 1.27 ≈ $9,535,160.
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)

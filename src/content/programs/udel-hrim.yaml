@@ -122,22 +122,16 @@ academicResearch:
     notes: >-
       Sum of career cited_by_count across 12 of 15 current named faculty (sourced from the program's own official directory) matched to an OpenAlex author record by name + institution — covers ALL of each person's publications (any journal/field), not just hospitality-tagged ones, and their full career (not a fixed year window). Unmatched faculty (common names, no OpenAlex presence, etc.) are excluded from the sum, not counted as zero. Top contributors: Matthew Robinson (5207 citations, 105 works); Markus Schuckert (4324 citations, 129 works); Zvi Schwartz (3455 citations, 104 works); Srikanth Beldona (2470 citations, 68 works); Sheryl F. Kline (1592 citations, 50 works).
   researchFundingUSD:
-    value: 428128000
     unit: USD/year
-    source:
-      label: "Table 21: Higher education R&D expenditures, ranked by FY 2023 R&D expenditures (FYs 2010-23) — Higher Education Research and Development (HERD) Survey, Fiscal Year 2023 (NSF 25-314)"
-      url: https://ncses.nsf.gov/pubs/nsf25314/assets/data-tables/tables/nsf25314-tab021.pdf
-      publisher: National Center for Science and Engineering Statistics (NCSES), National Science Foundation
-      asOfDate: "2023-06-30"
-    lastVerified: "2026-11-03"
-    confidence: medium
+    confidence: low
     notes: >-
-      University-wide total R&D expenditures for FY2023 (all fields, all funding sources,
-      institution-wide — not HEBM-department-specific; the HERD survey does not break out R&D
-      spending by individual school or department), per NSF's official HERD Survey Table 21 (ranked
-      by FY2023 total R&D expenditures). UD ranked 77th of 664 surveyed institutions nationally, with
-      $428,128 thousand in FY2023 R&D expenditures (up sharply from $231,532 thousand in FY2022 —
-      matches UD's own reporting of a jump in HERD rankings around this period).
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)

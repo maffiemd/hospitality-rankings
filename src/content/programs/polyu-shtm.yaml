@@ -150,23 +150,16 @@ academicResearch:
     notes: >-
       Sum of career cited_by_count across 77 of 85 current named faculty (sourced from the program's own official directory) matched to an OpenAlex author record by name + institution — covers ALL of each person's publications (any journal/field), not just hospitality-tagged ones, and their full career (not a fixed year window). Unmatched faculty (common names, no OpenAlex presence, etc.) are excluded from the sum, not counted as zero. Top contributors: Haiyan Song (19417 citations, 349 works); Sam Kim (16887 citations, 450 works); Ying Wang (14398 citations, 797 works); Cathy Hsu (12299 citations, 303 works); Jinsoo Lee (11607 citations, 350 works). (One initial match, "Yitong Yu" -> OpenAlex author A5100633632, was removed after manual verification found that author ID is actually registered as "Yue Wang" and spans ~94 unrelated institutions -- a name-disambiguation merge, not this person; see research/faculty-citations-batch-c.yaml for detail.)
   researchFundingUSD:
-    value: 987000
     unit: USD/year
-    source:
-      label: "SHTM Update newsletter, July 2026 (Vol. 27, Issue 3) — Research Grants Council GRF/ECS funding announcement"
-      url: https://www.polyu.edu.hk/shtm/docdrive/shtmupdate/v27i3/news/news_jul_vol27_1b.html
-      publisher: PolyU School of Hotel and Tourism Management
-      asOfDate: "2026-07-01"
-    lastVerified: "2026-11-03"
     confidence: low
     notes: >-
-      A secondary source (the School's own newsletter, not an official annual report or RGC's own
-      database): "14 SHTM projects will be funded in 2026/27 to a total of HK$7.7 million" under the
-      Research Grants Council's General Research Fund and Early Career Scheme. Converted at the
-      HKD/USD peg (~7.80) to ~US$987,000. This covers GRF+ECS competitive grants only, not the
-      School's total research funding (which would also include UGC block-grant allocations,
-      industry/consultancy funding, and other RGC schemes), and the newsletter describes these as
-      awards "to be funded" in 2026/27, not funds already disbursed.
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)

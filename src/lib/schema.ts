@@ -42,7 +42,13 @@ export const admissionsMetrics = z.object({
 
 export const academicResearchMetrics = z.object({
   facultyPubCitationIndex: metric, // normalized citation index from OpenAlex
-  researchFundingUSD: metric, // USD/year
+  // USD/year. Must be a program-specific, self-reported or survey-based figure (e.g. a school's
+  // own annual report or a dean's disclosure naming a figure for the hospitality unit itself).
+  // University-wide federal R&D-expenditure totals (e.g. NSF HERD Survey data) were removed
+  // project-wide as a source for this field: they measure whole-institution research spending
+  // across every department, not funding specific to this program, making them a misleading
+  // proxy regardless of the program.
+  researchFundingUSD: metric,
   hasPhDProgram: metric, // 1 = yes, 0 = no
 });
 

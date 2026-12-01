@@ -133,28 +133,16 @@ academicResearch:
     notes: >-
       Sum of career cited_by_count across 33 of 34 current named faculty (sourced from the program's own official directory) matched to an OpenAlex author record by name + institution — covers ALL of each person's publications (any journal/field), not just hospitality-tagged ones, and their full career (not a fixed year window). Unmatched faculty (common names, no OpenAlex presence, etc.) are excluded from the sum, not counted as zero. Top contributors: Susanne Becken (12584 citations, 322 works); James Higham (10038 citations, 260 works); Brent Moyle (6599 citations, 267 works); Basak Denizci Guillet (4797 citations, 129 works); Charles Arcodia (4292 citations, 204 works).
   researchFundingUSD:
-    value: 83261270
     unit: USD/year
-    source:
-      label: "Research and development income time series (1992-2024), Table 1: Summary by Category — Higher Education Research Data Collection (HERDC)"
-      url: https://www.education.gov.au/research-block-grants/resources/research-income-time-series
-      publisher: Department of Education, Australian Government
-      asOfDate: "2024-12-31"
-    lastVerified: "2026-11-03"
-    confidence: medium
+    confidence: low
     notes: >-
-      griffith.edu.au and the Dept of Education's research-block-grants PDF both block automated
-      fetch, but the underlying dataset turned out to be a separate, small (1.62MB) XLSX file rather
-      than the giant PDF that had been timing out; downloaded directly and parsed 2026-11-03.
-      University-wide total R&D income for 2024 (all four HERDC categories — Australian Competitive
-      Grants + other Public Sector Research Funding + Industry and other Funding + Cooperative
-      Research Centre Funding summed): AUD 128,094,261, converted to USD at an approximate rate of
-      0.65 USD/AUD (consistent with jcu.yaml) = ~US$83,261,270. Not broken out for the tourism/
-      hospitality program specifically. Five-year trend from the same dataset, for context: AUD
-      86.6m (2020) -> 94.4m (2021) -> 101.8m (2022) -> 115.0m (2023) -> 128.1m (2024), a steady
-      upward trend. Supersedes the earlier unused news-coverage figure (futurecampus.com.au's 2025
-      Queensland-universities financial roundup, ~AUD 1.22bn total revenue, not research-specific)
-      previously logged here.
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)

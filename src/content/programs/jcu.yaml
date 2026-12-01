@@ -121,29 +121,16 @@ academicResearch:
       current named faculty," so not used. Needs a human to open JCU's own program-level staff directory
       directly and, separately, confirm the OpenAlex budget has reset.
   researchFundingUSD:
-    value: 40346698
     unit: USD/year
-    source:
-      label: "Research and development income time series (1992-2024), Table 1: Summary by Category — Higher Education Research Data Collection (HERDC)"
-      url: https://www.education.gov.au/research-block-grants/resources/research-income-time-series
-      publisher: Department of Education, Australian Government
-      asOfDate: "2024-12-31"
-    lastVerified: "2026-11-03"
-    confidence: medium
+    confidence: low
     notes: >-
-      jcu.edu.au and the Dept of Education's research-block-grants PDF both block automated fetch,
-      but the underlying dataset turned out to be a separate, small (1.62MB) XLSX file rather than
-      the giant PDF that had been timing out; downloaded directly and parsed 2026-11-03. University-
-      wide total R&D income for 2024 (all four HERDC categories — Australian Competitive Grants +
-      other Public Sector Research Funding + Industry and other Funding + Cooperative Research Centre
-      Funding summed): AUD 62,071,843, converted to USD at an approximate rate of 0.65 USD/AUD
-      (consistent with this file's totalCost figure) = ~US$40,346,698. Not broken out for the tourism/
-      hospitality/events program specifically. Three-year trend from the same dataset, for context:
-      AUD 41.8m (2021) -> 53.9m (2022) -> 59.0m (2023) -> 62.1m (2024), a steady upward trend —
-      roughly consistent with (though not identical to) the previously-unverified undated job-board
-      figure of "$67.4 million total research income" logged here earlier, which is now superseded.
-      futurecampus.com.au's 2025 Queensland-universities financial roundup (JCU total income ~AUD
-      725m, Commonwealth grants ~AUD 233.8m) remains unused since it isn't research-income-specific.
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)

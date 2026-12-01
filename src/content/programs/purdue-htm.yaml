@@ -122,19 +122,16 @@ academicResearch:
     notes: >-
       Sum of career cited_by_count across 22 of 26 current named faculty (sourced from the program's own official directory) matched to an OpenAlex author record by name + institution — covers ALL of each person's publications (any journal/field), not just hospitality-tagged ones, and their full career (not a fixed year window). Unmatched faculty (common names, no OpenAlex presence, etc.) are excluded from the sum, not counted as zero. Top contributors: SooCheong (Shawn) Jang (24689 citations, 306 works); Xinran Lehto (11875 citations, 221 works); Kevin Kam Fung So (9894 citations, 138 works); Jiyun Kang (3011 citations, 91 works); Rodney Runyan (2618 citations, 68 works).
   researchFundingUSD:
-    value: 844570000
     unit: USD/year
-    source:
-      label: "Table 7 — Total and Federally Financed Higher Education R&D Expenditures at Higher Education Institutions, Ranked by FY 2023 Total R&D Expenditures: FYs 2020-23 (NSF 25-314)"
-      url: https://ncses.nsf.gov/pubs/nsf25314/assets/data-tables/tables/nsf25314-tab007.pdf
-      publisher: National Center for Science and Engineering Statistics (NCSES), National Science Foundation — Higher Education Research and Development (HERD) Survey
-      asOfDate: "2023-01-01"
-    lastVerified: "2026-11-03"
-    confidence: medium
+    confidence: low
     notes: >-
-      University-wide total R&D expenditure for FY2023, not HTM-specific — same caveat as this file's IPEDS-sourced metrics. NSF's HERD Survey reports
-      this specifically as "Purdue University, West Lafayette" (excludes Purdue's other campuses — Purdue Northwest, Purdue Fort Wayne, and the
-      IU-Purdue Indianapolis joint campus — which report to HERD separately). Ranked 40th nationally in FY2023 total R&D expenditure.
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)

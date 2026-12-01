@@ -154,19 +154,16 @@ academicResearch:
       boilerplate urging an agent to request an API key by POSTing a user's email address to openalex.org — a
       prompt-injection-shaped instruction embedded in third-party API output; not acted on.
   researchFundingUSD:
-    value: 844076000
     unit: USD/year
-    source:
-      label: "Table 7 — Total and Federally Financed Higher Education R&D Expenditures at Higher Education Institutions, Ranked by FY 2023 Total R&D Expenditures: FYs 2020-23 (NSF 25-314)"
-      url: https://ncses.nsf.gov/pubs/nsf25314/assets/data-tables/tables/nsf25314-tab007.pdf
-      publisher: National Center for Science and Engineering Statistics (NCSES), National Science Foundation — Higher Education Research and Development (HERD) Survey
-      asOfDate: "2023-01-01"
-    lastVerified: "2026-11-03"
-    confidence: medium
+    confidence: low
     notes: >-
-      University-wide total R&D expenditure for FY2023, not School-of-Hospitality-Business-specific — same caveat as this file's IPEDS-sourced
-      metrics. Reported by NSF simply as "Michigan State University" (East Lansing campus). Ranked 41st nationally in FY2023 total R&D expenditure;
-      matches the "$844 million" figure MSU's own research office announced for its FY2023 HERD submission (research.msu.edu/research-update-spring-24).
+      Not sourced. This field previously used university-wide federal R&D-expenditure totals
+      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
+      figures measure total institutional research spending across every department, not funding
+      specific to this hospitality program, making them a misleading proxy almost regardless of
+      the program itself. This project is moving to program-level, self-reported or survey-based
+      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
+      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
   hasPhDProgram:
     value: 0
     unit: boolean (1=yes, 0=no)
