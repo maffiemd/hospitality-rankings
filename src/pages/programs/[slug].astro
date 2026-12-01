@@ -130,6 +130,28 @@ const { program } = ranking;
   }
 </Layout>
 
+<script>
+  // The visible "Back to rankings" link points to a plain "/" so direct visitors (search engines,
+  // bookmarks) get a sane destination. But a same-site visitor who came from the homepage with
+  // custom weights set (encoded in its URL as ?w=... via history.replaceState, see index.astro)
+  // would otherwise lose that state, since a plain link navigation discards the query string a
+  // true browser back doesn't. When the referrer is this same site, use real history.back()
+  // instead so the homepage's weights/rankings are restored exactly as left.
+  const backLink = document.querySelector<HTMLAnchorElement>(".back a");
+  if (backLink && window.history.length > 1 && document.referrer) {
+    try {
+      if (new URL(document.referrer).origin === location.origin) {
+        backLink.addEventListener("click", (e) => {
+          e.preventDefault();
+          history.back();
+        });
+      }
+    } catch {
+      // Malformed referrer — fall back to the plain link.
+    }
+  }
+</script>
+
 <style>
   .back {
     font-size: 0.8rem;
