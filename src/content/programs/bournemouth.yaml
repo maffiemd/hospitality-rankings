@@ -42,21 +42,24 @@ outcomes:
     unit: hours
     confidence: low
     notes: >-
-      Discover Uni's "Placement year" field for this course is "Optional." Bournemouth's own course
-      materials (via aggregator mirrors, since the university's course pages block automated fetch)
-      describe an optional 4-year route with a minimum 30-week work placement, versus a standard
-      3-year route with no placement requirement. No specific weekly-hours figure is published
-      anywhere found (only the 30-week minimum), so left blank per this project's convention.
+      Discover Uni's "Placement year" field for this course is "Optional." Bournemouth's own
+      17-page programme specification (Version 2.7-0927, January 2026) confirms a compulsory
+      length-choice: minimum 6 weeks ("short," within the 3-year award) or minimum 30 weeks
+      ("long," within the 4-year sandwich award), full-time, "in a position of meaningful
+      responsibility" — but states no weekly-hours or total-hours figure anywhere in the document.
+      Left blank per this project's convention.
   industryLeadershipCount:
     unit: "named C-suite/EVP executives, 45-company sample"
     confidence: low
     notes: >-
-      Checked 2026-11-30 via sub-agent research: no current C-suite/EVP executive's public bio
-      credited a Bournemouth hospitality degree, based on checking IHG, Compass Group, TUI Group, and
-      Mandarin Oriental specifically (the UK-headquartered companies in the sample) plus a general
-      search for Bournemouth-credentialed executives. This check did not complete a full sweep of all
-      45 companies before the research session's web-search budget ran out — a partial, not
-      exhaustive, negative result. Left unscored rather than scored at zero — see the
+      Checked 2026-11-30, completed 2026-12-01 via sub-agent research across the full
+      45-company sample: no current C-suite/EVP executive's public bio credited a Bournemouth
+      hospitality degree. One clear near-miss was individually checked and excluded — Andy Stuart,
+      a confirmed Bournemouth alumnus and former President/CEO of Norwegian Cruise Line Holdings
+      (on the sample list), but he stepped down effective 31 December 2019 and is no longer
+      currently sitting in that role. A second near-miss (a hospitality-degree alumnus named
+      General Manager of a single Hilton-brand property in a 2017 post) was also excluded as a
+      property-level, not C-suite/EVP, role. Left unscored rather than scored at zero — see the
       industryLeadershipCount comment in lib/schema.ts.
 
 admissions:

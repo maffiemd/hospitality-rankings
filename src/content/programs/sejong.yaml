@@ -19,15 +19,24 @@ outcomes:
       disclosure portal, couldn't be fetched directly; only unrelated graduate-school admission
       fill-rate figures (not employment rates) turned up via a third-party mirror, and weren't used.
   recruiterReputationScore:
+    value: 47.3
     unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2025 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://www.topuniversities.com/university-subject-rankings/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data aggregator; QS's own site returned HTTP 403 to automated fetch)
+      asOfDate: "2025-03-25"
+    lastVerified: "2026-12-01"
     confidence: low
     notes: >-
-      The specific QS Employer Reputation indicator sub-score wasn't retrievable — QS's own site
-      returned HTTP 403 to automated fetch and no mirror with the exact sub-score was found. Context
-      only (not the requested indicator): Sejong placed 29th globally / 1st in Korea in the QS World
-      University Rankings by Subject 2025 Hospitality & Leisure Management table, per Sejong's own
-      release as covered by Asia Economy news (2025-02-04). Left blank rather than substituting the
-      overall rank for the indicator score.
+      Sejong's full 2025 row per the aggregator mirror — rank 29th globally / 1st in Korea, overall
+      Score 59.0, Academic Reputation 68.4, Citations per Paper 91.7, Employer Reputation 47.3. The
+      29th-place/overall-score figures independently match Sejong's own press release announcing
+      that result, which corroborates the row belongs to Sejong, but the specific
+      indicator-to-number mapping comes only from the mirror site's own column headers, not a second
+      independent confirmation from QS's own page (which 403'd). A newer 2026-edition row exists at
+      the same mirror (rank 37, Employer Reputation 43.3) but the 2025 figure above was used since
+      it's independently corroborated by Sejong's own release.
   internshipPlacementRate:
     unit: "%"
     confidence: low

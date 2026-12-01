@@ -21,39 +21,61 @@ outcomes:
     confidence: low
     notes: Not found, same reason as startingSalary — Discover Uni suppresses the 15-months "in work or further study" figure, attributed to small course size (~15-20 students in the outcomes sample).
   recruiterReputationScore:
+    value: 32.2
     unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2026 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://www.topuniversities.com/university-subject-rankings/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data aggregator; QS's own site returned HTTP 403 to automated fetch)
+      asOfDate: "2026-03-25"
+    lastVerified: "2026-12-01"
     confidence: low
     notes: >-
-      Not found. QS's Hospitality & Leisure Management subject table (topuniversities.com) returned
-      HTTP 403 to both an automated fetch and a direct curl attempt (bot-blocking), and no browser
-      tool was available to load it interactively this session — couldn't confirm whether Leeds
-      Beckett appears in the table or its Employer Reputation score. Flagged for a human/browser
-      follow-up.
+      Leeds Beckett's row per the aggregator mirror for the 2026 edition — Academic Reputation 53.6,
+      Citations per Paper 56.3, Employer Reputation 32.2, band 51-100. A separate fetch of the same
+      mirror's 2025-edition row showed a different Employer Reputation figure (41.0) — plausible
+      year-over-year change, not an error, but only the current (2026) edition is used here. Neither
+      figure is independently cross-checked against QS's own site, which returned HTTP 403 on every
+      attempt.
   internshipPlacementRate:
     unit: "%"
     confidence: low
     notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
   requiredInternshipHours:
+    value: 1400
     unit: hours
-    confidence: low
+    source:
+      label: "Applicant Facing Course Specification — BSc (Hons) Hospitality Business Management, 2026/27 entrants"
+      url: "https://www.leedsbeckett.ac.uk/-/media/files/courses/2026/bshbm.pdf"
+      publisher: Leeds Beckett University
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
     notes: >-
-      Leeds Beckett's own 2026/27 course specification states an "Optional Placement Year: Minimum
-      40 weeks, undertaken between year 2 and year 3," corroborated by Discover Uni's "Placement
-      year: Optional" field. No weekly-hour figure is stated anywhere checked, so per this project's
-      convention the week count is reported in notes but no hours value is entered.
+      The course specification's Workload table shows 1,400 notional-learning hours for the "Level
+      5 placement (if chosen)" year, tied to the narrative "Optional Placement Year: Minimum 40
+      weeks, undertaken between year 2 and year 3" (corroborated by Discover Uni's "Placement year:
+      Optional" field). This is a notional-learning-hours total as explicitly stated in the
+      document, not an hours/week figure the document itself breaks out — a ~35hrs/week average
+      would be a derived calculation, not sourced, so only the stated 1,400-hour total is recorded.
+      The placement is optional, not required for every student; recorded here as the hours
+      commitment when it's chosen, consistent with how this project records other optional-but-
+      substantial placement structures.
   industryLeadershipCount:
     unit: "named C-suite/EVP executives, 45-company sample"
     confidence: low
     notes: >-
-      Checked 2026-11-30 via sub-agent research: a general sweep of Leeds Beckett's own
-      alumni-success blog archive (which actively publicizes notable alumni) surfaced only mid-level
-      industry roles (a Hyatt/Crowne Plaza regional sales & marketing director, a Marriott hotel
-      sales leader), nothing at C-suite/EVP level at any of the 45 companies. IHG Hotels & Resorts'
-      current executive committee was individually checked by name and background (Barr, Macpherson,
-      Balsley, Hoare, Khanna) — none has a Leeds Beckett/Leeds Metropolitan connection. This check
-      did not complete a full sweep of all 45 companies before the research session's search budget
-      ran out — a partial, not exhaustive, negative result. Left unscored rather than scored at
-      zero — see the industryLeadershipCount comment in lib/schema.ts.
+      Checked 2026-11-30, completed 2026-12-01 via sub-agent research across the full
+      44-company sample (one of the 45 may have been merged/renamed in this pass): no current
+      C-suite/EVP executive's public bio credits a Leeds Beckett or Leeds Metropolitan University
+      hospitality/tourism/events degree. IHG's current executive committee was individually checked
+      by name and background (Barr, Macpherson, Balsley, Hoare, Khanna) — no Leeds Beckett
+      connection. Specific near-misses checked and excluded: Galaxy Entertainment's Anthony Carter
+      holds a degree from the University of Leeds, a different institution from Leeds Beckett;
+      Carnival board member Helen Deeble is a trustee of the unrelated Leeds Castle Foundation; a
+      Leeds Beckett alumnus holds a non-executive hotel sales role at a Marriott property, and
+      another holds a non-executive marketing role at Silversea Cruises. Left unscored rather than
+      scored at zero — see the industryLeadershipCount comment in lib/schema.ts.
 
 admissions:
   acceptanceRate:
@@ -103,6 +125,15 @@ academicResearch:
       the program itself. This project is moving to program-level, self-reported or survey-based
       research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
       naming a figure for the hospitality unit specifically) — left unsourced until one is found.
+      One candidate was checked and excluded: a September 2023 School of Events, Tourism and
+      Hospitality Management blog post (confirmed verbatim) states Dr Miju Choi, with Prof.
+      Youngjoon Choi as Principal Investigator, secured a GBP 18,600 grant from the Jungseok
+      Logistics Foundation for a Jan-Dec 2023 project on virtual influencers in destination
+      marketing. This is a single project grant to two named researchers, not a department- or
+      school-wide total — the same kind of individual grant already excluded for other programs in
+      this dataset (see griffith.yaml, jcu.yaml) — so it wasn't used here either. Also checked and
+      excluded as university-wide: UKRI's Leeds Beckett totals (QR ~£4.75m + HEIF ~£2.99m) and the
+      REF2021 institutional environment statement (£20.8m total research income).
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)
@@ -120,15 +151,22 @@ academicResearch:
 
 academicQuality:
   sixYearGraduationRate:
+    value: 83.5
     unit: "%"
-    confidence: low
+    source:
+      label: "Student Outcomes Data Dashboard, 2026-2 release — Completion indicator (UKPRN 10003861)"
+      url: https://www.officeforstudents.org.uk/data-and-analysis/student-outcomes-data-dashboard/get-the-data/
+      publisher: Office for Students (OfS)
+      asOfDate: "2026-11-25"
+    lastVerified: "2026-12-01"
+    confidence: medium
     notes: >-
-      Not found. The Office for Students has discontinued its Tableau-based Student Outcomes Data
-      Dashboard; the current release publishes this only as a bulk CSV keyed by UKPRN rather than
-      institution name, and Leeds Beckett's UKPRN couldn't be reliably established this session
-      (checked Wikidata, ROR, and several OfS/UKRLP register URLs without success; no browser tool
-      was available to use OfS's own interactive lookup). Left blank rather than guessing a UKPRN and
-      risking a wrong institution's figure.
+      Full-time, First Degree, "Taught"-population completion rate for the 2017-2020 entrant cohort
+      (n=21,680), against a sector benchmark of 86.5%. University-wide, not program-specific — a
+      subject-level (CAH-code) split exists in the same dataset but no code could be confidently
+      matched to Hospitality/Events/Tourism without risking a wrong attribution, so it wasn't used.
+      Leeds Beckett's UKPRN is 10003861 (cross-confirmed via UKRLP, Discover Uni's own institution
+      page, and this dataset itself) — an earlier attempt to resolve it was unsuccessful.
   retentionRate:
     value: 70
     unit: "%"

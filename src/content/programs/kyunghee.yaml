@@ -48,13 +48,15 @@ outcomes:
     unit: "named C-suite/EVP executives, 45-company sample"
     confidence: low
     notes: >-
-      Checked 2026-11-30 via sub-agent research across the same neutrally selected 45-company
-      sample used for every program in this dataset: no current C-suite/EVP executive's public bio
-      credited a Kyung Hee Hotel & Tourism Management degree. One near-miss was found and excluded:
-      Suh Jung-ho, Chairman of Ambassador Hotel Group (a Korean domestic chain, not one of the 45
-      companies), holds only an *honorary* doctorate from Kyung Hee — his actual hospitality degree
-      is from UNLV. Left unscored rather than scored at zero — see the industryLeadershipCount
-      comment in lib/schema.ts.
+      Checked 2026-11-30, re-checked 2026-12-01 via sub-agent research across the same
+      neutrally selected 45-company sample used for every program in this dataset, including
+      Korean-language search angles and casino/cruise-specific terms: no current C-suite/EVP
+      executive's public bio credited a Kyung Hee Hotel & Tourism Management degree. Two near-misses
+      were found and excluded — Suh Jung-ho (Chairman of Ambassador Hotel Group, not one of the 45
+      companies, and his real hospitality degree is from UNLV, Kyung Hee's being only honorary) and
+      several Korean hoteliers with genuine Kyung Hee degrees (e.g. the CEO of Mayfield Hotel, an HR
+      director at Hotel Shilla) whose employers also aren't on the 45-company list. Left unscored
+      rather than scored at zero — see the industryLeadershipCount comment in lib/schema.ts.
 
 admissions:
   acceptanceRate:
@@ -135,9 +137,18 @@ academicQuality:
     unit: "%"
     confidence: low
     notes: >-
-      Not found. The department's own faculty-listing page names 19 faculty but gives no individual
-      bios, titles, or degree credentials, and individual bio pages weren't locatable within the
-      research session's budget — left blank rather than guessing from titles alone.
+      Not found as a reportable rate. The department's bio subdomain (step.khu.ac.kr) is currently
+      unreachable (confirmed NXDOMAIN, not just a fetch-tool quirk), so only search-engine-indexed
+      snippets of its pages could be checked. 4 of the 19 named faculty were individually
+      identified with a named doctorate institution this way: Namho Chung (PhD, Sungkyunkwan
+      University), 이규민/Lee Gyu-min (PhD, Virginia Tech, Hospitality Management), 강경호/Kang
+      Kyung-ho (PhD, Temple University), and Sangwon Park (PhD, Temple University, Tourism
+      Management — independently corroborated by a 2025 Kyung Hee news article). A fifth, Jinsoo
+      Han, is confirmed as a professor since 1996 but his doctorate institution isn't stated
+      anywhere found. The remaining 14 of 19 aren't individually verified. Reporting a rate from 4
+      (or 5) of 19 would overstate precision given the roster's primary source is unreachable — left
+      blank, consistent with this project's convention for small, non-random samples elsewhere in
+      this dataset.
 
 costOfAttendance:
   totalCost:

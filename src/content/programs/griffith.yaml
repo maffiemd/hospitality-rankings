@@ -82,13 +82,18 @@ outcomes:
     unit: "named C-suite/EVP executives, 45-company sample"
     confidence: low
     notes: >-
-      Checked 2026-11-30 via sub-agent research across a neutrally selected sample of 45 major
-      hospitality, gaming, cruise, OTA, and foodservice companies (not an exhaustive alumni
-      census): no current C-suite/EVP executive's public bio credited a degree from this program
-      specifically. Left unscored rather than scored at zero — the search space (all executives at
-      all companies) is effectively unbounded, so a 45-company sample can show a hit but can't
-      confirm an absence. See the industryLeadershipCount comment in lib/schema.ts for how this
-      metric is defined.
+      Checked 2026-11-30, re-checked 2026-12-01 via sub-agent research across the same
+      neutrally selected sample of 45 major hospitality, gaming, cruise, OTA, and foodservice
+      companies (not an exhaustive alumni census): no current C-suite/EVP executive's public bio
+      credited a degree from this program specifically. Several Griffith alumni with hospitality
+      careers were individually checked and excluded — Dr. Jennifer Cronin (former President of
+      Wharf/Marco Polo Hotels, not on the sample list, and her own Griffith degree is in Japanese
+      and Economics, not hospitality/tourism), Thanuj De Alwis Goonewardena (runs a family hotel
+      business, not one of the 45 companies), and Brad Mercer (Complex GM at a Marriott-brand
+      property, a property-level not C-suite/EVP role). Left unscored rather than scored at zero —
+      the search space (all executives at all companies) is effectively unbounded, so a
+      neutrally-selected sample can show a hit but can't confirm an absence. See the
+      industryLeadershipCount comment in lib/schema.ts for how this metric is defined.
 
 admissions:
   acceptanceRate:
@@ -163,21 +168,37 @@ academicResearch:
 
 academicQuality:
   sixYearGraduationRate:
+    value: 62.6
     unit: "%"
+    source:
+      label: "Completion Rates of Higher Education Students — Cohort Analysis, 2010-2015 cohort"
+      url: https://education.gov.au/download/3940
+      publisher: Australian Government Department of Education, tabulated by Campus Morning Mail
+      asOfDate: "2015-01-01"
+    lastVerified: "2026-12-01"
     confidence: low
     notes: >-
-      Not yet sourced for v1. Checked 2026-11-03: no Griffith- or program-specific graduation-rate
-      figure found; Good Universities Guide's course-detail page for this program shows no
-      completion-rate percentage (N/A); QILT already confirmed to have no data for this program (per
-      task brief, small-sample suppression); griffith.edu.au blocks automated fetch (HTTP 403).
+      University-wide (not program-specific) six-year completion rate for domestic bachelor
+      students commencing in the 2010-2015 cohort — the most recent cohort in this Dept. of
+      Education cohort-analysis series; no newer Australian government release covering a later
+      commencing year was found, so this figure is over a decade old as of this check. The same
+      series shows Griffith's rate ranging 62.6%-64.8% across the 2005-2015 cohorts it covers, i.e.
+      broadly stable over time, which is why a decade-old figure is used here rather than left
+      blank. No program-specific (Tourism and Hotel Management-only) breakout exists in this or any
+      other source checked. Good Universities Guide's course-detail page shows no completion-rate
+      percentage (N/A); QILT has no data for this program (small-sample suppression);
+      griffith.edu.au blocks automated fetch (HTTP 403).
   retentionRate:
     unit: "%"
     confidence: low
     notes: >-
-      Not yet sourced for v1. Checked 2026-11-03: same result as sixYearGraduationRate above — no
-      Griffith- or program-specific retention figure found via Good Universities Guide or any other
-      accessible source; griffith.edu.au blocks automated fetch (HTTP 403); QILT already confirmed to
-      have no data for this program.
+      Not found to a usable standard. A Griffith internal "Student Retention Strategy 2012-2014"
+      document (hosted on a secure/intranet subdomain, found only via a search-engine snippet, not
+      independently fetched or verifiable) cites 80.8%-80.9% institution-wide retention for the
+      2009-2010 cohorts — both older and less verifiably sourced than the completion-rate figure
+      above, so not used. No other Griffith- or program-specific retention figure found via Good
+      Universities Guide or any other accessible source; griffith.edu.au blocks automated fetch
+      (HTTP 403); QILT has no data for this program.
   facultyStudentRatio:
     value: 28.1
     unit: students per faculty
