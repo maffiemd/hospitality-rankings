@@ -69,7 +69,6 @@ const { program } = ranking;
               <th>Metric</th>
               <th>Value</th>
               <th>Normalized</th>
-              <th>Confidence</th>
               <th>Source</th>
             </tr>
           </thead>
@@ -81,7 +80,6 @@ const { program } = ranking;
                   <td>{m.path}</td>
                   <td>{m.rawValue !== null ? `${m.rawValue} ${metric?.unit ?? ""}` : "Not yet sourced"}</td>
                   <td>{m.normalized !== null ? m.normalized.toFixed(0) : "—"}</td>
-                  <td>{metric?.confidence ?? "—"}</td>
                   <td>
                     {metric?.source ? (
                       <a href={metric.source.url} target="_blank" rel="noopener noreferrer">
