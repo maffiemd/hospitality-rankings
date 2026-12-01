@@ -11,18 +11,13 @@ import { href } from "../lib/url";
   <p class="prototype-note">
     This tool is a prototype, and the methodology below is still being refined. The categories, their
     weights, and the individual metrics are all subject to change as more data gets sourced, verified,
-    or corrected, so treat every score and rank as a snapshot of today's pipeline run rather than a
-    fixed or final number.
+    or corrected.
   </p>
 
   <p>
     This tool combines five categories into a single fit score (0-100) per program. How much each
     one counts is entirely up to you: the <a href={href("/#customize")}>comparison page</a> doesn't
-    rank anything until you set your own priorities with live sliders — there's no default weighting
-    baked into this tool. The categories and the metrics inside each one are listed below; the full
-    configuration (including each metric's own weight within its category) lives in one file in the
-    source code (<code>src/config/weights.ts</code>), so this page always matches what's actually
-    computed.
+    rank any programs until you set your own priorities.
   </p>
 
   <table>
@@ -55,93 +50,74 @@ import { href } from "../lib/url";
 
   <h2><span class="marker">&#9656;</span> What each category measures</h2>
   <p>
-    <strong>Career outcomes &amp; industry reputation</strong> looks at what happens to the people who
-    actually graduate: their starting salary, how many land a job, how recruiters in the hospitality
-    industry rate the program's reputation, how many hours of supervised, hands-on internship or work
+    <strong>Career outcomes &amp; industry reputation</strong> looks at students' starting salary, 
+    how many land a job, how recruiters in the hospitality
+    industry rate each program's reputation, how many hours of supervised, hands-on internship or work
     experience the curriculum requires, and how many of its named alumni now sit in senior (C-suite or
-    EVP) leadership roles at major hospitality, gaming, cruise, travel, and foodservice companies. For a
-    professional field like hospitality, what graduates go on to do is the clearest sign of a program's
-    real-world value. We looked for a simple internship "placement rate" too, but almost no program
-    actually publishes one — required internship hours is the closest thing most schools do disclose, so
-    it stands in as a measure of how much practical experience is actually built into the degree. The
-    alumni-leadership count comes from checking a fixed, neutrally chosen sample of roughly 45 major
-    companies' own executive bios for a degree credited to each program specifically — it's a sample, not
-    an exhaustive alumni census, so a program with no hit in that sample is left unscored on this one
-    metric rather than marked down to zero.
+    EVP) leadership roles at major hospitality, gaming, cruise, travel, and foodservice companies.
   </p>
   <p>
-    <strong>Academic research</strong> reflects the research strength of each program's faculty: the
-    combined career citation count of a program's current, named instructors, drawn from each person's
-    own publication record. It counts for less here than it typically would in a general university
-    ranking, since hospitality is a hands-on, apprenticeship-driven field rather than a pure research
-    discipline — but a faculty's scholarly standing is still a real signal of who is actually teaching
-    a program's students.
+    <strong>Academic research</strong> measures a program's research strength by summing the
+    career citation count of a program's current faculty.
   </p>
   <p>
-    <strong>Academic quality &amp; completion</strong> asks whether the students who enroll actually
-    finish, and how much individual attention they get along the way: six-year graduation rate,
+    <strong>Academic quality &amp; completion</strong> asks whether the students who enroll complete
+    their degrees, and how much individual attention they get along the way: six-year graduation rate,
     first-to-second-year retention, the ratio of students to faculty, and the share of named faculty
-    holding a doctorate. A program can look excellent on paper for the students who make it to
-    graduation while quietly losing a large share of its starting class — this category is meant to
-    catch that. Two notes worth knowing: graduation and retention figures are reported at the
+    holding a doctorate. Notes: graduation and retention figures are reported at the
     university level, not broken out by individual program, since that's the level most schools report
-    them at; and a faculty member only counts as a doctorate-holder once that could actually be
-    confirmed, never assumed just from a title like "Professor."
+    them at.
   </p>
   <p>
     <strong>Admissions selectivity</strong> covers how competitive a program is to get into — its
     acceptance rate, and how incoming students' standardized test scores compare to others applying in
-    their own country. This one counts for relatively little: a program's selectivity says more about
-    its applicant pool than about the education it actually delivers. Because countries use
+    their own country. Because countries use
     incompatible test scales (the SAT, the UK's UCAS Tariff, Hong Kong's HKDSE, and so on), scores are
     converted to a percentile within each test's own national cohort so programs can be compared fairly
     on one common scale. A couple of test systems don't have an official percentile conversion
     available yet, so those programs are simply left unscored on this one metric rather than guessed.
   </p>
   <p>
-    <strong>Cost of attendance</strong> is what a program actually costs you. Since most students don't
+    <strong>Cost of attendance</strong> measures how much students pay to attend each program. Since most students don't
     pay the published sticker price, we score each program's <strong>net price</strong> — the average
-    amount students actually pay after financial aid and scholarships — instead of the list price,
-    lower is better. For US programs, this comes from the federal government's own net price data,
+    amount students actually pay after financial aid and scholarships — instead of the list price. 
+    For US programs, this comes from the federal government's net price data,
     which is also broken out by family income, so the homepage's "Build your shortlist" tool lets you
-    see the figure for your own household income bracket instead of just an overall average. No
+    see the figure for your household income bracket instead of just an overall average. No
     equivalent disclosure exists outside the US, so the 9 non-US programs show their published sticker
-    price instead — clearly flagged with an asterisk in the table, since it's a real number, just a
-    less precise one.
+    price instead (flagged with an asterisk in the table).
   </p>
 
   <h2><span class="marker">&#9656;</span> Normalization</h2>
   <p>
-    Every raw metric (dollars, percentages, ratios, counts) is converted to a 0-100 scale via
+    Every metric (dollars, percentages, ratios, counts) is converted to a 0-100 scale via
     min-max normalization <em>against the current set of ranked programs</em>, so scores are always
-    relative to the active field, not fixed thresholds, and are recomputed every time the pipeline
-    runs. Metrics where lower is better (like acceptance rate) are inverted before averaging.
+    relative to the active field, not fixed thresholds. Metrics where lower is better (like acceptance rate) are inverted before averaging.
   </p>
   <p>
     When a program is missing a metric, that metric is excluded and the remaining metrics in its
     category are re-weighted proportionally, so a program is never penalized to a worst-possible score
     just because one data point hasn't been sourced yet. Instead, each program's profile page and the
-    rankings table show a <strong>data completeness</strong> percentage, so readers can see how much
+    rankings table show a <strong>data completeness</strong> percentage, to show how much
     of a program's score rests on verified data versus how much is still outstanding.
   </p>
 
   <h2><span class="marker">&#9656;</span> Minimum data to be ranked</h2>
   <p>
-    A composite score computed from one or two sourced metrics isn't a meaningful comparison against
-    a program with a dozen verified data points, but the re-weighting rule above means a sparse
-    program's one strong metric can otherwise dominate its (nearly empty) composite score. To prevent
-    data sparsity itself from producing a misleadingly high rank, a program needs at least {Math.round(MIN_COMPLETENESS_FOR_RANK * 100)}%
-    of tracked metrics sourced to receive a numeric rank. Programs below that threshold are still
-    scored and shown, and nothing is hidden, but they're listed separately as <a href={href("/")}>not yet ranked</a> rather
+    To prevent
+    data sparsity from producing a misleadingly high rank, a program needs at least {Math.round(MIN_COMPLETENESS_FOR_RANK * 100)}%
+    of tracked metrics sourced to be ranked. Programs below that threshold are still
+    scored and shown, but they're listed separately as <a href={href("/")}>not yet ranked</a> rather
     than competing against better-documented programs.
   </p>
 
   <h2><span class="marker">&#9656;</span> How this compares to other hospitality rankings</h2>
   <p>
-    CEOWORLD Magazine publishes a well-known hospitality &amp; hotel management ranking, but its
+    <strong>CEOWORLD Magazine</strong> publishes a well-known hospitality &amp; hotel management ranking, but its
     methodology is reputation/survey-weighted and does not disclose per-metric, per-program sourcing.
-    This project's explicit goal is the opposite: every number behind every score is individually
-    cited and dated, visible on each program's profile page and aggregated on the <a href={href("/sources/")}>sources page</a>. Where a reliable public source doesn't yet exist for a
+    This project's goal is the opposite: every number behind every score is individually
+    cited and dated, visible on each program's profile page and aggregated on the <a href={href("/sources/")}>sources page</a>. 
+    Where a reliable public source doesn't yet exist for a
     metric (recruiter reputation is the clearest example), that gap is stated outright rather than
     filled with an estimate.
   </p>
@@ -149,20 +125,14 @@ import { href } from "../lib/url";
     <strong>ShanghaiRanking's Global Ranking of Academic Subjects</strong> publishes its own annual
     Hospitality and Tourism Management table, built from five bibliometric indicators — citation
     impact, highly-cited researchers, top-journal output, international co-authorship, and editorial or
-    award prestige — all drawn from a 2021-2025 publication window, with no outcomes data at all. Its
-    citation measure is also normalized per paper over that rolling five-year window, where this
-    project's academic-research metric sums a faculty's entire career citation count instead.
+    award prestige. That ranking system has no student-centered metrics (e.g., cost of attendance, faculty to student ratio).
   </p>
 
   <h2><span class="marker">&#9656;</span> Disclosure</h2>
   <p>
     Michael Maffie, who built and maintains this tool, is an Assistant Professor at Cornell
-    University's Nolan School of Hotel Administration, one of the 20 programs compared here. Every
-    program's raw metrics and normalized category scores are computed by the identical public
-    formula described on this page, with no manual overrides for any program, including Cornell.
-    Those scores are fixed before any weighting is applied. The comparison page doesn't show a
-    default weighting at all; nothing is ranked until a reader sets their own priorities with the
-    sliders, so no single set of weights, ours or anyone else's, determines the result shown. Every
+    University's Nolan School of Hotel Administration, one of the programs compared here. For full transparency about 
+    metrics and data, every
     input is individually cited on that program's profile page, and the full scoring pipeline is
     open source, so the computation behind any program's numbers, Cornell's included, can be
     independently checked.
