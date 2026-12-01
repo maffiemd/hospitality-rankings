@@ -84,7 +84,7 @@ function costMetricScore(r: RankingsOutput["rankings"][number]) {
                       data-metric={m.path}
                       min="0"
                       max="100"
-                      step="5"
+                      step="1"
                       value={Math.round(m.weight * 100)}
                     />
                     <span class="slider-value" id={`subvalue-${metricKey(m.path)}`}>
