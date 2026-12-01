@@ -2,6 +2,55 @@
 import Layout from "../layouts/Layout.astro";
 import { CATEGORIES, MIN_COMPLETENESS_FOR_RANK } from "../config/weights";
 import { href } from "../lib/url";
+
+/** The fixed, neutrally selected 45-company sample checked for the alumni-leadership metric (outcomes.industryLeadershipCount) — see the comment on that field in lib/schema.ts. */
+const ALUMNI_SAMPLE_COMPANIES = [
+  { name: "Marriott International", industry: "Hospitality" },
+  { name: "Hilton Worldwide", industry: "Hospitality" },
+  { name: "Hyatt Hotels Corporation", industry: "Hospitality" },
+  { name: "IHG Hotels & Resorts", industry: "Hospitality" },
+  { name: "Four Seasons Hotels and Resorts", industry: "Hospitality" },
+  { name: "Accor", industry: "Hospitality" },
+  { name: "Mandarin Oriental Hotel Group", industry: "Hospitality" },
+  { name: "Wyndham Hotels & Resorts", industry: "Hospitality" },
+  { name: "Choice Hotels International", industry: "Hospitality" },
+  { name: "Radisson Hotel Group", industry: "Hospitality" },
+  { name: "Best Western Hotels & Resorts", industry: "Hospitality" },
+  { name: "Shangri-La Asia", industry: "Hospitality" },
+  { name: "Jumeirah Group", industry: "Hospitality" },
+  { name: "Rosewood Hotel Group", industry: "Hospitality" },
+  { name: "Minor Hotels (Minor International)", industry: "Hospitality" },
+  { name: "Indian Hotels Company Limited (Taj Hotels)", industry: "Hospitality" },
+  { name: "EIH Limited (Oberoi Group)", industry: "Hospitality" },
+  { name: "Omni Hotels & Resorts", industry: "Hospitality" },
+  { name: "Loews Hotels & Co", industry: "Hospitality" },
+  { name: "Jin Jiang Hotels", industry: "Hospitality" },
+  { name: "Huazhu Group", industry: "Hospitality" },
+  { name: "OYO Hotels & Homes", industry: "Hospitality" },
+  { name: "Hard Rock International", industry: "Hospitality" },
+  { name: "Disney Experiences", industry: "Hospitality" },
+  { name: "MGM Resorts International", industry: "Gaming" },
+  { name: "Las Vegas Sands Corp", industry: "Gaming" },
+  { name: "Caesars Entertainment", industry: "Gaming" },
+  { name: "Galaxy Entertainment Group", industry: "Gaming" },
+  { name: "SJM Holdings", industry: "Gaming" },
+  { name: "Genting Group", industry: "Gaming" },
+  { name: "Wynn Resorts", industry: "Gaming" },
+  { name: "Melco Resorts & Entertainment", industry: "Gaming" },
+  { name: "Carnival Corporation & plc", industry: "Cruise" },
+  { name: "Royal Caribbean Group", industry: "Cruise" },
+  { name: "Norwegian Cruise Line Holdings", industry: "Cruise" },
+  { name: "MSC Cruises", industry: "Cruise" },
+  { name: "Booking Holdings", industry: "Travel" },
+  { name: "Expedia Group", industry: "Travel" },
+  { name: "Trip.com Group", industry: "Travel" },
+  { name: "Airbnb", industry: "Travel" },
+  { name: "TUI Group", industry: "Travel" },
+  { name: "Compass Group", industry: "Foodservice" },
+  { name: "Aramark", industry: "Foodservice" },
+  { name: "Sodexo", industry: "Foodservice" },
+  { name: "Elior Group", industry: "Foodservice" },
+];
 ---
 
 <Layout title="Methodology">
@@ -56,6 +105,27 @@ import { href } from "../lib/url";
     experience the curriculum requires, and how many of its named alumni now sit in senior (C-suite or
     EVP) leadership roles at major hospitality, gaming, cruise, travel, and foodservice companies.
   </p>
+  <details class="company-sample">
+    <summary>The {ALUMNI_SAMPLE_COMPANIES.length}-company sample checked for alumni leadership</summary>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Industry</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          ALUMNI_SAMPLE_COMPANIES.map((c) => (
+            <tr>
+              <td>{c.name}</td>
+              <td>{c.industry}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </details>
   <p>
     <strong>Academic research</strong> measures a program's research strength by summing the
     career citation count of a program's current faculty.
@@ -183,6 +253,21 @@ import { href } from "../lib/url";
     background: var(--accent-bg);
     padding: 0.1rem 0.3rem;
     border-radius: 3px;
+  }
+
+  .company-sample {
+    margin: 1rem 0 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0.75rem 1rem;
+  }
+  .company-sample summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+  .company-sample table {
+    margin: 1rem 0 0.25rem;
   }
 
   .prototype-note {
