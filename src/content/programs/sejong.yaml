@@ -10,7 +10,16 @@ outcomes:
   startingSalary:
     unit: USD/year
     confidence: low
-    notes: Not found. Checked Korean-language search terms for Hotel & Tourism Management graduate starting salary; no verifiable disclosed figure located.
+    notes: >-
+      Not found. Checked Korean-language search terms for Hotel & Tourism Management graduate
+      starting salary; no verifiable disclosed figure located. Re-checked 2026-12-09: located the
+      specific data.go.kr open-data mirror of the right underlying dataset — 교육부_교육통계서비스_
+      취업_데이터셋 (https://www.data.go.kr/data/15139279/fileData.do), described as department-level
+      졸업자/취업률/진학률 data, which should include this field's underlying institutional source —
+      but couldn't retrieve actual rows: the portal page has no preview table and no plain-fetchable
+      download URL (needs its own registration/download flow a simple fetch can't complete).
+      Dataset ID noted for a future session with portal access; not used since no row was actually
+      seen.
   employmentRate:
     unit: "%"
     confidence: low
@@ -18,6 +27,10 @@ outcomes:
       Not found at the department level. academyinfo.go.kr (대학알리미), the correct official
       disclosure portal, couldn't be fetched directly; only unrelated graduate-school admission
       fill-rate figures (not employment rates) turned up via a third-party mirror, and weren't used.
+      Re-checked 2026-12-09: same data.go.kr dataset lead as startingSalary (15139279) identified
+      but not retrievable this session. A decontextualized "취업률 70%" headline in a 2024 admissions
+      guide surfaced via Korean search but couldn't be confirmed as belonging to this department
+      vs. the business school — not used.
   recruiterReputationScore:
     value: 47.3
     unit: "0-100"
@@ -91,11 +104,31 @@ academicResearch:
       largest contributor, is deliberately excluded: two third-party profiles under his name show
       irreconcilable totals (~20k vs. ~37k citations) and no Sejong Pure profile page could be
       located for him, so his figure isn't included rather than guessed. Treat this total as a
-      substantial undercount of the department's real research output.
+      substantial undercount of the department's real research output. Re-checked 2026-12-09:
+      Heesup Han's Pure profile still returned HTTP 403 (not bypassed). Attempted to add newly
+      identified faculty Seul Ki Lee via OpenAlex, but multiple distinct "Seul Ki Lee" authors are
+      affiliated with Sejong University there with wildly different citation counts (4,395 vs. 5),
+      and neither a field-based (tourism/hotel revenue management) nor institution-ID-based
+      disambiguation attempt resolved which record is her — not added, per this project's
+      no-guessing convention. Yeon Ji-hwan wasn't checked this round. Sum unchanged at 11,745.
   researchFundingUSD:
     unit: USD/year
     confidence: low
-    notes: Not found. No disclosed Korean National Research Foundation grant total or university research-funding figure specific to this college was located.
+    notes: >-
+      Not found as an annual, program-specific figure, despite a real lead this round: Sejong's
+      College of Hospitality & Tourism Management (jointly with the College of AI Convergence)
+      was selected for the Ministry of Culture, Sports and Tourism's 2024 CT 전문인력양성 (tourism
+      track) R&D program, "디지털테크 투어리즘을 선도할 석박사 전문인력양성" (thevaluenews.co.kr,
+      2024-09-27) — total project budget 2.75 billion KRW across 3 stages (7.5억 + 10억 + 10억).
+      Not used as this field's value for three reasons: (1) it's a one-off, multi-year project
+      total with no stated per-year breakdown or project duration, so converting it to USD and
+      reporting it under a "USD/year" field would misstate a lump sum as an annual figure; (2)
+      it's jointly attributed to this college AND a separate AI college, not exclusively
+      Hospitality & Tourism; (3) this project has consistently excluded this same shape of
+      single named project grant for other schools (Bournemouth's UKRI grants, Bond's and AUT's
+      checked grant databases) as not a "program total" in the sense this field asks for. No
+      other National Research Foundation or university-disclosed figure specific to this college
+      was located.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)
@@ -119,11 +152,24 @@ academicQuality:
   sixYearGraduationRate:
     unit: "%"
     confidence: low
-    notes: Not found. academyinfo.go.kr, the correct named source, couldn't be fetched directly (JavaScript-rendered portal); no alternate figure found.
+    notes: >-
+      Not found. academyinfo.go.kr, the correct named source, couldn't be fetched directly
+      (JavaScript-rendered portal); no alternate figure found. Re-checked 2026-12-09: no
+      department-level data.go.kr mirror specific to graduation rate was identified (unlike
+      retentionRate below); academyinfo.go.kr's root domain still returns only a bare,
+      content-free page shell.
   retentionRate:
     unit: "%"
     confidence: low
-    notes: Not found, same academyinfo.go.kr access limitation as sixYearGraduationRate.
+    notes: >-
+      Not found, same academyinfo.go.kr access limitation as sixYearGraduationRate. Re-checked
+      2026-12-09: located the specific data.go.kr mirror of the underlying disclosure table —
+      교육부_대학알리미_중도탈락 학생 현황_대학_학과별 (https://www.data.go.kr/data/15164570/fileData.do),
+      department-level, 2023-2026, with a 중도탈락학생비율 (dropout-rate) column that would let
+      retention be computed as (100% − dropout rate) for this specific department. Could not
+      actually pull the row for this department — the portal page has no preview table and no
+      plain-fetchable file/API URL, only its own registration/download flow. Dataset ID noted for
+      a future session with portal access; not used since no row was actually seen.
   facultyStudentRatio:
     value: 20.3
     unit: students per faculty
@@ -147,7 +193,14 @@ academicQuality:
       college. Of the handful of faculty individually identified elsewhere in this research
       (Choongbeom Choi, Chung-Hun Lee, Jinsoo Hwang, Heesup Han, and Dean Kim Hong-beom), all appear
       to hold doctorates, but reporting a rate from this small, non-random sample against an unknown
-      total faculty count would overstate precision. Left blank.
+      total faculty count would overstate precision. Left blank. Re-checked 2026-12-09: identified
+      2 more current faculty not individually confirmed before — Seul Ki Lee (promoted Jan 2026 to
+      Managing Editor of Elsevier's Tourism Management Perspectives) and Yeon Ji-hwan (appointed
+      department head effective 2026-02-01) — but neither's doctorate institution could be
+      confirmed. No working Korean-language department homepage was found (only a non-functional
+      site-wide "Faculty Finder" on the English site), and Heesup Han's Elsevier Pure profile page
+      (sejong.elsevierpure.com) returned HTTP 403 directly. Still too small/incomplete a sample to
+      report a rate.
 
 costOfAttendance:
   totalCost:
@@ -159,7 +212,12 @@ costOfAttendance:
       isolated to this college specifically, with no bundled living-cost figure despite claiming to
       be a total, and Sejong's own official tuition-notice pages for this college couldn't be
       retrieved. The exchange rate needed to convert even that figure also couldn't be independently
-      verified this session. Left blank rather than reporting an unverified estimate.
+      verified this session. Left blank rather than reporting an unverified estimate. Re-checked
+      2026-12-09: several ipsi.sejong.ac.kr admissions-office PDF URLs either 404'd or were general
+      guides with no tuition table; the only concrete figure found was for Sejong's graduate tourism
+      program (관광대학원, 4,841,548 KRW/year via a third-party 대학알리미 aggregator) — a different,
+      graduate-level program, not usable here. Korean universities' undergraduate tuition notices
+      are typically posted only to a logged-in student portal, not publicly. Still blank.
   netPrice:
     unit: USD/year
     confidence: low

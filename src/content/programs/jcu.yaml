@@ -112,29 +112,41 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
+    value: 17084
     unit: "total career citations, current named faculty (OpenAlex)"
-    confidence: low
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: medium
     notes: >-
-      Not yet sourced — matching blocked entirely by OpenAlex daily budget exhaustion (shared key hit its $1/day cap) before any of this school\'s 4 current named faculty could be queried. Pending a follow-up pass once the budget resets.
-      Checked 2026-11-03: still blocked, and now for a second, independent reason — jcu.edu.au (the
-      program's own staff directory, which would be needed to re-derive the "4 current named faculty"
-      list for OpenAlex matching) returns HTTP 403 to automated fetch site-wide, so this pass couldn't
-      even get as far as re-attempting the OpenAlex lookups. A search snippet surfaced one JCU-affiliated
-      academic, Dr Zilmiyah Kamble (Senior Lecturer, Business — Hospitality & Tourism Management), but
-      she's listed on the JCU Singapore campus staff page, not confirmed as one of this program's "4
-      current named faculty," so not used. Needs a human to open JCU's own program-level staff directory
-      directly and, separately, confirm the OpenAlex budget has reset.
+      The program's "4 current named faculty" were confirmed via JCU's tourism research-unit
+      portfolio page (portfolio.jcu.edu.au/researchers?unit=Tourism, reachable despite jcu.edu.au's
+      site-wide 403): Denis Tolkach, Gianna Moscardo, Jenny Panchal, Tingzhen Chen. Dr Zilmiyah
+      Kamble (JCU Singapore) is confirmed NOT one of these 4 — excluded. Sum of OpenAlex
+      cited_by_count across 3 of the 4, each confirmed James Cook University-affiliated: Denis
+      Tolkach (2431), Gianna Moscardo (14530, a second near-empty duplicate record excluded),
+      Jenny Panchal (123). Tingzhen Chen excluded as ambiguous: the only JCU-affiliated candidate
+      (1309 cites) mixes genuine tourism-research topics with unrelated materials-science/
+      chemistry topics and several Chinese-institution affiliations — a classic OpenAlex
+      name-collision merge, not one person, so not used. Partial-roster sum (3 of 4), not a
+      confirmed complete department total.
   researchFundingUSD:
     unit: USD/year
     confidence: low
     notes: >-
-      Not sourced. This field previously used university-wide federal R&D-expenditure totals
-      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
-      figures measure total institutional research spending across every department, not funding
-      specific to this hospitality program, making them a misleading proxy almost regardless of
-      the program itself. This project is moving to program-level, self-reported or survey-based
-      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
-      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
+      Not sourced. Re-checked 2026-12-09: no ARC-funded JCU tourism/hospitality grant found (the
+      one JCU+ARC match located was an unrelated tropical-rainforest climate-resilience project).
+      Confirmed JCU's "Into the future: Leisure, Travel, Tourism, and Hospitality" flagship group
+      exists within CITBA, led by A/Prof Josephine Pryce and Prof Abhishek Bhati, but no budget,
+      grant amount, or endowment figure for it appears in any reachable page or search snippet
+      (jcu.edu.au still 403s directly). The university-wide $10M "JCU Horizons Program" (Jan 2026)
+      exists but is explicitly university-wide, so excluded per this field's program-specific
+      rule. This field previously used university-wide federal R&D-expenditure totals as a
+      stand-in, but that approach was dropped project-wide as a misleading proxy — left unsourced
+      until a genuine program-level figure is found.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)
@@ -160,7 +172,15 @@ academicQuality:
       Not yet sourced for v1. Checked 2026-11-03: no JCU- or program-specific graduation-rate figure
       found; Good Universities Guide's course-detail page for this program shows no completion-rate
       percentage (N/A); QILT already confirmed to have no data for this program (per task brief,
-      small-sample suppression); jcu.edu.au blocks automated fetch (HTTP 403).
+      small-sample suppression); jcu.edu.au blocks automated fetch (HTTP 403). Re-checked 2026-12-09:
+      the Dept of Education's "Section 15 — Attrition, Success and Retention" tables (the most
+      promising remaining source) were unreachable by a different failure mode this time — WebFetch
+      and direct curl both timed out/errored across three attempts on education.gov.au, which reads
+      as a transient server/connectivity issue rather than a deliberate block, unlike jcu.edu.au's
+      confirmed 403. A search snippet surfaced an unlabeled row of 13 numbers under "James Cook
+      University" in a 2018 Section 15 PDF, but without being able to open the PDF to confirm which
+      table/metric/year-range they belong to, using them would risk an unverified guess — not used.
+      Worth a dedicated retry against education.gov.au directly in a future round.
   retentionRate:
     unit: "%"
     confidence: low
@@ -168,7 +188,9 @@ academicQuality:
       Not yet sourced for v1. Checked 2026-11-03: same result as sixYearGraduationRate above — no
       JCU- or program-specific retention figure found via Good Universities Guide or any other
       accessible source; jcu.edu.au blocks automated fetch (HTTP 403); QILT already confirmed to have
-      no data for this program.
+      no data for this program. Re-checked 2026-12-09: same education.gov.au access failure as
+      sixYearGraduationRate (timeouts, not a confirmed block) prevented checking the Section 15
+      tables; no other source surfaced a figure.
   facultyStudentRatio:
     value: 16.2
     unit: students per faculty
@@ -243,4 +265,8 @@ costOfAttendance:
       a different year/snapshot than, and not directly comparable to, this file's tuition+living-cost
       total above; not used as a net price, since it isn't net of aid either.) Left blank; this program
       continues to be scored on sticker price (totalCost above) for Cost of Attendance, per this
-      project's fallback rule (see lib/cost.ts).
+      project's fallback rule (see lib/cost.ts). Re-checked 2026-12-09 across Bachelorsportal,
+      Collegedunia, IDP, Hotcourses, and College Board: no change — College Board's own JCU profile
+      explicitly lists net price as "Not available," and only further fixed/ceiling scholarship
+      values turned up (up to 25% JCU Brisbane scholarship, a 30% ASEAN 2024 award, a 45% "SEA's
+      Brightest 20" award), none a disclosed average.

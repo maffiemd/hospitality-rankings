@@ -1,0 +1,222 @@
+slug: uf-them
+name: Bachelor of Science in Tourism, Hospitality and Event Management
+institution: University of Florida — Department of Tourism, Hospitality & Event Management, College of Health & Human Performance
+country: United States
+region: US
+website: https://hhp.ufl.edu/academics/tourism-hospitality-event-management-them/
+degreeName: Bachelor of Science in Tourism, Hospitality and Event Management
+
+outcomes:
+  startingSalary:
+    value: 63276
+    unit: USD/year
+    source:
+      label: "THEM program page — graduate career outcome data"
+      url: https://hhp.ufl.edu/academics/tourism-hospitality-event-management-them/
+      publisher: Steppingblocks (data), displayed by University of Florida THEM
+      asOfDate: "2025-01-01"
+    lastVerified: "2026-12-01"
+    confidence: low
+    notes: >-
+      UF's own program page displays two Steppingblocks-sourced figures with no stated
+      methodology, sample size, or year: a "5-year average" of $63,276 (used here as the closer
+      proxy for early-career earnings) and a "current average" of $77,877 (likely skewed by
+      longer-tenured alumni, not used). Neither is explicitly labeled a starting salary.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found. No THEM program page, UF Career Connections Center page, or public
+      major-specific breakout of UF's university-wide Graduation Survey was located before the
+      research session's tool budget ran out.
+  recruiterReputationScore:
+    value: 35.9
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2026 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://www.topuniversities.com/university-subject-rankings/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data aggregator; QS's own site returned HTTP 403 to automated fetch)
+      asOfDate: "2026-03-25"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: UF placed in the 51-100 band in the 2026 edition per the aggregator mirror; not independently cross-checked against QS's own site directly.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: >-
+      Conflicting figures across the department's own pages, none unambiguously stated as "the"
+      required hour total. The B.S. requires a 12-credit capstone internship course (LEI 4940);
+      the department's practicum policy states 48 clock hours per credit hour (which would put
+      the 12-credit internship at ~576 hours), while a separate program-page claim describes
+      graduates joining the workforce "with over 600 hours of industry experience" as an outcome
+      statement, not a stated requirement. Left blank rather than picking one of these
+      not-fully-reconciled figures.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Mostly not researched — the research session's tool budget ran out before a systematic
+      45-company check. Only Disney Experiences was checked given UF's Florida location: two
+      Disney-connected names surfaced via UF's own THEM adjunct-faculty pages (Joe Norsworthy,
+      former VP of Strategy and Planning at Disney Parks & Resorts, but his degree is from UCF
+      not UF; Rick Merriman, a retired Disney Parks & Resorts executive with a UF degree, but in
+      industrial/systems engineering, not hospitality, and retired rather than currently sitting)
+      — neither qualifies. The remaining ~44 companies weren't checked.
+
+admissions:
+  acceptanceRate:
+    value: 24.2
+    unit: "%"
+    source:
+      label: "University of Florida — institution profile"
+      url: https://datausa.io/profile/university/university-of-florida
+      publisher: DataUSA (IPEDS-derived)
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      University-wide rate (17,804 admitted of 73,557 applicants), corroborated by College
+      Factual citing the same underlying IPEDS data. A separately computed ~19.8% figure from
+      UF's own "Class of 2030 Admitted Student Profile" page covers a different, later entering
+      cohort and isn't directly comparable; UF's official Common Data Set PDF was fetched but
+      returned only an unreadable compressed binary stream, so the discrepancy wasn't resolved
+      against the primary source. Program-specific rate not published.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: >-
+      University-wide raw scores found (SAT 25-75th percentile 1420-1520; ACT composite 25-75th
+      percentile 32-35), per UF's own "Class of 2030 Admitted Student Profile." The percentile
+      conversion itself wasn't completed — the research session ran out of budget before
+      fetching the College Board's or ACT's own percentile tables — so no percentile value is
+      recorded.
+
+academicResearch:
+  facultyPubCitationIndex:
+    value: 37827
+    unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-02"
+    lastVerified: "2026-12-02"
+    confidence: medium
+    notes: >-
+      Sum of OpenAlex cited_by_count across 7 of 8 named THEM faculty: Rachel J.C. Fu (225),
+      Heather Gibson (13561, picked from 20 same-name candidates by UF affiliation match),
+      Svetlana Stepchenkova (8751), Andrei Kirilenko (5370), Oscar (Hengxuan) Chi (5666), Nasim
+      Binesh (0), Yao-Chin Wang (4254). Jinwon Kim: 54 same-name candidates with scattered,
+      apparently-conflated affiliation histories — excluded as ambiguous rather than guessed. The
+      department's faculty page had a "Load More" control, so this list may not be the complete
+      current roster — partial-roster sum, not a full department total.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. This project requires a program-specific, self-reported, or survey-based figure
+      for this field. The Eric Friedheim Tourism Institute (housed in this department) was
+      identified as a plausible source but its current page/annual-report PDF couldn't be
+      located (stale link, 404) before the research session's tool budget ran out.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Tourism, Hospitality & Event Management PhD"
+      url: https://hhp.ufl.edu/them-phd
+      publisher: University of Florida, College of Health & Human Performance
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: A genuine doctoral track specific to this field exists as a concentration within the college's PhD program, with its own admissions page, current PhD students, and named THEM faculty committee chairs — not a freestanding "PhD in Hospitality" degree title.
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 91
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 134130)"
+      url: https://nces.ed.gov/collegenavigator/?id=134130
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide, 150%-of-normal-time rate for the Fall 2018 entering cohort (Fall 2016 cohort was 90%). Not department-specific.
+  retentionRate:
+    value: 98
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 134130)"
+      url: https://nces.ed.gov/collegenavigator/?id=134130
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide full-time first-to-second-year retention, Fall 2023 cohort returning Fall 2024 (part-time was 72%). Not department-specific.
+  facultyStudentRatio:
+    value: 16
+    unit: students per faculty
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 134130)"
+      url: https://nces.ed.gov/collegenavigator/?id=134130
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide figure, independently cross-confirmed by College Factual's identical 16:1 ratio. Not department-specific.
+  facultyDoctorateRate:
+    value: 88.9
+    unit: "%"
+    source:
+      label: "Department of Tourism, Hospitality & Event Management — faculty listing"
+      url: https://hhp.ufl.edu/about/departments/them/faculty
+      publisher: University of Florida, Department of Tourism, Hospitality & Event Management
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      8 of 9 named faculty on the department's current listing hold a PhD (Nasim Binesh, Oscar
+      Chi, Rachel Fu, Heather Gibson, Jinwon Kim, Andrei Kirilenko, Svetlana Stepchenkova,
+      Yao-Chin Wang), individually bio-verified by the degree credential shown next to each name.
+      The ninth, Shannon Sumerlin, holds a JD (a professional, not research, doctorate) — excluded
+      from the PhD count, consistent with how this project treats JDs elsewhere. The page had a
+      "Load More" control, so this 9-person list may not be the complete current roster.
+
+costOfAttendance:
+  totalCost:
+    value: 23521
+    unit: USD/year
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 134130)"
+      url: https://nces.ed.gov/collegenavigator/?id=134130
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: In-state, on-campus total cost of attendance for 2024-2025 (off-campus $23,621; off-campus-with-family $11,401, for reference). University-wide, not department-specific.
+  netPrice:
+    value: 11936
+    unit: USD/year
+    byIncomeBracket:
+      "0-30000": 1982
+      "30001-48000": 2768
+      "48001-75000": 7151
+      "75001-110000": 12905
+      "110001-plus": 16723
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 134130), Net Price section"
+      url: https://nces.ed.gov/collegenavigator/?id=134130
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: >-
+      IPEDS average net price for full-time, first-time, in-state undergraduates receiving
+      grant/scholarship aid, 2023-24. College Factual independently reports identical bracket
+      figures but a different overall average ($17,140 vs. this $11,936), likely a different
+      blending methodology — the primary NCES figure is used. University-wide, not
+      department-specific.

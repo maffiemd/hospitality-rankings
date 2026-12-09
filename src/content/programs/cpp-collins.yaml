@@ -1,0 +1,180 @@
+slug: cpp-collins
+name: Bachelor of Science in Hospitality Management
+institution: California State Polytechnic University, Pomona — Collins College of Hospitality Management
+country: United States
+region: US
+website: https://www.cpp.edu/collins/index.shtml
+degreeName: Bachelor of Science in Hospitality Management
+
+outcomes:
+  startingSalary:
+    value: 35592
+    unit: USD/year
+    source:
+      label: "Hospitality Management — academic major salary data"
+      url: https://www.collegefactual.com/colleges/california-state-polytechnic-university-pomona/
+      publisher: College Factual (IPEDS/College Scorecard-derived)
+      asOfDate: "2026-07-01"
+    lastVerified: "2026-12-01"
+    confidence: low
+    notes: Aggregator-derived average salary for Hospitality Management majors (156 completions), not a college-published career-services figure; not independently cross-checked against a Collins College career-outcomes page before research budget ran out.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: Not researched — the research session's tool budget ran out before this field was reached. Not a confirmed absence.
+  recruiterReputationScore:
+    unit: "0-100"
+    confidence: low
+    notes: Not found. QS's Hospitality & Leisure Management subject table (topuniversities.com) returned HTTP 403; the research session ran out of budget before a third-party mirror could be checked.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    value: 800
+    unit: hours
+    source:
+      label: "Collins College of Hospitality Management — FAQ"
+      url: https://www.cpp.edu/collins/about/faq.shtml
+      publisher: Collins College of Hospitality Management, Cal Poly Pomona
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: >-
+      800 total hours of hospitality work experience required before graduation (not strictly
+      labeled "internship" — internships are one of several qualifying routes alongside paid jobs
+      and short-term "micro-internships"). Transfer students may apply up to 400 hours earned
+      before enrollment; at least 400 hours must be completed while enrolled at Cal Poly Pomona.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: Not researched — the research session's tool budget ran out before the 45-company check began. Not a confirmed absence.
+
+admissions:
+  acceptanceRate:
+    value: 75
+    unit: "%"
+    source:
+      label: "California State Polytechnic University-Pomona — institution profile"
+      url: https://www.collegefactual.com/colleges/california-state-polytechnic-university-pomona/
+      publisher: College Factual (IPEDS-derived)
+      asOfDate: "2026-07-01"
+    lastVerified: "2026-12-01"
+    confidence: low
+    notes: University-wide rate from an IPEDS-derived aggregator, not Cal Poly Pomona's own Common Data Set or the CSU system's own disclosure, which wasn't reached before the research budget ran out.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: Not researched — the research session's tool budget ran out before this field was reached.
+
+academicResearch:
+  facultyPubCitationIndex:
+    value: 9997
+    unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-02"
+    lastVerified: "2026-12-02"
+    confidence: medium
+    notes: >-
+      Sum of OpenAlex cited_by_count across 6 of 7 named Collins College faculty (names found via
+      the college's own bios/ pages): Ben Dewald (536), Myong Jae Lee (4615), Michelle "Myongjee"
+      Yoo (779), Lea R. Dopson (538), Li Ge (173), Wan Yang (3356), all with confirmed Cal Poly
+      Pomona affiliation. Patrick Lee: 3 distinct OpenAlex records (297/327/27 citations) all show
+      Cal Poly Pomona but can't be disambiguated as the specific Collins College DBA professor —
+      excluded rather than guessed. Partial-roster sum, not a confirmed complete department
+      total.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. This project requires a program-specific, self-reported, or survey-based figure
+      for this field (university-wide federal R&D totals are not an acceptable proxy) — no such
+      figure was located before the research session's tool budget ran out.
+  hasPhDProgram:
+    value: 0
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Collins College of Hospitality Management — About/FAQ"
+      url: https://www.cpp.edu/collins/about/faq.shtml
+      publisher: Collins College of Hospitality Management, Cal Poly Pomona
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: Collins College offers only a B.S. and M.S. in Hospitality Management plus two minors (Hospitality, Culinology) — no doctoral program.
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 68
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 110529)"
+      url: https://nces.ed.gov/collegenavigator/?id=110529
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide, 150%-of-normal-time rate for the Fall 2018 entering cohort (the Fall 2016 cohort was 66%). Not Collins-College-specific.
+  retentionRate:
+    value: 87
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 110529)"
+      url: https://nces.ed.gov/collegenavigator/?id=110529
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide full-time first-to-second-year retention, Fall 2023 cohort returning Fall 2024. Not Collins-College-specific.
+  facultyStudentRatio:
+    value: 25
+    unit: students per faculty
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 110529)"
+      url: https://nces.ed.gov/collegenavigator/?id=110529
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: University-wide figure, no specific year labeled on the Navigator page itself; independently cross-confirmed by College Factual's identical 25:1 figure.
+  facultyDoctorateRate:
+    unit: "%"
+    confidence: low
+    notes: Not researched — the research session's tool budget ran out before the Collins College faculty directory could be pulled and bio-verified.
+
+costOfAttendance:
+  totalCost:
+    value: 29722
+    unit: USD/year
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 110529)"
+      url: https://nces.ed.gov/collegenavigator/?id=110529
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: In-state, on-campus total cost of attendance for 2024-2025 (off-campus-not-with-family $33,534; off-campus-with-family $13,722, for reference). University-wide, not Collins-College-specific.
+  netPrice:
+    unit: USD/year
+    byIncomeBracket:
+      "0-30000": 7851
+      "30001-48000": 8433
+      "48001-75000": 10734
+      "75001-110000": 13894
+      "110001-plus": 20716
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 110529), Net Price section"
+      url: https://nces.ed.gov/collegenavigator/?id=110529
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-12-01"
+    confidence: low
+    notes: >-
+      IPEDS average net price by family income bracket, in-state, full-time first-time
+      beginning students, 2023-24. The research pass that found these brackets did not capture
+      College Navigator's overall ("all income levels") net-price figure, which this project's
+      scoring requires to use the bracket data at all (see lib/cost.ts) — without it, this
+      program falls back to sticker price (totalCost above) for Cost of Attendance until the
+      overall figure is confirmed.

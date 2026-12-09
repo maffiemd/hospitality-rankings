@@ -1,0 +1,228 @@
+slug: aut
+name: Bachelor of International Hospitality Management
+institution: Auckland University of Technology — School of Hospitality and Tourism, Faculty of Culture and Society
+country: New Zealand
+region: Asia-Pacific
+website: https://www.aut.ac.nz/study/study-options/hospitality-tourism-and-events/courses/bachelor-of-international-hospitality-management
+degreeName: Bachelor of International Hospitality Management
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. AUT's own site blocks automated fetch (HTTP 403, confirmed via both WebFetch
+      and a direct curl test, so not a tool-specific block). New Zealand's careers.govt.nz has
+      been decommissioned (redirects to tahatu.govt.nz, which has no hospitality-sector salary
+      data), and Education Counts / Tertiary Education Commission pages also returned 403.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Found but deliberately not used: Times Higher Education's own AUT profile page states
+      both "95 per cent" (intro) and "96%" (under "Global Employability") for "available
+      graduates in paid employment within nine months," internally inconsistent and undated,
+      with "available graduates" undefined. QS/topuniversities.com independently shows 96% in
+      the same framing (possibly sharing an upstream source with THE). A separate Wikipedia-cited
+      figure gives 86% "employed full-time within nine months" — a different metric (full-time
+      vs. any paid employment), also undated. Given the source's own internal 95/96%
+      contradiction and the mismatch with the 86% figure, no value is recorded rather than
+      picking one of three conflicting numbers. University-wide, not program-specific, in all
+      cases.
+  recruiterReputationScore:
+    value: 42.8
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2026 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://www.topuniversities.com/university-subject-rankings/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data mirror, xuanxiao.org; QS's own site still returns HTTP 403 to automated fetch)
+      asOfDate: "2026-03-25"
+    lastVerified: "2026-12-03"
+    confidence: medium
+    notes: >-
+      AUT's full 2026 row per the mirror: ranked 50= globally, overall score 48.6, Academic
+      Reputation 53.4, Employer Reputation 42.8 (used here), Citations per Paper 64.2 — not
+      independently cross-checked against QS's own site directly. AUT's own news release
+      corroborates "equal 50th... equal first among NZ universities" for this edition. A separate,
+      older AUT news mention of "45th" doesn't state which edition it refers to and wasn't used.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: >-
+      A work-integrated-learning component is confirmed to exist — AUT's own programme guide
+      (via search snippet, since aut.ac.nz blocks direct fetch) describes "workplace experience
+      where you work with an organisation on a project related to your major," and a third-party
+      agency page describes practical training in the program's training restaurants — but no
+      source states a mandatory hour total.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Systematically checked this round (via search snippets, since aut.ac.nz's own alumni
+      directory 403s direct fetch) against Hilton, Marriott, Hyatt, IHG, Accor, Booking.com,
+      Expedia, Choice Hotels, and Wyndham — no AUT hospitality graduate found at C-suite/EVP
+      level at any of them. The two most senior AUT-linked people surfaced are both well below
+      that bar and not at a sampled company: Colin McClean (AUT Master's, not this Bachelor's),
+      "GM NZ Hotel Operations" at SkyCity (NZ-listed, not in the 45-company sample), and Perry
+      Chan (AUT BIHM 2009), "Operations Manager" at SkyCity Hotel. A genuine checked-negative
+      for the companies above, not an unexamined gap — but AUT's alumni page only showcases a
+      handful of self-selected profiles, so this isn't a high-confidence absence across the full
+      45-company sample (no LinkedIn search access this round).
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: Not found. No AUT page or third-party aggregator (StudySpy, Study New Zealand, Unienrol) publishes a program-level acceptance rate; all give entry-requirement minimums instead.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: >-
+      Not found. New Zealand domestic admission uses NCEA/University Entrance rather than
+      SAT/ACT; AUT's own minimum for NZ qualifications is stated only as "University Entrance or
+      equivalent," with no specific NCEA level/credit threshold confirmed for this standalone
+      degree, and no official NZQA NCEA-to-percentile conversion table was located. International
+      applicants require IELTS 6.0 overall (no band below 5.5), which isn't the SAT-equivalent
+      percentile this field asks for.
+
+academicResearch:
+  facultyPubCitationIndex:
+    value: 17616
+    unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-02"
+    lastVerified: "2026-12-02"
+    confidence: medium
+    notes: >-
+      aut.ac.nz still blocks all automated fetch (403), so no roster could be pulled from AUT's own
+      site directly; names were instead found via search-engine snippets of AUT staff/adjunct
+      pages and apacchrie.org. Sum of OpenAlex cited_by_count across 5 of 6 named School of
+      Hospitality and Tourism faculty: Peter B. Kim (4630), Shelagh Mooney (2444), Heike Annette
+      Schänzel (3208), Alison Jane McIntosh (6781), Tracy Harkison (553), all with confirmed AUT
+      affiliation. David Williamson: not found in OpenAlex. Partial-roster sum, not a confirmed
+      complete department total.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found as a program-specific figure. AUT has won Marsden Fund grants in recent rounds
+      (2023: 4 projects ~NZD 2.5M; 2021: 4 projects ~NZD 2.8M; 2018: 5 projects), but none of the
+      named recipients are from the School of Hospitality and Tourism — university-wide, across
+      unrelated departments, so wouldn't qualify even if matched. The School's own pages describe
+      a "Hospitable Futures Research Fund" (lead: A/Prof Shelagh Mooney) funding its current
+      research clusters (Sustainable Workforce, Tourism For All NZ, NZ Events) — plausibly the
+      right kind of program-specific fund, but no dollar total for it was found in any reachable
+      page or search snippet.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Current PhD student profiles, AUT School of Hospitality and Tourism"
+      url: https://www.aut.ac.nz/
+      publisher: Auckland University of Technology
+      asOfDate: "2026-12-03"
+    lastVerified: "2026-12-03"
+    confidence: medium
+    notes: >-
+      AUT's New Zealand Tourism Research Institute (NZTRI), which historically supervised
+      hospitality PhD students, was disestablished in 2023 (per Wikipedia) — but active current
+      doctoral supervision in this field continues under other research groups (e.g. Tourism For
+      All NZ), confirmed via named current PhD candidates (Sophie Hayden, Laura Upson, both
+      supervised by Professor Alison McIntosh and Dr Brielle Gillovic) and a third-party
+      aggregator (universitas123.com) listing an active "PhD in Hospitality, Tourism and Events"
+      at AUT. Sourced via search snippets, since aut.ac.nz itself still blocks direct fetch.
+
+academicQuality:
+  sixYearGraduationRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Still not found at a usable level. Education Counts / Tertiary Education Commission EPI
+      (Educational Performance Indicator) pages for recent years (2023-2025) didn't surface in
+      search; the only AUT-specific EPI data found was a Bachelor of Nursing-specific table (via
+      an OIA/FYI.org.nz response, ~65-71% completion for 2018-2020 cohorts) — a different program,
+      not generalizable to hospitality, so not used. Direct PDF fetches of TEC EPI reports timed
+      out (not a 403 — may be worth retrying later).
+  retentionRate:
+    unit: "%"
+    confidence: low
+    notes: Not found, same reason as sixYearGraduationRate — only a non-generalizable Nursing-specific figure (~81-89% first-year retention, 2018-2020) surfaced, not used.
+  facultyStudentRatio:
+    value: 17.3
+    unit: students per faculty
+    source:
+      label: "Times Higher Education — World University Rankings 2027, Auckland University of Technology profile ('Students per staff')"
+      url: https://www.timeshighereducation.com/world-university-rankings/auckland-university-technology
+      publisher: Times Higher Education
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide figure, not broken out for the hospitality program specifically.
+  facultyDoctorateRate:
+    value: 83.3
+    unit: "%"
+    source:
+      label: "Individual faculty bio/thesis-repository records (via search snippets, not AUT's own blocked site)"
+      url: https://www.aut.ac.nz/
+      publisher: Auckland University of Technology
+      asOfDate: "2026-12-03"
+    lastVerified: "2026-12-03"
+    confidence: medium
+    notes: >-
+      5 of 6 named School of Hospitality and Tourism faculty individually confirmed holding a
+      PhD: Peter B. Kim (Virginia Tech), David Williamson (AUT, 2017), Heike Schänzel (Victoria
+      University of Wellington), Alison McIntosh (Queen Margaret University, Edinburgh, 1997),
+      Tracy Harkison (AUT, 2016). Shelagh Mooney is titled "Dr" and has authored substantial AUT
+      theses, but no source explicitly confirms a completed PhD (the repository's degree-level
+      field for her came back blank) — excluded from the count per this project's exact-sourcing
+      convention rather than inferred from title alone. This 6-name list isn't confirmed to be
+      the complete current faculty roster (AUT's own directory blocks automated fetch), so this
+      is a partial-roster rate, not a confirmed department-wide figure.
+
+costOfAttendance:
+  totalCost:
+    value: 33854
+    unit: USD/year
+    source:
+      label: "Bachelor of International Hospitality Management international tuition fee, combined with NZ student-visa minimum living-cost requirement"
+      url: "https://www.immigration.govt.nz/new-zealand-visas/apply-for-a-visa/about-visa/student-visa/evidence-of-funds"
+      publisher: "Two independent third-party education aggregators (tuition: bachelorsportal.com, agreed by a mastersportal-family site) and New Zealand Immigration (living-cost minimum)"
+      asOfDate: "2026-12-03"
+    lastVerified: "2026-12-03"
+    confidence: low
+    notes: >-
+      Tuition: NZD 38,300/year per two independently-agreeing third-party aggregators (a third,
+      unienrol.com, separately quotes a higher NZD 40,200/year — treated as a secondary/outlier
+      estimate, not used). AUT's own 2027 international-fees PDF shows a roughly consistent
+      ~NZD 38,360/year figure, but the snippet couldn't confirm it was specifically this degree's
+      row (and it's an aut.ac.nz-hosted PDF, not independently fetched). A conjoint Business+
+      Hospitality degree has a different, higher fee (NZD 42,200) — not to be confused with this
+      standalone degree. Living costs: New Zealand's official student-visa minimum funds
+      requirement, NZD 20,000/year for study of one year or more, per Immigration New Zealand's
+      own page (fetched directly, unlike studywithnewzealand.govt.nz which still 429s) — a
+      regulatory visa-eligibility floor, not a cost-of-living estimate, so this total likely
+      understates real cost of attendance (also excludes OSHC-equivalent insurance, airfare, and
+      visa fees). NZD 38,300 + NZD 20,000 = NZD 58,300/year, converted to USD at an approximate
+      rate of 0.58 USD/NZD ≈ $33,854 — this FX rate is an approximation, not independently
+      verified against a live rate at time of writing.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found as an average. Two named, program-eligible scholarships surfaced but neither is
+      a population-wide average: the RISE Hospitality & Tourism Scholarship (NZD 5,000 toward
+      tuition, funded by Pro-invest Group hotels, covers this Bachelor's degree) is domestic-only
+      (NZ citizens/residents aged 18-20), so doesn't apply to the international-student cost
+      basis used for totalCost above. The AUT International Scholarships (Faculty of Culture and
+      Society) award does apply to international students but shows two different figures across
+      sources — NZD 5,000 (standard tier, per an IDP.com listing) vs. NZD 7,000 (a more
+      competitive "Excellence" tier, 30 places, per AUT's own regulations PDF) — likely two
+      tiers of the same family rather than a contradiction, but either way a single competitive
+      award value, not a disclosed average net price. Left blank rather than using either.

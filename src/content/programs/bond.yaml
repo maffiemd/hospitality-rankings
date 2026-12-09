@@ -1,0 +1,235 @@
+slug: bond
+name: Bachelor of International Hotel and Tourism Management
+institution: Bond University — Bond Business School
+country: Australia
+region: Asia-Pacific
+website: https://bond.edu.au/program/bachelor-of-international-hotel-and-tourism-management
+degreeName: Bachelor of International Hotel and Tourism Management
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found at the program level. QILT's 2023 Graduate Outcomes Survey National Report
+      (Table 8) gives a Bond-wide undergraduate median full-time salary of AUD 60,300, and
+      (Table 5) a national "Tourism, hospitality, personal services, sport and recreation"
+      study-area median of AUD 65,000 — but confirmed by direct PDF extraction that QILT never
+      cross-tabulates institution × study area in its public report, so no Bond-specific
+      hospitality figure exists to extract. A third-party aggregator (Coursemap) shows "Salary
+      (2yr) A$72k" for this exact program, but the identical 89%/A$72k pair recurs verbatim on
+      multiple unrelated Bond degree listings on the same site — a shared placeholder, not a
+      real course-specific figure — so explicitly not used.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found at the program level. Same QILT cross-tabulation gap as startingSalary: Bond-wide
+      undergraduate full-time employment was 79.2% and the national hospitality/tourism study-area
+      rate was 73.0% per the 2023 GOS National Report, but no Bond × hospitality cell is published.
+      An undated Bond news release separately cites 96.8% of Bond's domestic undergraduates
+      university-wide in full-time employment 3 years post-completion — also university-wide and
+      undated. The same suspect Coursemap "Employed 89%" figure flagged under startingSalary
+      wasn't used here either.
+  recruiterReputationScore:
+    unit: "0-100"
+    confidence: high
+    notes: >-
+      Confirmed absent, not merely unresolved. QS's own topuniversities.com page still returns
+      HTTP 403 to direct fetch, but a mirror (xuanxiao.org) republishes the full QS Hospitality &
+      Leisure Management 2026 subject table (174 institutions, checked across all 4 of its result
+      pages) — Bond University does not appear anywhere in it. No Employer Reputation sub-score
+      exists to extract, since Bond isn't ranked in this subject table at all. This is a real,
+      checkable negative, not a research gap.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: >-
+      The program does not have a mandatory internship. Bond's own subjects page describes an
+      elective "Practical Experience Option": students choose 10 credit points from either a
+      Business Internship subject or an Individual Study in Business subject (minimum GPA 2.0
+      to qualify for the internship route) — an internship is one of two optional paths, not
+      compulsory, and no hours figure is stated for either. Left blank.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Checked against the major global chains (Hilton, Marriott, Hyatt, IHG, Accor, Booking.com,
+      Expedia, Choice Hotels, Wyndham) plus adjacent AU/APAC hospitality-gaming names (Star
+      Entertainment, MGM) — no current C-suite/EVP bio at any of them credits a Bond degree. One
+      near-miss, deliberately not counted: Dr Jennifer Cronin, President of Wharf Hotels (Hong
+      Kong; Marco Polo/Niccolo brands), holds an MBA and PhD from Bond and received Bond's 2016
+      Robert Stable Alumni Medal (bond.edu.au profile) — but her Bond credential isn't this
+      program's undergraduate degree, and Wharf Hotels is a regional HK operator, not one of this
+      project's core sampled global chains. A genuine checked-negative for the companies above,
+      not an unexamined gap.
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: Not found, as expected. Australian universities, including Bond, don't publish an admissions acceptance rate.
+  satActEquivalent:
+    value: 65
+    unit: "percentile, national test-taking cohort (ATAR, Australia)"
+    source:
+      label: "Bachelor of International Hotel and Tourism Management — entry requirements"
+      url: https://bond.edu.au/program/bachelor-of-international-hotel-and-tourism-management/entry_requirements
+      publisher: Bond University
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      Minimum ATAR of 65 for domestic students, per Bond's own entry-requirements page,
+      independently corroborated by the Good Universities Guide's course page. An ATAR is
+      already a percentile by definition, so recorded directly as the percentile value (same
+      convention as griffith.yaml/jcu.yaml). QTAC's own course listing didn't independently
+      confirm this figure (it deferred to "contact the institution"), so flagged medium rather
+      than high confidence. International students may alternatively qualify via an IB Diploma
+      aggregate of 24.
+
+academicResearch:
+  facultyPubCitationIndex:
+    value: 1625
+    unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-02"
+    lastVerified: "2026-12-02"
+    confidence: low
+    notes: >-
+      Sum of OpenAlex cited_by_count across 2 of 4 named Bond Business School faculty: Carmen Cox
+      (1625, confirmed Bond University affiliation), Mike Raybould (0, only matching record but
+      with no affiliation data to confirm institution match). Robert Nash: the only
+      Bond-listing candidate also spans many unrelated US/UK institutions, suggesting a conflated
+      multi-person profile — excluded rather than trusted. Perry Hobson: 2 candidate profiles for
+      this known tourism academic, neither listing Bond University — excluded. Bond's full staff
+      directory is behind a login-gated intranet, so this partial 4-name list isn't confirmed to
+      be the program's complete faculty roster.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found as a program-specific figure, despite a thorough check: no Bond tourism/
+      hospitality grant surfaced in an ARC Discovery/Linkage search (Griffith and UQ have several
+      tourism-tagged grants; Bond had none). GrantConnect listings for Bond under this theme are
+      Destination Australia student-mobility funding ($48,000/$35,484), not research. Bond's 2022
+      Research Highlights report states ">$18M funds contracted by Bond University in 2022," but
+      that's explicitly university-wide, so excluded per this field's program-specific rule. No
+      dedicated tourism/hospitality research centre (equivalent to Griffith's GIFT) was found at
+      Bond — a current PhD-in-Tourism-Management ad even notes the student "will be expected to
+      assist with seeking external funding," suggesting no standing program-level grant exists.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Bond Business School PhD student expression-of-interest listing (Tourism Management)"
+      url: https://bond.edu.au/jobs/9394
+      publisher: Bond University
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      Bond does not offer a standalone "PhD in Tourism" degree title — doctoral research in this
+      field runs through the general Business PhD, confirmed via a current PhD studentship
+      listing (sustainable development/well-being in tourism, supervised by named Bond faculty).
+      Same shape/caveat as this dataset's Griffith and JCU entries.
+
+academicQuality:
+  sixYearGraduationRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found, program-specific or otherwise. Bond's own program-level graduate-outcomes page
+      reports no completion statistics; Good Universities Guide's course page has no
+      completion-rate field. The Dept of Education's "Section 15 — Attrition, Success and
+      Retention" institution-level time series (the most likely remaining source) timed out on
+      three separate fetch attempts — a technical failure, not a 403/paywall, so worth another
+      retry later — but even if retrieved it would be Bond-wide, not program-specific (same
+      caveat already accepted for Griffith/JCU). Separately worth noting: Bond's accelerated
+      trimester model (2-year completion) makes a US-style "six-year" graduation-rate framing a
+      poor fit for how the university would ever report this, not just a missing-data problem.
+  retentionRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found to a precisely sourced current figure. Bond's own press material gives only
+      comparative/undated language ("retention 16% above the national average," dated 2019 news
+      release with no underlying percentage or cohort year) — a separate 2019 government Compact
+      document cites 90.5% retention for the 2016-commencing cohort vs. 81.6% sector average, but
+      that's university-wide and a stale (2016 cohort) figure. The Dept of Education Section 15
+      time series could not be retrieved (fetch timeouts, see sixYearGraduationRate). Not
+      recorded either for staleness or for being university-wide rather than program-specific.
+  facultyStudentRatio:
+    value: 10
+    unit: students per faculty
+    source:
+      label: "Times Higher Education — World University Rankings 2027, Bond University profile ('Students per staff')"
+      url: https://www.timeshighereducation.com/world-university-rankings/bond-university
+      publisher: Times Higher Education
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: University-wide figure (3,468 total students, 33% international per the 2027 profile), not broken out for the hospitality program specifically.
+  facultyDoctorateRate:
+    value: 100
+    unit: "%"
+    source:
+      label: "Individual faculty bio pages (Bond Business School)"
+      url: https://bond.edu.au/
+      publisher: Bond University
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: low
+    notes: >-
+      4 of 4 named faculty individually confirmed to hold a PhD: Carmen Cox (Tourism
+      Management), Robert Nash (Robert Gordon University, UK, 2002), Mike Raybould (Griffith
+      University, environmental economics), Perry Hobson (Southern Cross University, Tourism).
+      Important caveat: Bond's full staff directory is behind a login-gated intranet, so these 4
+      names (surfaced via search, not a pulled directory) aren't confirmed to be the program's
+      complete current faculty roster — this is a 4-of-4 result for a possibly incomplete list,
+      not a verified total headcount, hence the low rather than high confidence despite the
+      individual verifications themselves being solid.
+
+costOfAttendance:
+  totalCost:
+    value: 68140
+    unit: USD/year
+    source:
+      label: "Bachelor of International Hotel and Tourism Management — course listing, combined with Australian student-visa minimum living-cost funding"
+      url: "https://search.studyaustralia.gov.au/course/bachelor-of-international-hotel-and-tourism-management/"
+      publisher: Australian Government (Study Australia) and Department of Home Affairs (living-cost minimum)
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      Tuition: AUD 150,240 total for the 2-year program per the Australian Government's Study
+      Australia course listing = AUD 75,120/year (Bond's own fee page errored on fetch; a
+      third-party source separately quoted a close but not identical AUD 78,600/year). Living
+      costs: no official Bond living-cost figure was found, so this uses the Australian Dept. of
+      Home Affairs Student visa (subclass 500) minimum living-cost figure, AUD 29,710/year — the
+      same figure used for griffith.yaml/jcu.yaml, a regulatory visa-eligibility floor, not a
+      cost-of-living estimate, so this total likely understates real cost of attendance (also
+      excludes OSHC, airfare, and visa fees). AUD 75,120 + AUD 29,710 = AUD 104,830/year,
+      converted to USD at an approximate rate of 0.65 USD/AUD (consistent with this project's
+      other Australian entries) ≈ $68,140.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      No disclosed average net price exists. Bond's own scholarship FAQ explicitly states amounts
+      aren't listed there (points instead to a non-public "Scholarship Finder Tool"). Two named,
+      eligible scholarships give real but non-average percentages — International Undergraduate
+      Excellence Scholarship (50% tuition remission, ATAR ≥95/IB ≥38) and International Stand Out
+      Scholarship (25% tuition remission, ATAR ≥90/IB ≥32) — but these are merit-based caps for
+      qualifying students, not a disclosed aggregate "average net price," so neither is used as
+      the value here (a 25%-off floor would compute to roughly USD 55,900/year, for reference, but
+      that's a derived bound, not a sourced net price). This program continues to be scored on
+      sticker price (totalCost above) for Cost of Attendance, per this project's fallback rule
+      (see lib/cost.ts).

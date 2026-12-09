@@ -1,0 +1,199 @@
+slug: denver-knoebel
+name: Bachelor of Science in Business Administration, Hospitality Management
+institution: University of Denver — Fritz Knoebel School of Hospitality Management, Daniels College of Business
+country: United States
+region: US
+website: https://daniels.du.edu/hospitality-management
+degreeName: BSBA, Hospitality Management
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. The school's own hospitality-management page claims an "exceptional career
+      placement record" with no figures; no program-specific or aggregator-sourced salary figure
+      was located before the research session's tool budget ran out.
+  employmentRate:
+    value: 84
+    unit: "%"
+    source:
+      label: "Fritz Knoebel students secure jobs long before graduation"
+      url: https://daniels.du.edu/blog/fritz-knoebel-students-secure-jobs-long-graduation/
+      publisher: University of Denver, Daniels College of Business
+      asOfDate: "2017-05-22"
+    lastVerified: "2026-12-01"
+    confidence: low
+    notes: >-
+      84% of the Hospitality Management Class of 2016 were employed or continuing education at
+      graduation (rising to 98% six months out; that year's university-wide comparison was
+      80%/90%). Real and program-specific, but nearly a decade old — no more current figure was
+      located.
+  recruiterReputationScore:
+    unit: "0-100"
+    confidence: low
+    notes: >-
+      Not found. QS's Hospitality & Leisure Management subject table (topuniversities.com)
+      returned HTTP 403; a mirror search found only a 2025-edition aggregator placing Denver in
+      the 101-150 band with no Employer Reputation sub-score, and the research session's tool
+      budget ran out before the current (2026) edition could be confirmed.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    value: 1000
+    unit: hours
+    source:
+      label: "Fritz Knoebel School of Hospitality Management — Degree Requirements"
+      url: https://daniels.du.edu/hospitality-management/degree-requirements
+      publisher: University of Denver
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: 1,000 hours of combined work experience and management internship required before graduation, per the school's own current degree-requirements page.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: Not researched — the research session's tool budget ran out before the 45-company check began. Not a confirmed absence.
+
+admissions:
+  acceptanceRate:
+    value: 85.4
+    unit: "%"
+    source:
+      label: "University of Denver Common Data Set 2024-2025, Section C1"
+      url: "https://du.edu/sites/default/files/2026-02/DU_Common_Data_Set_2025_2026.pdf"
+      publisher: University of Denver Institutional Research & Analysis
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide rate (14,205 admitted of 16,637 first-time first-year applicants, Fall 2025 cycle); third-party aggregators citing lower ~64-78% figures are likely older cohorts or different methodology. Knoebel-specific rate not published.
+  satActEquivalent:
+    value: 94
+    unit: "percentile, national test-taking cohort (ACT National Ranks table)"
+    source:
+      label: "University of Denver Common Data Set 2024-2025, Section C9"
+      url: "https://du.edu/sites/default/files/2026-02/DU_Common_Data_Set_2025_2026.pdf"
+      publisher: University of Denver Institutional Research & Analysis
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      University-wide ACT composite midpoint 30 (Fall 2025 cohort, 25-75th percentile 27-32)
+      converts to the 94th percentile via ACT's own National Ranks table (2026-2027 edition).
+      The equivalent SAT composite (25-75th percentile 1160-1360, midpoint 1280) could not be
+      converted — College Board's official Nationally Representative Sample percentile table
+      wasn't retrievable; a third-party aggregator's ~84th-percentile estimate exists but is
+      labeled a different ("SAT User") percentile basis, so wasn't used.
+
+academicResearch:
+  facultyPubCitationIndex:
+    value: 7914
+    unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-02"
+    lastVerified: "2026-12-02"
+    confidence: low
+    notes: >-
+      Sum of OpenAlex cited_by_count across 4 Fritz Knoebel School faculty found via a follow-up
+      web search of the school's own "Meet Our Team" page (daniels.du.edu/hospitality-management/
+      meet-our-team), since no roster had been assembled in the earlier research pass: Pei-Jou Kuo
+      (1188, confirmed DU affiliation), David Corsun (1462, confirmed DU affiliation), H.G. Parsa
+      (4918, DU + UCF in affiliation history, matches the known researcher), Amrik Singh (346,
+      picked from 2 same-name candidates by affiliation plausibility — a second candidate with
+      2645 citations spans dozens of unrelated Indian institutions and was judged conflated, not
+      used). Two more names on that same faculty page (Jill Zimorski, Cheri A. Young) were not
+      queried. Not independently verified as the complete current faculty roster — partial-roster
+      sum, not a full department total.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. This project requires a program-specific, self-reported, or survey-based figure
+      for this field — no such figure attributed to the Fritz Knoebel School specifically was
+      located (university-wide federal R&D totals were correctly not substituted).
+  hasPhDProgram:
+    value: 0
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Fritz Knoebel School of Hospitality Management — program page"
+      url: https://daniels.du.edu/hospitality-management
+      publisher: University of Denver
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: The school's own site lists only the BSBA major plus five 4+1 master's dual-degree options; the only "PhD" reference anywhere on daniels.du.edu is an unrelated Executive PhD under Continuing & Executive Education.
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 74
+    unit: "%"
+    source:
+      label: "University of Denver Common Data Set 2024-2025, Sections B4-B11"
+      url: "https://du.edu/sites/default/files/2026-02/DU_Common_Data_Set_2025_2026.pdf"
+      publisher: University of Denver Institutional Research & Analysis
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide rate for the Fall 2019 entering cohort (IPEDS Graduation Rate Survey methodology). DU is private; not program-specific.
+  retentionRate:
+    value: 89
+    unit: "%"
+    source:
+      label: "University of Denver Common Data Set 2024-2025, Section B22"
+      url: "https://du.edu/sites/default/files/2026-02/DU_Common_Data_Set_2025_2026.pdf"
+      publisher: University of Denver Institutional Research & Analysis
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide full-time first-to-second-year retention (Fall 2024 cohort of 1,324, 1,178 retained to Fall 2025 census). Not program-specific.
+  facultyStudentRatio:
+    value: 10
+    unit: students per faculty
+    source:
+      label: "University of Denver Common Data Set 2024-2025, Section I-2"
+      url: "https://du.edu/sites/default/files/2026-02/DU_Common_Data_Set_2025_2026.pdf"
+      publisher: University of Denver Institutional Research & Analysis
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide figure (Fall 2025, 7,014 FTE students to 712.67 FTE faculty). Not program-specific.
+  facultyDoctorateRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found as a reportable rate. Only one named Fritz Knoebel faculty member was individually
+      bio-verified (Pei-Jou Kuo, PhD, Hotel Restaurant and Institutional Management, Penn State,
+      2010) — the full "Meet our Team" faculty roster couldn't be fetched before the research
+      session's tool budget ran out, so no "X of Y" count can be reported from this single name.
+
+costOfAttendance:
+  totalCost:
+    value: 84119
+    unit: USD/year
+    source:
+      label: "University of Denver Common Data Set 2024-2025, Section G1"
+      url: "https://du.edu/sites/default/files/2026-02/DU_Common_Data_Set_2025_2026.pdf"
+      publisher: University of Denver Institutional Research & Analysis
+      asOfDate: "2025-09-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: >-
+      DU's own forward-looking 2026-2027 total cost of attendance (tuition $63,720 + required
+      fees $1,584 + on-campus food & housing $18,815). Private institution, no in-state/out-of-state
+      split; not program-specific.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not reliably sourced. The Common Data Set doesn't carry the income-bracket net-price
+      breakout this project needs (that's an IPEDS/College Navigator-specific table), and NCES
+      College Navigator itself couldn't be fetched (repeated timeouts) before the research
+      session's tool budget ran out. Third-party aggregators disagree with each other by several
+      thousand dollars per bracket and don't reconcile, so none were used. This program continues
+      to be scored on sticker price (totalCost above) for Cost of Attendance, per this project's
+      fallback rule (see lib/cost.ts).

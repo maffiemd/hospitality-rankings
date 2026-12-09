@@ -1,0 +1,213 @@
+slug: jmu-hart
+name: Bachelor of Science in Hospitality Management
+institution: James Madison University — Hart School of Hospitality, Sport and Recreation Management
+country: United States
+region: US
+website: https://www.jmu.edu/hartschool/hospitality-management/index.shtml
+degreeName: Bachelor of Science in Hospitality Management
+
+outcomes:
+  startingSalary:
+    value: 52042
+    unit: USD/year
+    source:
+      label: "Hart School — Hospitality Management major fact sheet"
+      url: "https://www.jmu.edu/cob/omc/_files/factsheets/one-page-factsheets-hm.pdf"
+      publisher: James Madison University, Hart School of Hospitality, Sport and Recreation Management
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-12-01"
+    confidence: low
+    notes: >-
+      Average starting salary for the HM Class of 2023, per a search-engine summary citing the
+      Hart School's own fact sheet — the fact sheet PDF itself wasn't independently re-fetched to
+      confirm the figure verbatim before the research session's tool budget ran out. A newer
+      "Class of 2025" career report exists but its salary figure was never retrieved. Treat as
+      unverified pending a direct re-check.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: Not found. The Hart School's Class-of-2025 career report mentions graduate headcounts but no employment-rate percentage; no other source surfaced one before the research session's tool budget ran out.
+  recruiterReputationScore:
+    unit: "0-100"
+    confidence: low
+    notes: >-
+      Not found. JMU does not appear to be listed in QS's 2026 Hospitality & Leisure Management
+      subject table per a search-engine summary of that table's contents — not independently
+      confirmed by reading the primary QS page directly (topuniversities.com returned HTTP 403).
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    value: 1000
+    unit: hours
+    source:
+      label: "Hospitality Management — program page"
+      url: https://www.jmu.edu/hartschool/hospitality-management/index.shtml
+      publisher: James Madison University, Hart School of Hospitality, Sport and Recreation Management
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: >-
+      "Required industry work experience, including 1,000 hours in professional hospitality
+      settings," completed across three milestones, per the program's own page. Exact
+      course-number breakdown is inconsistent across JMU's own pages (current catalog vs. older
+      planning documents) — only the 1,000-hour total is treated as reliable.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Not researched — the research session's tool budget ran out before the 45-company check
+      began. One incidental, non-qualifying finding: the HM program director, Tony Kim, holds the
+      "J.W. and Alice S. Marriott Professorship" (a Marriott-endowed faculty chair at JMU) — this
+      is Marriott funding a JMU faculty position, not a JMU hospitality graduate in a Marriott
+      C-suite/EVP role, so it does not count as a hit either way.
+
+admissions:
+  acceptanceRate:
+    value: 71.5
+    unit: "%"
+    source:
+      label: "James Madison University — institution profile"
+      url: https://datausa.io/profile/university/james-madison-university
+      publisher: DataUSA (IPEDS-derived)
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      University-wide rate for Fall 2024 (27,482 admitted of 38,428 applicants), corroborated by a
+      secondary aggregator citing JMU's own Common Data Set. Other aggregators report ~76% for
+      what may be a different cohort/year; JMU's own CDS PDF couldn't be located directly
+      (two guessed URLs both 404'd) to resolve the discrepancy. Program-specific rate not
+      published.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: >-
+      Not found. Two meaningfully different raw-score ranges surfaced via search (JMU's own
+      admissions snapshot: SAT 1210-1370/ACT 26-31 for 2023-24; IPEDS-reported Fall 2024 data:
+      SAT ≈1170-1340/ACT 24-29) — neither was read from a primary source directly (both direct
+      fetch attempts 404'd), and the percentile-conversion step itself was never reached. Left
+      blank rather than using an unverified raw range.
+
+academicResearch:
+  facultyPubCitationIndex:
+    value: 64
+    unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-02"
+    lastVerified: "2026-12-02"
+    confidence: low
+    notes: >-
+      Only 3 faculty could be confirmed as Hospitality-Management-specific (as opposed to Sport or
+      Recreation Management, which the Hart School's combined directory doesn't distinguish):
+      Tony Kim (HM Program Director), Reginald Foucar-Szocki, Gilpatrick Hornsby. Sum of OpenAlex
+      cited_by_count across 2 of these 3: Foucar-Szocki (24), Hornsby (40), both confirmed JMU
+      affiliation. Tony Kim: two JMU-affiliated near-duplicate OpenAlex records (53 and 58
+      citations), almost certainly a split identity for one person (matches his JMU bio page slug
+      "kim-tony-joo-ho") — excluded rather than guessed or summed. This is a very small,
+      likely-incomplete roster (other Hart School faculty found in searches couldn't be confirmed
+      as HM-specific), not a full department total.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. This project requires a program-specific, self-reported, or survey-based figure
+      for this field — the Hart School's own "Invest" page was identified as a plausible lead but
+      never fetched before the research session's tool budget ran out.
+  hasPhDProgram:
+    value: 0
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Hart School of Hospitality, Sport and Recreation Management — homepage"
+      url: https://www.jmu.edu/hartschool/
+      publisher: James Madison University
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      The Hart School's only graduate program found is the master's-level Sport and Recreation
+      Leadership program — no hospitality management graduate or doctoral program. This is a
+      single-page scan, not an exhaustive catalog check (the full catalog department page
+      returned HTTP 403 on both attempts), so flagged medium rather than high confidence.
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 81
+    unit: "%"
+    source:
+      label: "James Madison University — institution profile"
+      url: https://datausa.io/profile/university/james-madison-university
+      publisher: DataUSA (IPEDS-derived)
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      University-wide "completion within 150% of normal time" figure; the source page doesn't
+      precisely label this as exactly the 6-year cohort measure this project otherwise uses, and
+      NCES College Navigator itself couldn't be fetched directly (three attempts all timed out,
+      likely needs a JS-capable fetch). Not program-specific.
+  retentionRate:
+    value: 92
+    unit: "%"
+    source:
+      label: "James Madison University — institution profile"
+      url: https://datausa.io/profile/university/james-madison-university
+      publisher: DataUSA (IPEDS-derived)
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: University-wide first-to-second-year retention; consistent across two aggregators (DataUSA 92%, CollegeData 91.4%), but NCES College Navigator itself couldn't be fetched directly. Not program-specific.
+  facultyStudentRatio:
+    unit: students per faculty
+    confidence: low
+    notes: >-
+      Not found as an officially reported ratio. NCES College Navigator couldn't be fetched
+      directly (repeated timeouts). A secondary aggregator only published raw faculty/student
+      counts (1,100 full-time faculty, 21,358 undergraduates), and a crude division of those
+      (~19:1) was explicitly flagged by the researcher as not an officially reported ratio — left
+      blank rather than using that arithmetic.
+  facultyDoctorateRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found as a reportable rate. The Hart School's combined faculty directory doesn't tag
+      people by sub-program (Hospitality Management vs. Sport and Recreation Management), and
+      only one person (Tony Kim, HM Program Director) was clearly identifiable as HM-specific —
+      his individual bio page was located but not fetched to confirm doctorate status before the
+      research session's tool budget ran out. Cannot report an "X of Y" from a single name.
+
+costOfAttendance:
+  totalCost:
+    value: 36130
+    unit: USD/year
+    source:
+      label: "James Madison University — institution profile"
+      url: https://www.collegedata.com/college-search/james-madison-university
+      publisher: CollegeData (aggregator)
+      asOfDate: "2025-01-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      In-state total cost of attendance, 2025-26, per a secondary aggregator — NCES College
+      Navigator itself couldn't be fetched directly (repeated timeouts). University-wide, not
+      program-specific.
+  netPrice:
+    value: 18856
+    unit: USD/year
+    source:
+      label: "James Madison University — institution profile"
+      url: https://datausa.io/profile/university/james-madison-university
+      publisher: DataUSA (IPEDS-derived)
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: low
+    notes: >-
+      Average net price per DataUSA, exact data year ambiguous on that page ("2024 unless
+      noted"). No income-bracket breakdown was found anywhere checked — CollegeData only reported
+      "Average % of Need Met" and "Average Freshman Award," neither of which is net price. NCES
+      College Navigator itself couldn't be fetched directly to get the authoritative bracket
+      table. University-wide, not program-specific.

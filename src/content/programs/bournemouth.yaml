@@ -80,29 +80,48 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
+    value: 118710
     unit: "total career citations, current named faculty (OpenAlex)"
-    confidence: low
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: medium
     notes: >-
-      Not sourced this check — OpenAlex's public API returned HTTP 429 (shared-IP free daily budget
-      exhausted) on every attempt against the department's 32-name faculty directory (pulled from the
-      department's own staff page, which itself carries no visible as-of date — a related page on the
-      same subdomain is dated 2016, so some staleness risk exists, though a spot-check of several
-      names against 2025-dated conference materials corroborated them as still active). As unverified
-      context only (not an OpenAlex figure, not used as the reported value): conflicting Google
-      Scholar citation totals for Prof. Dimitrios Buhalis alone ranged from ~12,000 to ~79,000 across
-      different undated BU profile pages — too inconsistent to use. A retry after OpenAlex's daily
-      reset (or with an API key) against the named roster is the way to complete this field.
+      Sum across 18 of the department's 32 named staff (per the department's own staff page,
+      microsites.bournemouth.ac.uk/tourism/staff/, no visible as-of date), each individually
+      confirmed as Bournemouth-affiliated via OpenAlex's last_known_institutions rather than name
+      alone: Dimitrios Buhalis 84408, Adele Ladkin 10072, Duncan Light 4864, Heather Hartwell 4158,
+      Adam Blake 4366, Avital Biran 3928, Susanna Curtin 2205, Yeganeh Morakabati 804, Steve
+      Richards 649, David Roger Vaughan 608, Sean Beer 690, Hanaa Osman 598, Tim Gale 519, Stephen
+      Calver 309, Anya Chapman 382, Philippa Hudson 106, Crispin Farbrother 37, Philip Ryland 7.
+      Heather Hartwell and Philippa Hudson each have additional lower-citation OpenAlex records
+      also pointing to Bournemouth, read as split identities for the same two people — only the
+      highest-citation profile per person was summed. 6 names excluded as likely no-longer-current
+      despite a plausible subject match, since OpenAlex's own last_known_institution points
+      elsewhere (Philip Alford, Lorraine Brown, Viachaslau Filimonau, Barbara Neuhofer, Neelu
+      Seetaram, Giampaolo Viglia — together ~52,841 more citations if any are confirmed still
+      current faculty). 4 names excluded as ambiguous/merge-contaminated OpenAlex profiles (Shuang
+      Cang, Jonathan Edwards, Stephen Page, Derek Robbins). 4 names had no OpenAlex match at all
+      (Morris D'Cruz, Philip Long, Simon Thomas, Richard Ward). Partial-roster sum (18 of 32), not
+      a confirmed complete department total.
   researchFundingUSD:
     unit: USD/year
     confidence: low
     notes: >-
-      Not sourced. This field previously used university-wide federal R&D-expenditure totals
-      (e.g. NSF HERD Survey data) as a stand-in, but that approach was dropped project-wide: those
-      figures measure total institutional research spending across every department, not funding
-      specific to this hospitality program, making them a misleading proxy almost regardless of
-      the program itself. This project is moving to program-level, self-reported or survey-based
-      research-funding figures instead (e.g. a school's own annual report or a dean's disclosure
-      naming a figure for the hospitality unit specifically) — left unsourced until one is found.
+      Not sourced. Re-checked 2026-12-09 directly against UKRI's Gateway to Research
+      (gtr.ukri.org) API: found only three closed, 10+-year-old Bournemouth-led tourism grants
+      ("Digital Destinations," £54,263, 2012-13; "Promotion of wellbeing as a destination
+      resource," £29,330, 2014-15; "STORMING Initiative," 2010-11), each a one-off grant to a
+      single named investigator rather than a department-wide total — excluded per this field's
+      rule. A fourth candidate ("COVID-19: Tourism Recovery, Risk and Uncertainty") turned out to
+      be led by the University of Surrey, not Bournemouth, on inspection. No department annual
+      report or dean's disclosure with an aggregate figure was found either. This field previously
+      used university-wide federal R&D-expenditure totals (e.g. NSF HERD Survey data) as a
+      stand-in, but that approach was dropped project-wide as a misleading proxy — left unsourced
+      until a genuine program-level figure is found.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)
@@ -203,4 +222,7 @@ costOfAttendance:
       £4,500 BU Academic Excellence Scholarship International; a £2,500 BU International Partnership
       Scholarship tied to specific partner institutions) — no page describes an average net price.
       Consistent with this dataset's convention for Surrey, Oxford Brookes, and PolyU, which all came
-      back not found here too.
+      back not found here too. Re-checked 2026-12-09: no UK sector-wide or Bournemouth-specific
+      "average net price"/"average discount rate" figure exists in any HESA or Office for Students
+      publication found — confirms there's no UK equivalent of US IPEDS net-price data for this
+      course or university.

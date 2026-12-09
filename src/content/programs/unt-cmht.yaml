@@ -1,0 +1,253 @@
+slug: unt-cmht
+name: Bachelor of Science in Hospitality Management
+institution: University of North Texas — College of Merchandising, Hospitality and Tourism, Department of Hospitality, Event and Tourism Management
+country: United States
+region: US
+website: https://cmht.unt.edu/
+degreeName: Bachelor of Science in Hospitality Management
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found as a reliable figure. No official CMHT/UNT-specific salary figure exists; the
+      only candidates were two College Factual pages citing different, conflicting median
+      early-career salary estimates ($34,800 vs. $41,183) for the same major — given that internal
+      inconsistency, neither was used. DataUSA's UNT profile explicitly states no graduate-salary
+      figure is reported there either.
+  employmentRate:
+    value: 95
+    unit: "%"
+    source:
+      label: "Hospitality, Event and Tourism Management — department page outcomes statistics"
+      url: https://cmht.unt.edu/hospitality-event-and-tourism-management
+      publisher: University of North Texas, College of Merchandising, Hospitality and Tourism
+      asOfDate: "2026-12-03"
+    lastVerified: "2026-12-03"
+    confidence: low
+    notes: >-
+      The department's own page states "95%" captioned "Professional Placement Rates or Graduate
+      Study" — a combined employed-or-continuing-education figure, not a pure employment rate, and
+      department-wide (covering all HETM degrees) rather than specific to this BS in Hospitality
+      Management. No cohort year or methodology is given.
+  recruiterReputationScore:
+    unit: "0-100"
+    confidence: medium
+    notes: >-
+      Confirmed likely absent, not merely blocked. No mention of UNT surfaced in current QS
+      Hospitality & Leisure Management 2026 subject-table coverage searched via institutional
+      press releases, and UNT's overall QS World University Ranking band is reportedly #1001-1200
+      (per topuniversities.com's own UNT institution page) — well outside the roughly 150-200
+      institutions this QS subject table typically covers. A separately-circulating "UNT
+      hospitality ranked No. 31 worldwide" claim turns out to be from an unrelated 2015/2016
+      magazine-style list, not QS's Employer Reputation metric, and was not used. No Employer
+      Reputation sub-score exists to extract.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    value: 300
+    unit: hours
+    source:
+      label: "HETM Senior Internship Requirements"
+      url: https://cmht.unt.edu/hetm-senior-internship-requirements
+      publisher: University of North Texas, College of Merchandising, Hospitality and Tourism
+      asOfDate: "2026-12-03"
+    lastVerified: "2026-12-03"
+    confidence: medium
+    notes: >-
+      CMHT 4790 (the required, graded 3-credit-hour internship course) requires students to
+      "work 300 hours for this class" (20 hrs/week over a 15-week Fall/Spring term, or 30 hrs/week
+      over a 10-week Summer term), per the department's own page dedicated specifically to this
+      course's requirements. Conflict to flag: a separate, apparently more recent UNT degree-sheet
+      PDF ("hmgt-2025.pdf") instead states "500 documented pre-internship work hours... plus 240
+      internship work hours" — a different figure (240 vs. 300) for the internship course itself.
+      This couldn't be reconciled; the 300-hour figure is used since it comes from the page
+      specifically describing CMHT 4790's own requirements, but the conflicting 240-hour figure is
+      noted here rather than silently discarded.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: >-
+      Only 1 of the ~45-company sample checked so far: Choice Hotels' current leadership page (CEO
+      Pacious and other named executives) — no UNT-affiliated executive found among them. Marriott,
+      Hilton, and Hyatt not yet checked. Not a confirmed absence across the full sample.
+
+admissions:
+  acceptanceRate:
+    value: 72
+    unit: "%"
+    source:
+      label: "University of North Texas — institution profile"
+      url: https://www.collegefactual.com/colleges/university-of-north-texas/
+      publisher: College Factual (IPEDS/College Scorecard-derived)
+      asOfDate: "2026-07-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: University-wide rate from an IPEDS-derived aggregator, not UNT's own Common Data Set (ir.unt.edu failed to resolve, and the research session ran out of budget before trying alternate institutional-research URLs).
+  satActEquivalent:
+    value: 67
+    unit: "percentile, national test-taking cohort"
+    source:
+      label: "College Board SAT Suite Understanding Scores — Nationally Representative Sample percentile table"
+      url: https://research.collegeboard.org/reports/sat-suite/understanding-scores/sat
+      publisher: College Board
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-12-03"
+    confidence: medium
+    notes: >-
+      University-wide raw SAT range (Evidence-Based Reading & Writing 500-630, Math 480-600; only
+      43% of admits submitted SAT) per College Factual (IPEDS-derived). Midpoint combined score
+      (1105) converts to approximately the 67th percentile per College Board's own current
+      percentile table (fetched directly). ACT composite range (19-27, midpoint 23; only 9% of
+      admits submitted ACT) separately converts to approximately the 74th percentile via a
+      third-party calculation (PrepScholar) built on ACT's own 2024 National Graduating Class
+      Profile Report — not a direct read of ACT's own table, so flagged lower-confidence than the
+      SAT figure; the SAT-derived 67th percentile is used as the recorded value since it comes
+      from a first-party source. University-wide, not program-specific.
+
+academicResearch:
+  facultyPubCitationIndex:
+    value: 13030
+    unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-02"
+    lastVerified: "2026-12-02"
+    confidence: medium
+    notes: >-
+      The department's own faculty directory is JavaScript-rendered and still couldn't be fetched
+      directly; names were instead found via search-engine snippets of cmht.unt.edu/ccii.unt.edu
+      pages. Sum of OpenAlex cited_by_count across 8 of 10 named faculty: Han Wen (2262), Xi Yu
+      "Cece" Leung (6767 — her OpenAlex last_known_institutions shows Kansas State University as
+      of 2026, edging out UNT 2025, so she may have since moved; included with this flag), Jihye
+      Min (1287), Soona Park (614), Birendra KC (1109), Xingyi Zhang (266, picked among several
+      near-duplicate/unrelated same-name records), Luwis Mhlanga (33), Daniel L. Spears (692), all
+      with confirmed UNT affiliation. Harold S. Lee: two UNT-affiliated near-duplicate OpenAlex
+      records (39 and 9 citations), almost certainly a split identity for one person — excluded
+      rather than guessed. Eliecer Vargas Ortega: not found in OpenAlex. Partial-roster sum, not a
+      confirmed complete department total.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. This project requires a program-specific, self-reported, or survey-based figure
+      for this field — the research session's tool budget ran out before this could be searched.
+  hasPhDProgram:
+    value: 0
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "College of Merchandising, Hospitality and Tourism — Academics"
+      url: https://cmht.unt.edu/academics/index.html
+      publisher: University of North Texas, College of Merchandising, Hospitality and Tourism
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      The college lists exactly one PhD housed elsewhere (an interdisciplinary PhD in
+      Information Science with a "Consumer Behavior and Experience Management" concentration,
+      not a hospitality-management-specific degree); the hospitality program's own graduate page
+      offers only an MS in Hospitality Management and an MS in Hospitality and Tourism Data
+      Analytics — no PhD in Hospitality Management.
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 61
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 227216)"
+      url: https://nces.ed.gov/collegenavigator/?id=227216
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide, 150%-of-normal-time rate for the Fall 2018 entering cohort (Fall 2016 cohort was 59%). Not department-specific.
+  retentionRate:
+    value: 77
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 227216)"
+      url: https://nces.ed.gov/collegenavigator/?id=227216
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide full-time first-to-second-year retention, Fall 2023 cohort returning Fall 2024 (part-time was 48%). Not department-specific.
+  facultyStudentRatio:
+    value: 25
+    unit: students per faculty
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 227216)"
+      url: https://nces.ed.gov/collegenavigator/?id=227216
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide figure, independently cross-confirmed by College Factual's identical 25:1 figure. Not department-specific.
+  facultyDoctorateRate:
+    value: 100
+    unit: "%"
+    source:
+      label: "Individual faculty bio pages and CVs (cmht.unt.edu/people/)"
+      url: https://cmht.unt.edu/
+      publisher: University of North Texas, College of Merchandising, Hospitality and Tourism
+      asOfDate: "2026-12-03"
+    lastVerified: "2026-12-03"
+    confidence: medium
+    notes: >-
+      10 of 10 named faculty individually confirmed holding a doctorate, via their own bio pages
+      and posted CVs: Han Wen (PhD, Hospitality Administration, Kansas State), Xi Yu "Cece" Leung
+      (PhD, Hospitality Administration, UNLV), Jihye Min (PhD, Hospitality Administration, Texas
+      Tech), Soona Park (PhD, Hospitality and Tourism Management, Purdue), Birendra KC (PhD,
+      Parks, Recreation and Tourism Management, NC State), Harold S. Lee (PhD, Hospitality
+      Administration, Texas Tech), Xingyi Zhang (PhD, Hospitality Management, Iowa State), Luwis
+      Mhlanga (PhD, Educational Leadership, Northwest Nazarene University — a real doctorate,
+      just outside hospitality proper), Daniel L. Spears (PhD, Hospitality Management, Kansas
+      State), Eliecer Vargas Ortega (titled "Dr."/PhD consistently on both UNT and CATIE pages,
+      but the specific degree-granting institution/year wasn't located). This 10-name list isn't
+      confirmed to be the complete current department roster (the live directory is
+      JavaScript-rendered and still couldn't be fetched directly), so this is a partial-roster
+      rate, not a confirmed department-wide figure.
+
+costOfAttendance:
+  totalCost:
+    value: 27711
+    unit: USD/year
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 227216)"
+      url: https://nces.ed.gov/collegenavigator/?id=227216
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: In-state, on-campus total cost of attendance for 2024-2025 (off-campus $29,383; off-campus-with-family $17,733, for reference). University-wide, not department-specific.
+  netPrice:
+    value: 15965
+    unit: USD/year
+    byIncomeBracket:
+      "0-30000": 12311
+      "30001-48000": 12668
+      "48001-75000": 14473
+      "75001-110000": 19576
+      "110001-plus": 22943
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 227216), Net Price section; overall figure via DataUSA"
+      url: https://nces.ed.gov/collegenavigator/?id=227216
+      publisher: National Center for Education Statistics (NCES) for the brackets; DataUSA (IPEDS-derived) for the overall figure
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-03"
+    confidence: low
+    notes: >-
+      IPEDS average net price by family income bracket, full-time, first-time, in-state
+      undergraduates receiving grant/scholarship aid, 2023-24 (bracket figures independently
+      cross-confirmed exactly by College Factual). The overall ("all income levels") figure
+      itself couldn't be read directly from NCES College Navigator — the live site returned a
+      "high traffic" notice on three attempts (not a block, worth retrying) — so DataUSA's
+      "Average Net Price: $15,965" (2024, IPEDS-derived) is used instead; it's in the plausible
+      range of the bracket data (weighted average ≈$16,394) but the exact vintage/methodology
+      match to the bracket figures above isn't independently confirmed. University-wide, not
+      department-specific.

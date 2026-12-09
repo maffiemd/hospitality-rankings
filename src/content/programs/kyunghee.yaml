@@ -16,15 +16,32 @@ outcomes:
       and the correct named source for this, is a JavaScript search application that returned no
       results to automated fetch, so its department-level disclosures weren't retrievable this
       session. No alternate verifiable figure found — this is a tool-access block on the correct
-      source, not a confirmed absence.
+      source, not a confirmed absence. Re-checked 2026-12-09: academyinfo.go.kr's main page now
+      returns HTTP 404 directly (previously a content-free JS shell) — still unreachable by any
+      method tried. A third-party mirror (xuanxiao.org) of 대학알리미 data that did yield a usable
+      employmentRate figure (see below) was confirmed to not include a salary field for this
+      department at all. Still blank.
   employmentRate:
+    value: 66.7
     unit: "%"
+    source:
+      label: "Kyung Hee University — Department of Hospitality Business Administration (Bachelor's), disclosed graduate employment figures"
+      url: https://xuanxiao.org/en/universities/kyung-hee-university/programmes/hospitality-gyeongyeonghakgwa
+      publisher: "Korea Ministry of Education via 대학알리미 (academyinfo.go.kr), relayed by a third-party mirror (xuanxiao.org) since the primary portal itself returns no content to automated fetch"
+      asOfDate: "2025-01-01"
+    lastVerified: "2026-12-09"
     confidence: low
     notes: >-
-      Not found at the department level, for the same academyinfo.go.kr access reason as
-      startingSalary. Only university-wide and graduate-school-level figures turned up via
-      third-party mirrors (not undergraduate Hospitality Management specifically, and in one case
-      with ambiguous year labeling), so none were used.
+      66.7% of 24 graduates, per a third-party mirror site that explicitly cites itself as
+      relaying 대학알리미/data.go.kr Ministry of Education disclosure datasets, "disclosed 2025."
+      academyinfo.go.kr itself still can't be fetched directly (HTTP 404 on its main page this
+      round), so this isn't independently cross-checked against the primary portal — same caution
+      this project already applies to other aggregator-relayed figures (cf. recruiterReputationScore
+      via a QS mirror after QS's own site 403'd). The same mirror page's admissions table cites a
+      specific, independently-confirmed-real Ministry of Education dataset ID (15163924,
+      "신입생 충원 현황_대학_학과별") for a different field, which lends some credibility to the site's
+      general sourcing methodology, though the employment-rate figure itself wasn't tied to as
+      specific a dataset ID in what was retrieved. 24 graduates is a small base.
   recruiterReputationScore:
     value: 41.1
     unit: "0-100"
@@ -94,7 +111,24 @@ academicResearch:
   researchFundingUSD:
     unit: USD/year
     confidence: low
-    notes: Not found. No disclosed Korean National Research Foundation grant total or university annual-report research-funding figure specific to this college was located.
+    notes: >-
+      Not found. No disclosed Korean National Research Foundation grant total or university
+      annual-report research-funding figure specific to this college was located. Re-checked
+      2026-12-09: NTIS (ntis.go.kr, Korea's National Science & Technology Information Service
+      grant database) is also JavaScript-rendered and returned a no-results shell to direct fetch
+      — a new, previously-undocumented access block. Two real, named, program-specific leads
+      surfaced but neither has a disclosed dollar/won amount: (1) the department's own Smart
+      Tourism Research Institute (스마트관광연구소) was selected for a Social Science Korea
+      "대형단계" grant from the National Research Foundation, a 4-year smart-tourism-city project
+      led by department professors Namho Chung (director) and Chulmo Koo (deputy director) — no
+      amount found in any source checked, and the center's membership also includes PIs from other
+      universities, so its institutional attribution would need the actual award notice to confirm
+      before use anyway. (2) A Kyung Hee BK21 Four team, "지속가능한 스마트관광+호스피탈리티
+      교육플랫폼 사업단" (Sustainable Smart Tourism + Hospitality Education Platform), confirmed
+      based in the College of Hotel & Tourism Management (bk21four.khu.ac.kr) — a strong candidate
+      in principle since BK21 Four awards are discrete, program-specific NRF/Ministry grants, but
+      no budget figure was found on the team's own site or via general search. Left blank — no
+      number to report for either lead.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)
@@ -117,11 +151,22 @@ academicQuality:
   sixYearGraduationRate:
     unit: "%"
     confidence: low
-    notes: Not found. academyinfo.go.kr, the correct named source, is a JavaScript portal that returned no results to automated fetch; no alternate figure found.
+    notes: >-
+      Not found. academyinfo.go.kr, the correct named source, is a JavaScript portal that returned
+      no results to automated fetch; no alternate figure found. Re-checked 2026-12-09: a
+      third-party mirror (xuanxiao.org) surfaced real 대학알리미 dropout-rate data by disclosure
+      year for this exact department (2026: 3.1%, 2025: 3.4%, 2024: 12.1%) — but this is an annual
+      attrition rate, not the cumulative 6-year/150%-of-normal-time completion rate this field
+      asks for, and deriving one from the other would require assumptions this project's rules
+      don't allow. Noted as context only, not converted or used. Still blank.
   retentionRate:
     unit: "%"
     confidence: low
-    notes: Not found, same academyinfo.go.kr access limitation as sixYearGraduationRate.
+    notes: >-
+      Not found, same academyinfo.go.kr access limitation as sixYearGraduationRate. Re-checked
+      2026-12-09: the same mirrored data available (an aggregate current-student dropout/
+      leave-of-absence snapshot by disclosure year) isn't broken out as a first-year-cohort-specific
+      retention figure, so no number could be isolated for this specific metric. Still blank.
   facultyStudentRatio:
     value: 17.4
     unit: students per faculty
@@ -148,7 +193,16 @@ academicQuality:
       anywhere found. The remaining 14 of 19 aren't individually verified. Reporting a rate from 4
       (or 5) of 19 would overstate precision given the roster's primary source is unreachable — left
       blank, consistent with this project's convention for small, non-random samples elsewhere in
-      this dataset.
+      this dataset. Re-checked 2026-12-09: 2 more doctorates confirmed via a research-center site
+      (strc.khu.ac.kr, the department-linked Smart Tourism Research Center) whose membership
+      overlaps the department roster — Chulmo Koo (PhD, Sogang University) and William Cannon
+      Hunter (PhD, Texas A&M University), both individually confirmed on the department's own
+      19-name English-site faculty list. That brings the confirmed count to 6 of 19 (previously
+      4-5). 7 more of the remaining 13 names were individually searched this round with no
+      doctorate institution found for any. step.khu.ac.kr is confirmed still dead (DNS NXDOMAIN). A
+      Korean-language full faculty-roster page was located (hot.khu.ac.kr, 31 names across 4 pages)
+      but carries no degree information. Still too small/non-random a sample (6 of 19) to report a
+      rate — left blank.
 
 costOfAttendance:
   totalCost:
@@ -159,6 +213,22 @@ costOfAttendance:
       approximate tuition-only figure (~5,000,000 KRW/year) with no official university source and an
       unverified exchange rate, and Kyung Hee's own official tuition-notice pages for this college
       couldn't be reached. Left blank rather than reporting an unverified third-party estimate.
+      Re-checked 2026-12-09: found and verified (via pdftotext on a directly-downloaded copy of
+      Kyung Hee's own "2027학년도 1학기 학부 외국인 신·편입학전형 모집요강" admission guide,
+      hosted unmodified on a Times Higher Education institution-downloads mirror) a primary-source
+      tuition figure of KRW 4,977,400/semester for this department's tier within the College of
+      Hotel & Tourism Management — a real improvement over the prior unverified estimate. Still not
+      used as this field's value for two reasons: (1) a third-party 대학알리미 mirror (xuanxiao.org)
+      separately states annual tuition for this department as KRW 6,996,000/year — well below even
+      one verified semester figure doubled (KRW 9,954,800/year) — an unresolved ~30%+ discrepancy
+      between a primary and a secondary source that this round couldn't reconcile (different
+      disclosure year, a scholarship-adjusted "amount actually paid" convention, or a mirror error
+      are all plausible but unconfirmed); (2) no reliable Korean living-cost component could be
+      found to combine with tuition the way this project does for every other country's totalCost
+      entry (no current, citable hikorea.go.kr/moj.go.kr D-2 student-visa financial-proof minimum
+      was located, only conflicting unofficial figures ranging ~KRW 16-26 million). Recording
+      tuition-only here would be a different, non-comparable metric shape than every other
+      program's composite totalCost — left blank rather than introduce that inconsistency.
   netPrice:
     unit: USD/year
     confidence: low

@@ -1,0 +1,211 @@
+slug: uwstout
+name: B.S. Hotel, Restaurant & Tourism Management
+institution: University of Wisconsin-Stout — School of Hospitality Leadership
+country: United States
+region: US
+website: https://www.uwstout.edu/programs/bs-hotel-restaurant-and-tourism-management
+degreeName: B.S. Hotel, Restaurant & Tourism Management
+
+outcomes:
+  startingSalary:
+    value: 48000
+    unit: USD/year
+    source:
+      label: "Business & Management Career Outcomes — First Destination report"
+      url: https://www.uwstout.edu/node/13291
+      publisher: University of Wisconsin-Stout
+      asOfDate: "2025-01-01"
+    lastVerified: "2026-12-01"
+    confidence: low
+    notes: >-
+      Hotel, Restaurant & Tourism Management (HRTM) majors, 2024-25 First Destination report (30
+      degrees awarded; prior year 2022-23 cohort was $46,000, 49 degrees) — a small self-reported
+      survey cohort. Obtained via a search-engine summary of the page rather than an independently
+      re-verified direct read, since the research session's tool budget ran out before a
+      re-confirmation fetch. A third-party aggregator's unrelated, undated $38,700 estimate was
+      not used.
+  employmentRate:
+    value: 96
+    unit: "%"
+    source:
+      label: "Business & Management Career Outcomes — First Destination report"
+      url: https://www.uwstout.edu/node/13291
+      publisher: University of Wisconsin-Stout
+      asOfDate: "2025-01-01"
+    lastVerified: "2026-12-01"
+    confidence: low
+    notes: >-
+      96% employed or continuing education within 6 months, HRTM majors, 2024-25 report (30
+      degrees; the 2022-23 cohort was 100% of 49 degrees). This is a combined
+      employed-or-continuing-education figure, not a pure employment rate, and same
+      not-independently-re-verified caveat as startingSalary. The program's own marketing page
+      separately claims "100% of graduates employed or continuing education within 6 months" as
+      an undated general claim — not used in place of the dated report figures.
+  recruiterReputationScore:
+    unit: "0-100"
+    confidence: low
+    notes: >-
+      Not found. QS's Hospitality & Leisure Management subject table (topuniversities.com)
+      returned HTTP 403; the research session ran out of budget before trying an alternate
+      mirror. Couldn't confirm whether UW-Stout even appears in this QS table.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: >-
+      UW-Stout's program and school pages describe a "Cooperative Education & Internship Program
+      (CEIP)" with paid/unpaid placements but state no specific hour or credit count on any page
+      directly fetched. An unverified lead (a search-summary, not independently re-confirmed by
+      direct fetch) attributes "field experiences of at least 320 hours" to an older UW-Stout news
+      article, but the exact source article couldn't be pinned down among two-three candidates.
+      Left blank rather than reporting that unverified figure.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: Not researched — the research session's tool budget ran out before the 45-company check began. Not a confirmed absence.
+
+admissions:
+  acceptanceRate:
+    value: 91
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 240453)"
+      url: https://nces.ed.gov/collegenavigator/?id=240453
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      Fall 2024 overall undergraduate admit rate. Several third-party aggregators report a
+      notably lower 84-88% for roughly the same period — the discrepancy (likely a different year
+      or definition) wasn't resolved, and UW-Stout's own Common Data Set couldn't be located. NCES
+      was used per this project's preferred-source order.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: >-
+      University-wide ACT composite median 21 (Fall 2024 enrolled first-time students, only 66%
+      of that cohort submitted ACT; SAT wasn't reported for this cohort), per NCES College
+      Navigator. The percentile conversion itself wasn't completed — the research session ran out
+      of budget before fetching ACT's own National Ranks table — so no percentile value is
+      recorded; see sources at nces.ed.gov/collegenavigator/?id=240453.
+
+academicResearch:
+  facultyPubCitationIndex:
+    value: 614
+    unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-02"
+    lastVerified: "2026-12-02"
+    confidence: low
+    notes: >-
+      Sum of OpenAlex cited_by_count across 3 of 5 named School of Hospitality Leadership
+      faculty: Eric Brey (463, confirmed UW-Stout affiliation), Betsy Pudliner (151, confirmed
+      UW-Stout affiliation), John Sobota (0, only matching OpenAlex record but with no
+      affiliation data to confirm institution match). Kristal Gerdes: not found in OpenAlex.
+      Jay Jones: 42 same-name candidates, none showing a UW-Stout affiliation — excluded as
+      ambiguous rather than guessed. Partial-roster sum, not a confirmed complete department
+      total; may understate the true figure.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. This project requires a program-specific, self-reported, or survey-based figure
+      for this field — no such figure attributed to the School of Hospitality Leadership
+      specifically was located before the research session's tool budget ran out.
+  hasPhDProgram:
+    value: 0
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "BS Hotel, Restaurant and Tourism Management — program and school pages"
+      url: https://www.uwstout.edu/hosptour
+      publisher: University of Wisconsin-Stout
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      Every program/school page fetched lists only the bachelor's degree (on-campus and a fully
+      online ACPHA-accredited version); no graduate hospitality program surfaced. UW-Stout's
+      overall Carnegie Classification ("Professions-focused Undergraduate/Graduate-Master's") is
+      consistent with no doctoral programs university-wide, though a full graduate-catalog page
+      wasn't exhaustively checked — reasoned absence rather than an explicit "no PhD" statement.
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 53
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 240453)"
+      url: https://nces.ed.gov/collegenavigator/?id=240453
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide, 150%-of-normal-time rate for the Fall 2018 entering cohort (Fall 2016 cohort was 48%); independently corroborated by College Factual's identical 53% figure. Not program-specific.
+  retentionRate:
+    value: 73
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 240453)"
+      url: https://nces.ed.gov/collegenavigator/?id=240453
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide full-time first-to-second-year retention, Fall 2023 cohort returning Fall 2024 (part-time was 27%). A third-party aggregator separately reports 79% with no stated cohort year — not used; the dated NCES figure was treated as primary.
+  facultyStudentRatio:
+    value: 17
+    unit: students per faculty
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 240453)"
+      url: https://nces.ed.gov/collegenavigator/?id=240453
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide figure, Fall 2024 faculty counts. Not program-specific.
+  facultyDoctorateRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found as a reportable rate. Named faculty were identified (Kristal Gerdes, John Sobota,
+      Eric Brey, Jay Jones, Betsy Pudliner) but no page reached gave individual degree
+      credentials, and the actual faculty-directory URL couldn't be located (two guessed URLs both
+      404'd) before the research session's tool budget ran out — left blank rather than
+      title-guessed.
+
+costOfAttendance:
+  totalCost:
+    value: 26624
+    unit: USD/year
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 240453)"
+      url: https://nces.ed.gov/collegenavigator/?id=240453
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: In-state total cost of attendance for 2024-2025, identical for on-campus and off-campus ($14,940 for off-campus-with-family). University-wide, not program-specific.
+  netPrice:
+    value: 16263
+    unit: USD/year
+    byIncomeBracket:
+      "0-30000": 10329
+      "30001-48000": 10709
+      "48001-75000": 12344
+      "75001-110000": 19315
+      "110001-plus": 21477
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 240453), Net Price section"
+      url: https://nces.ed.gov/collegenavigator/?id=240453
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: IPEDS average net price for full-time, first-time, in-state undergraduates receiving grant/scholarship aid, 2023-24. University-wide, not program-specific.

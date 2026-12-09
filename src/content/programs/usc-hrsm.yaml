@@ -1,0 +1,217 @@
+slug: usc-hrsm
+name: Bachelor of Science in Hospitality Management
+institution: University of South Carolina — College of Hospitality, Retail and Sport Management, School of Hospitality and Tourism Management
+country: United States
+region: US
+website: https://www.sc.edu/study/colleges_schools/hrsm/study/degreeprograms/hospitality_management_bs/
+degreeName: Bachelor of Science in Hospitality Management
+
+outcomes:
+  startingSalary:
+    value: 45324
+    unit: USD/year
+    source:
+      label: "Hospitality Management — academic major salary data"
+      url: "https://www.collegefactual.com/colleges/university-of-south-carolina-columbia/academic-life/academic-majors/business-management-marketing-sales/hospitality-management/bachelors/chart-average-salary.html"
+      publisher: College Factual
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-12-01"
+    confidence: low
+    notes: >-
+      Labeled "median salary," not explicitly "starting." College Factual's own pages for the
+      same major gave conflicting figures ($53,539 on one page, $36,690 on another), confirming
+      internal inconsistency on their site. USC's own Gamecock GradStats outcomes dashboard was
+      identified as the likely authoritative source but couldn't be fetched before the research
+      session's tool budget ran out.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found. USC HRSM's "Where They Landed" outcomes page and the USC Career Center's
+      Gamecock GradStats dashboard were identified as the right sources but couldn't be fetched
+      before the research session's tool budget ran out.
+  recruiterReputationScore:
+    value: 51.7
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2025 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://www.topuniversities.com/university-subject-rankings/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data aggregator; QS's own site returned HTTP 403 to automated fetch)
+      asOfDate: "2025-03-25"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      USC's full 2025 row per the aggregator mirror — tied 38th globally, overall score 56.7,
+      Academic Reputation 59.2, Citations per Paper 85.0, Employer Reputation 51.7 — not
+      independently cross-checked against QS's own site directly. USC's own HRSM site separately
+      touts "No. 10 Nationwide" in this same QS subject ranking, consistent with a high US-only
+      rank alongside a mid-table global one.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not disclosed anywhere checked; almost no program in this dataset publishes a placement-completion percentage — see requiredInternshipHours below instead.
+  requiredInternshipHours:
+    value: 400
+    unit: hours
+    source:
+      label: "HTMT — Fieldwork/Internship policies"
+      url: "https://sc.edu/study/colleges_schools/hrsm/internal/internships/internships_htmt/fieldwork_policies/index.php"
+      publisher: University of South Carolina, College of Hospitality, Retail and Sport Management
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      400-hour required internship (supervisory/managerial, formal internship, or rotational
+      position; 6 credit hours), typically completed the summer before graduation, per the
+      program's own fieldwork pages — consistent across several sc.edu subdomain mirrors. A
+      separate, earlier, non-managerial practicum (6 credit hours) is also required but not
+      counted toward this 400-hour figure.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: Not researched — the research session's tool budget ran out before the 45-company check began. Not a confirmed absence.
+
+admissions:
+  acceptanceRate:
+    value: 60
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 218663)"
+      url: https://nces.ed.gov/collegenavigator/?id=218663
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: >-
+      University-wide rate for Fall 2024 (55% men, 63% women admitted). Third-party sites
+      claiming to transcribe a newer "2025-26 Common Data Set" report a different 56.5%, but the
+      primary USC CDS PDF couldn't be located/verified directly — the NCES figure is used as the
+      confirmed primary-source value. Program-specific rate not published.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: >-
+      University-wide raw scores found (test-optional cohort — only 29%/15% of Fall 2024 admits
+      submitted SAT/ACT respectively): SAT EBRW 25-75th percentile 600-680, Math 580-680; ACT
+      composite 25-75th percentile 26-32, per NCES College Navigator. The percentile-table
+      conversion itself wasn't completed — the research session ran out of budget before
+      fetching the College Board's or ACT's own percentile tables — so no percentile value is
+      recorded.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: >-
+      Not sourced — OpenAlex's public API returned HTTP 429 (shared-IP free daily budget
+      exhausted) on the one attempt made, and per this project's own no-retry rule the research
+      session stopped there.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found. This project requires a program-specific, self-reported, or survey-based figure
+      for this field. General mentions of the "International Tourism Research Institute" and the
+      "Center of Economic Excellence in Tourism and Economic Development" were found, but no
+      dollar figure for either — this field got the least thorough search of any before the
+      research session's tool budget ran out, so treat as genuinely unresolved rather than
+      confirmed absent.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Hospitality Management, PhD"
+      url: https://www.sc.edu/study/colleges_schools/hrsm/study/degreeprograms/hospitality_management_phd
+      publisher: University of South Carolina, College of Hospitality, Retail and Sport Management
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: USC offers a PhD in Hospitality Management housed in the School of Hospitality and Tourism Management (60 post-master's credit hours, 12-hour hospitality core, 18 hours of cognate coursework).
+
+academicQuality:
+  sixYearGraduationRate:
+    value: 79
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 218663)"
+      url: https://nces.ed.gov/collegenavigator/?id=218663
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide, 150%-of-normal-time rate for the Fall 2018 cohort; cross-checked against USC's own institutional dashboard (78.8%/78% under a different reporting cycle/cohort labeling). Not program-specific.
+  retentionRate:
+    value: 92
+    unit: "%"
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 218663)"
+      url: https://nces.ed.gov/collegenavigator/?id=218663
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide full-time first-to-second-year retention, Fall 2023 cohort returning Fall 2024. Not program-specific.
+  facultyStudentRatio:
+    value: 19
+    unit: students per faculty
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 218663)"
+      url: https://nces.ed.gov/collegenavigator/?id=218663
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: University-wide figure (Fall 2024 faculty counts). Not program-specific.
+  facultyDoctorateRate:
+    value: 57.9
+    unit: "%"
+    source:
+      label: "HTMT faculty and staff directory"
+      url: "https://www.sc.edu/study/colleges_schools/hrsm/study/areasofstudy/htmt/htmt_fac_staff.php"
+      publisher: University of South Carolina, College of Hospitality, Retail and Sport Management
+      asOfDate: "2026-12-01"
+    lastVerified: "2026-12-01"
+    confidence: medium
+    notes: >-
+      22 of 38 named individuals on this directory hold a PhD or EdD. Important caveat: the 38
+      listed include non-teaching administrative/kitchen/beverage-lab staff alongside actual
+      faculty, and several culinary/clinical instructors hold professional certifications (CEC,
+      CCE, WSET, Cicerone) rather than doctorates by design, not shortfall. A narrower reading
+      scoped to teaching/research-faculty titles only would give roughly 22 of 29-30 (~73-76%),
+      but that denominator is an estimate, not an exact count, so the literal as-listed 22-of-38
+      figure is used here instead, with this caveat.
+
+costOfAttendance:
+  totalCost:
+    value: 32190
+    unit: USD/year
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 218663)"
+      url: https://nces.ed.gov/collegenavigator/?id=218663
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-01"
+    confidence: high
+    notes: In-state, on-campus total cost of attendance for 2024-2025. University-wide, not program-specific.
+  netPrice:
+    unit: USD/year
+    byIncomeBracket:
+      "0-30000": 12634
+      "30001-48000": 14953
+      "48001-75000": 19859
+      "75001-110000": 24478
+      "110001-plus": 28125
+    source:
+      label: "College Navigator — institution profile (NCES UnitID 218663), Net Price section"
+      url: https://nces.ed.gov/collegenavigator/?id=218663
+      publisher: National Center for Education Statistics (NCES), U.S. Department of Education
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-12-01"
+    confidence: low
+    notes: >-
+      IPEDS average net price by family income bracket, in-state, full-time first-time
+      beginning students, 2023-24. The overall ("all income levels") average wasn't captured
+      during research, which this project's scoring requires to use the bracket data at all
+      (see lib/cost.ts) — without it, this program falls back to sticker price (totalCost above)
+      for Cost of Attendance until the overall figure is confirmed. University-wide, not
+      program-specific.
