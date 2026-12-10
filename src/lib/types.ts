@@ -2,6 +2,7 @@ import type { Program } from "./schema.js";
 
 export interface MetricScore {
   path: string;
+  label: string;
   rawValue: number | null;
   normalized: number | null; // 0-100, null if missing or no spread in the field
   // Only populated for the costOfAttendance.netPrice metric: the same rawValue/normalized

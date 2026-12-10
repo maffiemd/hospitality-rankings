@@ -72,7 +72,7 @@ export function scorePrograms(programs: Program[]): RankingsOutput {
         }
 
         if (m.path !== COST_METRIC_PATH) {
-          return { path: m.path, rawValue, normalized };
+          return { path: m.path, label: m.label, rawValue, normalized };
         }
 
         const rawByBracketForRow: Record<string, number | null> = {};
@@ -86,7 +86,7 @@ export function scorePrograms(programs: Program[]): RankingsOutput {
               ? minMaxNormalize(bv, Math.min(...bField), Math.max(...bField), m.direction)
               : null;
         }
-        return { path: m.path, rawValue, normalized, rawByBracket: rawByBracketForRow, normalizedByBracket };
+        return { path: m.path, label: m.label, rawValue, normalized, rawByBracket: rawByBracketForRow, normalizedByBracket };
       });
 
       const score = weightedAverage(

@@ -77,7 +77,7 @@ const { program } = ranking;
               const metric = metricForDisplay(program, m.path);
               return (
                 <tr>
-                  <td>{m.path}</td>
+                  <td>{m.label}</td>
                   <td>{m.rawValue !== null ? `${m.rawValue} ${metric?.unit ?? ""}` : "Not yet sourced"}</td>
                   <td>{m.normalized !== null ? m.normalized.toFixed(0) : "—"}</td>
                   <td>
@@ -100,7 +100,7 @@ const { program } = ranking;
               .filter((m) => metricForDisplay(program, m.path)?.notes)
               .map((m) => (
                 <li>
-                  <strong>{m.path}:</strong> {metricForDisplay(program, m.path)?.notes}
+                  <strong>{m.label}:</strong> {metricForDisplay(program, m.path)?.notes}
                 </li>
               ))}
           </ul>
