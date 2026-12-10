@@ -84,33 +84,40 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 11745
-    unit: "total career citations, current named faculty (Scopus via Elsevier Pure, not OpenAlex)"
+    value: 48883
+    unit: "total career citations, current named faculty (Scopus via Elsevier Pure, plus Web of Science)"
     source:
-      label: "Sejong University's own Elsevier Pure research portal (Scopus-sourced citation counts)"
+      label: "Sejong University's own Elsevier Pure research portal (Scopus-sourced citation counts) for 3 faculty; Web of Science Core Collection Researcher Profiles for Heesup Han and Seul Ki Lee"
       url: https://sejong.elsevierpure.com
-      publisher: Sejong University (Elsevier Pure research-information system)
-      asOfDate: "2026-11-30"
-    lastVerified: "2026-11-30"
+      publisher: "Sejong University (Elsevier Pure research-information system); Clarivate Web of Science"
+      asOfDate: "2026-12-10"
+    lastVerified: "2026-12-10"
     confidence: low
     notes: >-
       OpenAlex (this project's standard source) was rate-limited for the entire research session, so
       this substitutes Sejong's own Scopus-backed Pure portal for the 3 individual faculty profiles
       that could be confirmed: Jinsoo Hwang (10,442 citations), Chung-Hun Lee (732), Choongbeom Choi
       (571). A complete faculty roster could not be located (the college's official English "Faculty
-      Finder" page returned only template placeholders/no results), so this is 3 confirmed
-      individuals against an unknown total faculty count, not an "X of Y" figure. Prof. Heesup Han, a
-      Clarivate "Highly Cited Researcher" (2019, 2020) and almost certainly the department's single
-      largest contributor, is deliberately excluded: two third-party profiles under his name show
-      irreconcilable totals (~20k vs. ~37k citations) and no Sejong Pure profile page could be
-      located for him, so his figure isn't included rather than guessed. Treat this total as a
-      substantial undercount of the department's real research output. Re-checked 2026-12-09:
-      Heesup Han's Pure profile still returned HTTP 403 (not bypassed). Attempted to add newly
-      identified faculty Seul Ki Lee via OpenAlex, but multiple distinct "Seul Ki Lee" authors are
-      affiliated with Sejong University there with wildly different citation counts (4,395 vs. 5),
-      and neither a field-based (tourism/hotel revenue management) nor institution-ID-based
-      disambiguation attempt resolved which record is her — not added, per this project's
-      no-guessing convention. Yeon Ji-hwan wasn't checked this round. Sum unchanged at 11,745.
+      Finder" page returned only template placeholders/no results), so this is now 5 confirmed
+      individuals against an unknown total faculty count, not an "X of Y" figure. Follow-up
+      (2026-12-10) resolved both previously-excluded names via Web of Science Core Collection's
+      Researcher Profiles (ResearcherID-based disambiguation, not raw name matching): Heesup Han —
+      exactly one Sejong-affiliated profile (ResearcherID H-9859-2013), confirmed Clarivate "Highly
+      Cited Researcher" in Social Sciences for 2023 and 2024, 661 WoS Core Collection publications,
+      37,080 total citations, h-index 94 — this resolves the earlier irreconcilable ~20k vs. ~37k
+      conflict decisively in favor of the higher figure (WoS's own count essentially matches it). A
+      second, much smaller WoS profile for him (6 docs, 2024-2026, not yet merged into the main
+      cluster) was not added separately to avoid double-counting. Seul Ki Lee — WoS cleanly separates
+      her from the OTHER "Seul Ki Lee" that was confusing OpenAlex (a different real person at
+      Kwangwoon University's College of Engineering, who also happens to publish in hospitality-
+      adjacent journals): our Sejong-affiliated profile (ResearcherID PND-5952-2026) shows 4 WoS Core
+      Collection publications, 58 citations, h-index 2 — confirming the low-citation OpenAlex
+      candidate (5) was in fact the right one, not the 4,395-citation outlier, which belonged to the
+      Kwangwoon namesake. Sum: 10,442 + 732 + 571 + 37,080 + 58 = 48,883. Prof. Heesup Han's own
+      Sejong Pure profile page still returned HTTP 403 as of 2026-12-09 (not bypassed) — WoS, not
+      Pure, is what ultimately broke this deadlock. Yeon Ji-hwan wasn't checked this round. Treat this
+      total as a substantial undercount of the department's real research output given the unknown
+      total faculty count.
   researchFundingUSD:
     unit: USD/year
     confidence: low
