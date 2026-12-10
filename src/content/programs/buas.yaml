@@ -116,19 +116,32 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 468
+    unit: "total career citations, current named faculty (Web of Science)"
+    source:
+      label: "Web of Science Core Collection — Researcher Profiles, Organization search for Breda University of Applied Sciences, filtered to the \"Acad Hotel & Facil Management\" affiliation"
+      url: https://www-webofscience-com.proxy.library.cornell.edu/wos/author/author-search
+      publisher: Clarivate Web of Science
+      asOfDate: "2026-12-10"
+    lastVerified: "2026-12-10"
     confidence: low
     notes: >-
-      Not found. BUas does not appear to publish a complete, current named roster of Hotel
-      Management teaching faculty on its public site: the Academy's pages surface individual
-      vacancy postings and scattered spot-named lecturers/professors (e.g. Dirk Broeren, Michel
-      Brokke) rather than a directory, and its research-information portal (pure.buas.nl), which
-      would likely list organisation-affiliated researchers, returns HTTP 403 to automated fetch
-      (treated as an access restriction, not bypassed per this project's rules). The one list of 14
-      current BUas professorships (lectoraten) found doesn't clearly tie any of them to the Academy
-      for Hotel & Facility Management specifically ("Storytelling" is the closest, for leisure/
-      tourism/hospitality broadly). Without a confirmed current roster, no OpenAlex queries were
-      run for this program (the task's instructions require starting from a confirmed roster).
+      BUas does not publish a complete, current named roster of Hotel Management teaching faculty
+      on its public site (the Academy's pages surface individual vacancy postings and scattered
+      spot-named lecturers, not a directory), and its research-information portal (pure.buas.nl)
+      returns HTTP 403 to automated fetch — so no OpenAlex roster-based search was possible (see
+      the original negative this replaces). Switched method: rather than starting from a named
+      roster, searched Web of Science's Researcher Profiles by organization ("Breda University of
+      Applied Sciences," 285 total researcher profiles returned, mostly noise from co-authors at
+      unrelated institutions), then filtered by the exact sub-affiliation string "Acad Hotel &
+      Facil Management" via WoS's affiliation refine-search — this isolates researchers WoS itself
+      tags to that specific academy, not just the university. Returned exactly one confirmed
+      researcher: Andrew Ngawenja Mzembe (ResearcherID FQS-0759-2022), 21 publications, 468 career
+      citations, h-index 11, research focus on CSR/sustainability in hospitality (co-authored with
+      Frans Melissen, a BUas Tourism-academy researcher found in the same broader search — a
+      plausible cross-academy collaboration). Recorded at low confidence since this is a roster of
+      one confirmed name, not a complete faculty count — the true departmental total is almost
+      certainly higher, so this is a floor, not a complete sum.
   researchFundingUSD:
     unit: USD/year
     confidence: low

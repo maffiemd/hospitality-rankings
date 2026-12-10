@@ -111,7 +111,12 @@ academicResearch:
       521; Jonelle Knowles 0 (1 indexed work, 0 citations). Sum = 541. Jean-Guy Robichaud returned
       two separate OpenAlex profiles ("J.G. Robichaud," 5 citations, 2 works; "Jean-Guy Robichaud,"
       0 citations, 1 work) that couldn't be confirmed as the same or different real people —
-      excluded as ambiguous per this project's instructions. Houtby-Ferguson, Johnson, McKeown,
+      excluded as ambiguous per this project's instructions. Follow-up cross-check (2026-12-10) via
+      Web of Science Core Collection's Researcher Profiles search (last name "Robichaud" alone, 187
+      results total): no profile anywhere in the list carries a Vancouver Island University
+      affiliation or a first-name match to "Jean-Guy" — independently confirms this person has no
+      meaningful indexed scholarly record under this name, rather than just an OpenAlex disambiguation
+      gap. Still excluded, now on stronger evidence. Houtby-Ferguson, Johnson, McKeown,
       Murray, Schroeder, and Hassib returned zero OpenAlex results on the queries run (several
       included disambiguating keywords that may have suppressed a real match); not retried per the
       one-query-per-name rule. This total should be read as a floor (3 of 10 roster members

@@ -126,7 +126,17 @@ academicResearch:
       it is bundled with Jikei University School of Medicine, Harvard, and Sapporo Medical Center
       affiliations and 138 works in what reads as an oncology/medical field — inconsistent with our
       Nishikawa's confirmed urban-planning/tourism-destination research area — so excluded as a
-      likely false merge rather than used. The remaining 10 of 14 faculty were not queried at all:
+      likely false merge rather than used. Follow-up cross-check (2026-12-10) via Web of Science
+      Core Collection's Researcher Profiles search independently confirms both exclusions: "Hashimoto,
+      Toshiya" returns exactly 3 WoS profiles (Hokkaido University/radiation oncology, Hiroshima
+      University/fisheries science, Toyota Motor Corporation/power electronics) — none Rikkyo- or
+      tourism-affiliated; "Nishikawa, Ryo" returns exactly 3 WoS profiles (two at Saitama Medical
+      University, one at Sapporo Medical University, all oncology/cardiology) — again none Rikkyo-
+      or tourism-affiliated. Neither name has any discoverable WoS- or OpenAlex-indexed record under
+      a tourism/urban-planning affiliation, which reads as a real coverage gap (likely Japanese-
+      language-journal publication not indexed by either database) rather than an unresolved
+      disambiguation question — kept excluded, now on stronger evidence from a second database. The
+      remaining 10 of 14 faculty were not queried at all:
       their univdb.rikkyo.ac.jp profile pages (which would have given a reliable romanized name)
       were unreachable in this session (connection refused), and guessing their kanji-name
       romanization risked querying the wrong reading. This total is a strict undercount of the

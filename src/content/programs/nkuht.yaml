@@ -125,8 +125,21 @@ academicResearch:
       with a 學歷 field), and none of those 3 (queried: Wen-Chin Hsieh, Chi-Yang Huang) returned an
       OpenAlex profile affiliated with NKUHT — recorded as no-match rather than guessing among the
       unrelated same-name results returned. Per instruction, no name was queried more than once, and
-      no ambiguous/merged-identity profile was used. This total should be read as a strict
-      undercount of the department's true aggregate citation count, not a complete roster sum.
+      no ambiguous/merged-identity profile was used. Follow-up (2026-12-10): tried the
+      affiliation-based roster-discovery method that worked for this dataset's BUas entry — Web of
+      Science Core Collection's Researcher Profiles, Organization search for "National Kaohsiung
+      University of Hospitality & Tourism" (248 researcher profiles, mostly co-author noise from
+      unrelated institutions, same pattern as BUas's 285) — then tried to isolate a department-level
+      sub-affiliation the way BUas's "Acad Hotel & Facil Management" tag isolated one real
+      researcher there. Searched the Affiliations refine-facet for "Hotel," "Dept," and "School":
+      all three returned "NO OPTIONS MATCH" — WoS carries no department/school-level affiliation
+      tag at all for this institution (the only two department-level tags present anywhere in the
+      248 results, "Dept Comp Sci & Informat Engn" and "Dept Surg," are unrelated and each cover
+      just 1 researcher). This is a structural difference in how WoS indexes this institution, not
+      a repeat of the earlier name-search failure — confirmed the affiliation-discovery method
+      genuinely doesn't apply here, rather than leaving it as an untried option for a future round.
+      This total should be read as a strict undercount of the department's true aggregate citation
+      count, not a complete roster sum.
   researchFundingUSD:
     unit: USD/year
     confidence: low

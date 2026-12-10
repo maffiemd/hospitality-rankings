@@ -114,14 +114,14 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 8024
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 8158
+    unit: "total career citations, current named faculty (OpenAlex; Taylor via Web of Science)"
     source:
-      label: "OpenAlex Authors API, queried against HFTM's named faculty roster"
+      label: "OpenAlex Authors API, queried against HFTM's named faculty roster; Web of Science Core Collection Researcher Profiles for Kelsey Taylor"
       url: https://api.openalex.org/authors
-      publisher: "OpenAlex; faculty roster cross-referenced from https://experts.uoguelph.ca/departments/School%20of%20Hospitality,%20Food%20and%20Tourism%20Management"
-      asOfDate: "2026-12-09"
-    lastVerified: "2026-12-09"
+      publisher: "OpenAlex; Clarivate Web of Science; faculty roster cross-referenced from https://experts.uoguelph.ca/departments/School%20of%20Hospitality,%20Food%20and%20Tourism%20Management"
+      asOfDate: "2026-12-10"
+    lastVerified: "2026-12-10"
     confidence: medium
     notes: >-
       Roster (9 names) taken from the University of Guelph's own "experts" department directory
@@ -132,11 +132,17 @@ academicResearch:
       affiliation from three other OpenAlex profiles sharing the name, including a different
       "WooMi Jo Phillips" at Kansas State/North Dakota State); Foti 651; McAdams 393; Mollaei 94;
       van Duren 411 (now Professor Emerita/retired, still listed on the current department
-      directory). Sum = 8,024. Bennett and William Murray returned zero OpenAlex results; Kelsey
-      Taylor returned 21 results for a common name with no way to isolate the correct profile with
-      confidence, so she was excluded as ambiguous per this project's instructions rather than
-      guessed at. This total should be read as a floor (6 of 9 roster members resolved), not a
-      complete career-citation count for the school.
+      directory). Kelsey Taylor was originally excluded as ambiguous (21 same-name OpenAlex
+      results, no way to isolate the correct profile); a follow-up pass using Web of Science Core
+      Collection's Researcher Profiles search (author-disambiguated via ResearcherID, not a raw
+      name match) found exactly one Guelph-affiliated "Kelsey Taylor" (ResearcherID HHS-7626-2022,
+      ORCID 0000-0002-3915-8169; top journals International Journal of Operations & Production
+      Management, Business Strategy and the Environment, Journal of Social Entrepreneurship — a
+      clean match to a business/sustainability-management faculty profile): 134 citations, h-index
+      6, 8 publications (2023-2026). Sum = 5,831 + 644 + 651 + 393 + 94 + 411 + 134 = 8,158.
+      Bennett and William Murray still returned zero results in both OpenAlex and were not
+      re-checked against Web of Science this round. This total should be read as a floor (7 of 9
+      roster members resolved), not a complete career-citation count for the school.
   researchFundingUSD:
     unit: USD/year
     confidence: low
