@@ -93,14 +93,14 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 541
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 922
+    unit: "total career citations, current named faculty (OpenAlex + Web of Science)"
     source:
-      label: "OpenAlex Authors API, queried against VIU's Recreation, Tourism and Hospitality faculty roster"
+      label: "OpenAlex Authors API for 3 names; Web of Science Core Collection Researcher Profiles for McKeown and Murray"
       url: https://api.openalex.org/authors
-      publisher: "OpenAlex; faculty roster cross-referenced from VIU's own faculty directory (management.viu.ca/meet-faculty)"
-      asOfDate: "2026-12-09"
-    lastVerified: "2026-12-09"
+      publisher: "OpenAlex; Clarivate Web of Science; faculty roster cross-referenced from VIU's own faculty directory (management.viu.ca/meet-faculty)"
+      asOfDate: "2026-12-10"
+    lastVerified: "2026-12-10"
     confidence: medium
     notes: >-
       Roster (10 names, all titled "Professor, Recreation, Tourism and Hospitality" on VIU's own
@@ -119,8 +119,23 @@ academicResearch:
       gap. Still excluded, now on stronger evidence. Houtby-Ferguson, Johnson, McKeown,
       Murray, Schroeder, and Hassib returned zero OpenAlex results on the queries run (several
       included disambiguating keywords that may have suppressed a real match); not retried per the
-      one-query-per-name rule. This total should be read as a floor (3 of 10 roster members
-      resolved), not a complete citation count for the department.
+      one-query-per-name rule. Follow-up (2026-12-10) via Web of Science Core Collection's
+      Researcher Profiles: Janet McKeown resolved cleanly (247 citations, VIU, Leisure Sciences/
+      World Leisure Journal — co-authored with Joanne Schroeder, cross-confirming both are real)
+      and Jaylene Murray resolved cleanly (134 citations, VIU, Dept Recreat & Tourism). Jenn
+      Houtby-Ferguson and Ashraf Hassib are now confirmed genuine negatives, not just OpenAlex gaps
+      — searched both by last name alone in WoS (2 results for "Houtby," 45 for "Hassib") and
+      neither returns any VIU or Canada-affiliated profile. Amanda Johnson and Joanne Schroeder
+      both do have a real VIU-affiliated WoS profile, but each is an algorithmically-merged record
+      mixing our VIU researcher with at least one unrelated person in a different field (Johnson's
+      profile mixes a VIU/leisure-adjacent record with a Tufts veterinary researcher and others;
+      Schroeder's mixes her World-Leisure-Org-affiliated work with an unrelated NASA/NOAA
+      atmospheric-science researcher sharing the same name) — excluded rather than using a
+      contaminated aggregate citation count, same "merges two different real people" caution this
+      project applies elsewhere. New sum: 20 + 521 + 0 + 247 + 134 = 922. 5 of 10 roster members
+      now resolved (up from 3), 2 confirmed genuine negatives, 2 excluded as contaminated merges
+      (real people, unusable numbers), 1 (Robichaud) excluded as ambiguous. This total should still
+      be read as a floor, not a complete citation count for the department.
   researchFundingUSD:
     unit: USD/year
     confidence: low

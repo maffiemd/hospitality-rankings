@@ -93,14 +93,14 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 6782
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 11797
+    unit: "total career citations, current named faculty (OpenAlex + Web of Science)"
     source:
-      label: "OpenAlex Authors API, queried against the school's named faculty roster"
+      label: "OpenAlex Authors API for 4 names; Web of Science Core Collection Researcher Profiles for the remaining 6 (Dodds, Gibbs, Griffin, Peesker, Shaw, Smith)"
       url: https://api.openalex.org/authors
-      publisher: "OpenAlex; faculty roster cross-referenced from the Institute for Hospitality and Tourism Research's 2023/24 annual report and individual TMU faculty bio pages"
-      asOfDate: "2026-12-09"
-    lastVerified: "2026-12-09"
+      publisher: "OpenAlex; Clarivate Web of Science; faculty roster cross-referenced from the Institute for Hospitality and Tourism Research's 2023/24 annual report and individual TMU faculty bio pages"
+      asOfDate: "2026-12-10"
+    lastVerified: "2026-12-10"
     confidence: medium
     notes: >-
       Roster (10 names) combines the Institute for Hospitality and Tourism Research's own 2023/24
@@ -108,13 +108,23 @@ academicResearch:
       Dimanche, Karen Peesker, Rachel Dodds, Julie Kellershohn, Hyunghwa "Rick" Oh, Norman Shaw,
       Wayne Smith — an eleventh name, Walter Jamieson, is Adjunct and excluded) with Chris Gibbs,
       the department's current Chair, confirmed via his own individual bio page (not on the
-      Institute list). Each name was queried once against OpenAlex. Confirmed matches: Dimanche
-      4,719; Graci 1,807; Kellershohn 179; Oh 77. Sum = 6,782. Dodds, Gibbs, Griffin, Peesker,
-      Shaw, and Smith returned zero OpenAlex results on the queries run — several of those queries
-      included disambiguating keywords (added for common names) that may have suppressed a real
-      match rather than confirming none exists; per this project's one-query-per-name rule these
-      were not retried. This total should be read as a floor (4 of 10 roster members resolved), not
-      a complete citation count for the school.
+      Institute list). Each name was queried once against OpenAlex: confirmed matches Dimanche
+      4,719; Graci 1,807; Kellershohn 179; Oh 77. The other six (Dodds, Gibbs, Griffin, Peesker,
+      Shaw, Smith) returned zero OpenAlex results, which a follow-up pass (2026-12-10) traced to
+      OpenAlex's search suppressing real matches rather than confirming an absence — all six
+      resolved cleanly via Web of Science Core Collection's Researcher Profiles (author-disambiguated
+      via ResearcherID, not raw name matching): Dodds 2,433 (TMU, Ted Rogers Institute for
+      Hospitality and Tourism Research — WoS splits her across two records, 78 docs + 6 docs; only
+      the larger used to avoid double-counting); Gibbs 539 (TMU, Hospitality & Tourism Management;
+      co-authored with Griffin, cross-confirming both); Griffin 276 (TMU, Ted Rogers Sch Hospitality
+      & Tourism Management, split across two WoS records 19+3 docs, larger used; co-authored with
+      Dimanche, Kellershohn, Oh, Gibbs, Smith — all independently confirmed in this same roster);
+      Peesker 118 (TMU, Ted Rogers School of Management, ORCID-verified single profile); Shaw 835
+      (TMU, Ted Rogers School of Management, single profile); Smith 814 (TMU, Dept Hospitality &
+      Tourism Management; co-authored with Dodds and Griffin). New sum: 4,719 + 1,807 + 179 + 77 +
+      2,433 + 539 + 276 + 118 + 835 + 814 = 11,797. All 10 of 10 roster members are now resolved —
+      no longer a floor, though each individual figure (OpenAlex or WoS) reflects only that
+      database's own indexed-publication coverage, not a true lifetime-career total.
   researchFundingUSD:
     unit: USD/year
     confidence: low

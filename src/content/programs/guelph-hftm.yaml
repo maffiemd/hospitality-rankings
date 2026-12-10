@@ -114,10 +114,10 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 8158
-    unit: "total career citations, current named faculty (OpenAlex; Taylor via Web of Science)"
+    value: 8248
+    unit: "total career citations, current named faculty (OpenAlex; Taylor and Murray via Web of Science)"
     source:
-      label: "OpenAlex Authors API, queried against HFTM's named faculty roster; Web of Science Core Collection Researcher Profiles for Kelsey Taylor"
+      label: "OpenAlex Authors API, queried against HFTM's named faculty roster; Web of Science Core Collection Researcher Profiles for Kelsey Taylor and William Murray"
       url: https://api.openalex.org/authors
       publisher: "OpenAlex; Clarivate Web of Science; faculty roster cross-referenced from https://experts.uoguelph.ca/departments/School%20of%20Hospitality,%20Food%20and%20Tourism%20Management"
       asOfDate: "2026-12-10"
@@ -139,10 +139,16 @@ academicResearch:
       ORCID 0000-0002-3915-8169; top journals International Journal of Operations & Production
       Management, Business Strategy and the Environment, Journal of Social Entrepreneurship — a
       clean match to a business/sustainability-management faculty profile): 134 citations, h-index
-      6, 8 publications (2023-2026). Sum = 5,831 + 644 + 651 + 393 + 94 + 411 + 134 = 8,158.
-      Bennett and William Murray still returned zero results in both OpenAlex and were not
-      re-checked against Web of Science this round. This total should be read as a floor (7 of 9
-      roster members resolved), not a complete career-citation count for the school.
+      6, 8 publications (2023-2026). Follow-up (2026-12-10) also resolved William Murray via the
+      same WoS method: "Murray, William C." (ResearcherID DTD-0909-2022), University of Guelph, Sch
+      Hosp Food & Tourism Management — a clean, single-institution profile with no unrelated-field
+      mixing: 90 citations, h-index 4, 11 publications, co-authored with Mark Robert Holmes (who
+      also co-authors with Kelsey Taylor, cross-confirming both). Riley Bennett was also
+      re-searched in WoS (both full-name and last-name-only) and is now a confirmed genuine
+      negative — no Guelph- or hospitality-related profile exists under this name at all, not just
+      an OpenAlex gap. Sum = 5,831 + 644 + 651 + 393 + 94 + 411 + 134 + 90 = 8,248. This total
+      should be read as a floor (8 of 9 roster members resolved, up from 7), not a complete
+      career-citation count for the school.
   researchFundingUSD:
     unit: USD/year
     confidence: low

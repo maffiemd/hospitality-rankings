@@ -141,7 +141,19 @@ academicResearch:
       were unreachable in this session (connection refused), and guessing their kanji-name
       romanization risked querying the wrong reading. This total is a strict undercount of the
       department's true aggregate citation count, not a complete roster sum. No OpenAlex query in
-      this session returned HTTP 429.
+      this session returned HTTP 429. Follow-up (2026-12-10): tried the affiliation-based
+      roster-discovery method that worked for this dataset's BUas entry — Web of Science Core
+      Collection's Researcher Profiles, Organization search for "Rikkyo University" (2,289
+      researcher profiles, overwhelmingly physics/chemistry/engineering — Rikkyo is a large general
+      university where the tourism faculty is a small fraction) — then searched the Affiliations
+      refine-facet for "Tourism," "Coll Tourism," "Fac Tourism," "Hospitality," and "Kanko" (the
+      romanized Japanese for tourism), looking for a department-level sub-affiliation the way BUas's
+      "Acad Hotel & Facil Management" tag isolated a real researcher there. All five returned "NO
+      OPTIONS MATCH"; a broader check of "Coll" turned up only 3 college-level tags university-wide
+      (Coll Informat Sci & Eng, Coll Med, College de France), confirming WoS carries almost no
+      department-level granularity for Rikkyo generally, not specifically withholding a tourism tag.
+      Same structural conclusion as this dataset's NKUHT entry: the org-search technique doesn't
+      apply here, for a diagnosed reason, not a repeat of the earlier failure.
   researchFundingUSD:
     unit: USD/year
     confidence: low
