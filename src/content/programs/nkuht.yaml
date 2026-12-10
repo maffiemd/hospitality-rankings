@@ -1,0 +1,144 @@
+slug: nkuht
+name: Department of Hotel Management
+institution: National Kaohsiung University of Hospitality and Tourism — School of Hospitality Management, Department of Hotel Management
+country: Taiwan
+region: Asia-Pacific
+website: https://hotel.nkuht.edu.tw/?Lang=en
+degreeName: "Bachelor's Degree in Hotel Management — note: NKUHT's own site/documents don't state a distinct formal English degree title; third-party aggregators call it \"Bachelor of Hotel Management\" but this isn't confirmed against a primary NKUHT source."
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: Not yet researched for v1.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  recruiterReputationScore:
+    value: 59.2
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2026 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://xuanxiao.org/en/rankings/qs/subject/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data mirror, xuanxiao.org; QS's own site returns HTTP 403 to automated fetch)
+      asOfDate: "2026-03-25"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      NKUHT ranked =23rd of 174 in QS's 2026 Hospitality & Leisure Management subject table
+      (overall score 58.3, Employer Reputation 59.2) — a sharp improvement from 2025, where it
+      ranked 45th of 173 (overall score 53.8, Employer Reputation 48.5). Both years confirmed via
+      the xuanxiao.org mirror (every page of both years' tables checked); not independently
+      cross-checked against QS's own site.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: Not yet researched for v1.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: Not yet researched for v1.
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not found for v1. The Department of Hotel Management recruits via Taiwan's 統測甄選
+      (Technological and Vocational Education Joint College Entrance Examination screening route)
+      sharing a combined quota (68 slots) with other departments in the "餐旅群" (hospitality
+      cluster) per 115學年度 (2026 cycle) data — no isolated applicant count or admit count
+      specific to this one department was found. No Western-style acceptance rate published.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: >-
+      Not applicable. This program's regular (bilingual/Chinese-taught) admission route uses
+      Taiwan's 統測 (Technological and Vocational Education Joint College Entrance Examination) —
+      a different national test from the general-academic-track GSAT. No official single
+      percentile-conversion table exists for 統測 composite scores (the exam reports per-subject
+      scaled scores, not a unified percentile the way Australia's ATAR works) — same treatment
+      this project already gives Korea's CSAT.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: Not yet researched for v1.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: Not yet researched for v1.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "NKUHT Admission Guidelines and Application Form for Foreign Students, 2024/2025 (114學年度)"
+      url: "https://kmutnb.ac.th/getattachment/news/funding/114%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%A4%96%E5%9C%8B%E5%AD%B8%E7%94%9F%E7%94%B3%E8%AB%8B%E5%85%A5%E5%AD%B8%E7%B0%A1%E7%AB%A02024-2025_NKUHT_Admission_Guidelines(%E6%8B%9B%E5%A7%94%E9%80%9A%E9%81%8E_%E8%A8%AD%E8%A8%88)1015.pdf.aspx"
+      publisher: National Kaohsiung University of Hospitality and Tourism
+      asOfDate: "2024-10-01"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      NKUHT's own foreign-student guideline explicitly lists the "International PhD Program of
+      Tourism, Leisure and Recreation Management Bilingual Program" among its English-taught
+      programs. This PhD sits in a separate Graduate Institute of Tourism (觀光研究所博士班), not a
+      dedicated "PhD in Hotel Management" — same caveat shape as this dataset's JCU entry.
+      Recorded as 1 (yes) since PhD-level tourism/hospitality research is confirmed available at
+      the parent institution.
+
+academicQuality:
+  sixYearGraduationRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  retentionRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  facultyStudentRatio:
+    unit: students per faculty
+    confidence: low
+    notes: >-
+      Not found. NKUHT doesn't appear in Times Higher Education's World University Rankings —
+      confirmed directly on THE's own institution profile page (no rank, no score, no "Students
+      per staff" figure shown at all); a secondary aggregator independently states the same
+      ("Not Ranked"). Left blank.
+  facultyDoctorateRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+
+costOfAttendance:
+  totalCost:
+    value: 5217
+    unit: USD/year
+    source:
+      label: "Fees Estimates (各項費用估計) — NKUHT Admission Guidelines for Foreign Students, 2024/2025, four-year Bachelor day program"
+      url: "https://kmutnb.ac.th/getattachment/news/funding/114%E5%AD%B8%E5%B9%B4%E5%BA%A6%E5%A4%96%E5%9C%8B%E5%AD%B8%E7%94%9F%E7%94%B3%E8%AB%8B%E5%85%A5%E5%AD%B8%E7%B0%A1%E7%AB%A02024-2025_NKUHT_Admission_Guidelines(%E6%8B%9B%E5%A7%94%E9%80%9A%E9%81%8E_%E8%A8%AD%E8%A8%88)1015.pdf.aspx"
+      publisher: National Kaohsiung University of Hospitality and Tourism
+      asOfDate: "2024-10-01"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Unusually, this one official document already bundles tuition and realistic living costs
+      for foreign undergraduates: per semester — tuition & misc. fees NT$45,961 (~US$1,532, per
+      the document's own USD conversion) + insurance $309 + internet $500-800 + other fees incl.
+      uniform/bedding $11,035-25,815 + dormitory $11,500-14,200 = total NT$69,305-87,085
+      (~US$2,312-2,905) per semester, explicitly excluding food costs (stated as varying by
+      program, not quantified). Annualized (×2 semesters): NT$138,610-174,170/year
+      (~US$4,624-5,810/year); midpoint ~US$5,217/year recorded above. Unlike most entries in this
+      dataset, this is a single coherent primary source rather than tuition + a separate
+      visa-minimum composited from two sources — flagged here since it departs from this
+      project's usual totalCost construction method. Food costs are a real, unquantified gap.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not applicable. netPrice is a US/IPEDS-specific metric (see lib/cost.ts) and doesn't apply
+      to non-US institutions, consistent with this dataset's other international entries.

@@ -1,0 +1,135 @@
+slug: manipal-wgsha
+name: Bachelor of Hotel Management (BHM)
+institution: Manipal Academy of Higher Education — Welcomgroup Graduate School of Hotel Administration (WGSHA)
+country: India
+region: Asia-Pacific
+website: https://www.manipal.edu/wgsha/programs/program-list/bhm-bachelor-of-hotel-management.html
+degreeName: Bachelor of Hotel Management (BHM)
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: Not yet researched for v1.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  recruiterReputationScore:
+    unit: "0-100"
+    confidence: low
+    notes: >-
+      Not found. Checked all 4 pages (174 institutions) of QS's 2026 Hospitality & Leisure
+      Management subject table via the xuanxiao.org mirror — neither "Manipal Academy of Higher
+      Education," "MAHE," nor "Manipal" appears anywhere in the table. Confirmed absent from this
+      specific subject ranking, not merely unchecked.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: Not yet researched for v1.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: Not yet researched for v1.
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not applicable/not disclosed. Admission runs through the Manipal Entrance Test (MET) plus a
+      WGSHA-specific Department Test (DT) and personal interview, culminating in a merit list —
+      not a US-style applicant-to-admit percentage. No acceptance-rate figure was found on any
+      official or aggregator page checked.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: >-
+      Not applicable. Indian admission for this program uses the institution-specific Manipal
+      Entrance Test (MET) + Department Test + interview, not SAT/ACT. No MET percentile,
+      competition ratio, or other standardized-test-based percentile is publicly disclosed.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: Not yet researched for v1.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: Not yet researched for v1.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "\"Call for PhD at WGSHA, MAHE, Manipal\" — official WGSHA/MAHE announcement"
+      url: https://manipal.edu/wgsha/news-events/PhD.html
+      publisher: Manipal Academy of Higher Education — WGSHA
+      asOfDate: "2023-11-01"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      WGSHA's own announcement (mirrored identically across several MAHE-family domains) states
+      WGSHA runs part-time and full-time PhD programs spanning hospitality, culinary, dietetics
+      and applied nutrition, tourism, and management. Caveat: the specific announcement URL now
+      redirects to a generic news-listing page, so this was captured via a search-engine snippet
+      of the pre-redirect page rather than an independently re-fetched live read, and a separate
+      direct fetch of MAHE's WGSHA page showed a "Ph.D" filter tab with no program currently
+      listed under it — a mild conflict worth a human spot-check. Recorded as "yes" on the
+      strength of the multi-domain-corroborated announcement plus MAHE's general PhD
+      infrastructure (a campus-wide Manipal Entrance Test for PhD + department interview).
+
+academicQuality:
+  sixYearGraduationRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  retentionRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  facultyStudentRatio:
+    value: 9.1
+    unit: students per faculty
+    source:
+      label: "Times Higher Education — World University Rankings 2027, Manipal Academy of Higher Education profile ('Students per staff')"
+      url: https://www.timeshighereducation.com/world-university-rankings/manipal-academy-higher-education
+      publisher: Times Higher Education
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      University-wide figure (THE World University Rankings 2027 edition, rank band 551-600th
+      overall). Not broken out for WGSHA or the BHM program specifically — same university-wide-
+      proxy caveat this project already uses elsewhere in this dataset.
+  facultyDoctorateRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+
+costOfAttendance:
+  totalCost:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not found to this project's required standard. Manipal's official fee PDFs are hosted under
+      manipal.edu/content/dam/..., but the domain serves its Next.js SPA shell (navigation only,
+      no PDF content) to every URL tried — a technical/structural access barrier, not a
+      403/paywall. Third-party aggregators disagree substantially and don't resolve into one
+      number: Collegedekho ~₹2.98 lakh/year; Collegeandfees.com's 2026-27 breakdown implies
+      ~₹4.99 lakh/year; Careers360 implies ~₹2.3-4.1 lakh/year; Collegedunia gives a 2026
+      total-course figure of ₹21.1 lakh (~₹5.3 lakh/year), up from ₹16.5 lakh in 2025. No official
+      NRI/foreign-student fee figure could be confirmed either (same SPA-shell problem). Given the
+      size of this spread, picking any one aggregator's figure would misrepresent an unsettled
+      number as confirmed — left blank, same logic this dataset's Les Roches entry already uses
+      for its own conflicting-official-pages case.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not applicable. netPrice is a US/IPEDS-specific metric (see lib/cost.ts) and doesn't apply
+      to non-US institutions, consistent with this dataset's other international entries.

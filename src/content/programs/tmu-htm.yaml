@@ -1,0 +1,151 @@
+slug: tmu-htm
+name: Bachelor of Commerce (Honours) — Hospitality and Tourism Management
+institution: Toronto Metropolitan University (formerly Ryerson University) — Ted Rogers School of Hospitality and Tourism Management
+country: Canada
+region: Canada
+website: https://www.torontomu.ca/tedrogersschool/hospitality-tourism-management/
+degreeName: BComm (Hons) Hospitality and Tourism Management
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: Not yet researched for v1.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  recruiterReputationScore:
+    unit: "0-100"
+    confidence: low
+    notes: >-
+      Not found. Checked the full QS World University Rankings by Subject 2026 — Hospitality &
+      Leisure Management table (174 institutions, all 4 pages) via the xuanxiao.org mirror:
+      neither "Toronto Metropolitan University" nor "Ryerson University" appears anywhere in it.
+      Not scored rather than guessed.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: Not yet researched for v1.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: Not yet researched for v1.
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not publicly disclosed as a US-style applicant-to-admit rate — same Ontario OUAC
+      average-threshold admission system as this dataset's Guelph entry; see satActEquivalent for
+      the figure this project records instead.
+  satActEquivalent:
+    value: 70
+    unit: "%, Ontario high-school admission average (minimum eligibility threshold)"
+    source:
+      label: "Admission Requirement — Hospitality and Tourism Management"
+      url: https://www.torontomu.ca/tedrogersschool/hospitality-tourism-management/programs-and-admissions/admission-requirement/
+      publisher: Toronto Metropolitan University
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: low
+    notes: >-
+      TMU's own admission page states a minimum overall average of 70% (across 6 Grade 12 U/M
+      Ontario courses) establishes eligibility for consideration, explicitly noting the actual
+      competitive average needed can run higher depending on the applicant pool and available
+      spaces — it doesn't publish an exact single cutoff the way Guelph does. An unverified
+      third-party aggregator (citing a 2024 CUDO report) puts the actual 2026 competitive average
+      nearer 72-78% and an acceptance rate of 64-76%, but that's secondary and not used as the
+      recorded value — only TMU's own published 70% minimum is recorded here, at low confidence
+      given the gap between "minimum to be considered" and "actually admitted at."
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: Not yet researched for v1.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: Not yet researched for v1.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Management (PhD)"
+      url: https://torontomu.ca/graduate/programs/management-phd
+      publisher: Toronto Metropolitan University — Ted Rogers School of Management
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-12-09"
+    confidence: low
+    notes: >-
+      No dedicated "PhD in Hospitality/Tourism" exists. TMU offers a general PhD in Management
+      (named specializations checked include Digital Enterprise and Social Media, Real Estate
+      Studies, Retail and Consumer Services — hospitality/tourism isn't listed as one of them).
+      Separately, the school runs an "Institute for Hospitality and Tourism Research" doing
+      scholarly hospitality/tourism research, but that's a research institute, not a
+      degree-granting unit. Recorded as 1 (yes) at low confidence since doctoral supervision in
+      this specific area isn't clearly confirmed the way it is for this dataset's other
+      hasPhDProgram entries — a human should verify directly with TRSM's PhD office whether a
+      hospitality/tourism focus is actually available within the general Management PhD.
+
+academicQuality:
+  sixYearGraduationRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  retentionRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  facultyStudentRatio:
+    value: 40.4
+    unit: students per faculty
+    source:
+      label: "Times Higher Education — World University Rankings 2027, Toronto Metropolitan University profile ('Students per staff')"
+      url: https://www.timeshighereducation.com/world-university-rankings/toronto-metropolitan-university
+      publisher: Times Higher Education
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: University-wide figure; not broken out for the Ted Rogers School of Hospitality and Tourism Management specifically.
+  facultyDoctorateRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+
+costOfAttendance:
+  totalCost:
+    value: 48266
+    unit: USD/year
+    source:
+      label: "TMU Undergraduate Tuition and Fees (international, Hospitality and Tourism Management, Years 1-4), combined with IRCC study-permit cost-of-living requirement"
+      url: "https://www.torontomu.ca/current-students/tuition-fees/undergraduate/"
+      publisher: Toronto Metropolitan University; Immigration, Refugees and Citizenship Canada
+      asOfDate: "2026-11-27"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Tuition: CAD $44,531.61/year (2026-27, international, program-specific — TMU's own fee
+      table names "Hospitality and Tourism Management" directly at this rate for each of Years
+      1-4), confirmed directly against torontomu.ca (not an aggregator). Living costs: same IRCC
+      CAD $23,448/year figure used for this dataset's Guelph entry (effective for applications on
+      or after 2026-09-01). Total CAD $67,979.61/year, converted to USD at the same approximate
+      0.71 USD/CAD rate = USD $48,266/year. Confidence medium (program-specific primary tuition
+      source), but STATUS CAVEAT: this standalone HTM program stopped accepting new students
+      after the Fall 2026 cohort — it's being replaced Fall 2027 by a "Tourism, Hospitality &
+      Event Management" major under the renamed Ted Rogers School of Management. This rate may
+      not be offered to any new entrant past the Fall 2026 cohort; all figures in this file are
+      for the existing/sunsetting program, which is what currently has a stable page to source
+      from.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not applicable. netPrice is a US/IPEDS-specific metric (see lib/cost.ts) and doesn't apply
+      to non-US institutions, consistent with this dataset's other international entries.

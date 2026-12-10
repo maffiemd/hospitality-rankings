@@ -93,7 +93,7 @@ export const programSchema = z.object({
   name: z.string(),
   institution: z.string(),
   country: z.string(),
-  region: z.enum(["US", "Europe", "Asia-Pacific"]),
+  region: z.enum(["US", "Europe", "Asia-Pacific", "Canada"]),
   website: z.string().url(),
   degreeName: z.string(),
   accreditation: z.string().optional(),

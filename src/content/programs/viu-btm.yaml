@@ -1,0 +1,135 @@
+slug: viu-btm
+name: Bachelor of Tourism Management
+institution: Vancouver Island University — Tourism, Recreation and Hospitality
+country: Canada
+region: Canada
+website: https://www.viu.ca/programs/tourism-recreation-hospitality/bachelor-tourism-management
+degreeName: Bachelor of Tourism Management (BTM)
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: Not yet researched for v1.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  recruiterReputationScore:
+    unit: "0-100"
+    confidence: low
+    notes: >-
+      Not found. Checked the full QS World University Rankings by Subject 2026 — Hospitality &
+      Leisure Management table (174 institutions, all 4 pages) via the xuanxiao.org mirror —
+      Vancouver Island University doesn't appear anywhere in it.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: Not yet researched for v1.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: Not yet researched for v1.
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not applicable / not disclosed. British Columbia doesn't use Ontario's OUAC
+      average-threshold system or any province-wide published admission-average table; VIU's own
+      program page states only that "general VIU admission requirements apply" for Year-1 entry,
+      with no minimum average or acceptance-rate figure given at all (Year-3 diploma-laddering
+      entry requires a diploma, not an average). Left as not applicable rather than forcing a
+      number.
+  satActEquivalent:
+    unit: "percentile/average-equivalent"
+    confidence: low
+    notes: >-
+      Not applicable. Unlike Ontario (OUAC high-school average) or Australia (ATAR), British
+      Columbia has no province-wide standardized percentile or minimum-average admission metric
+      for this program — VIU's page gives no number at all for direct Year-1 entry, only "general
+      VIU admission requirements apply" plus standard high-school-transcript submission. No
+      comparable figure exists to record.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: Not yet researched for v1.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: Not yet researched for v1.
+  hasPhDProgram:
+    value: 0
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Graduate Programs"
+      url: https://www.viu.ca/programs/graduate-programs
+      publisher: Vancouver Island University
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      VIU's own graduate-programs listing page names only Master's-level offerings (MBA, M.Ed.
+      Educational Leadership, M.Ed. Special Education) and one Post-Degree Diploma (Fisheries and
+      Aquaculture) — no PhD/doctoral program is listed anywhere on the page, in any field, let
+      alone hospitality/tourism-adjacent. VIU is a primarily teaching-focused institution.
+      Recorded as 0 (no) at medium rather than high confidence since this was one listing page,
+      not an exhaustive site-wide search.
+
+academicQuality:
+  sixYearGraduationRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  retentionRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  facultyStudentRatio:
+    unit: students per faculty
+    confidence: low
+    notes: >-
+      Not found. VIU doesn't appear to be covered by Times Higher Education's World University
+      Rankings at all (no profile page found). Secondary aggregators give conflicting, unreliable
+      figures (16:1, 20:1, 8:1 staff-to-student, and a 1:35 figure attributed to VIU's outdated
+      former name "Malaspina University-College") — none used, per the no-fabrication rule. VIU's
+      own "key facts" page gives only raw headcounts, without a stated ratio.
+  facultyDoctorateRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+
+costOfAttendance:
+  totalCost:
+    value: 34372
+    unit: USD/year
+    source:
+      label: "Bachelor of Tourism Management — program fees (international), combined with IRCC study-permit cost-of-living requirement"
+      url: "https://www.viu.ca/programs/tourism-recreation-hospitality/bachelor-tourism-management"
+      publisher: Vancouver Island University; Immigration, Refugees and Citizenship Canada
+      asOfDate: "2026-11-27"
+    lastVerified: "2026-12-09"
+    confidence: low
+    notes: >-
+      Tuition: CAD $24,962.70/year (international, 30 credits × $832.09/credit), direct from
+      VIU's own program page, program-specific. This is tuition only — VIU's own page separately
+      estimates total cost including mandatory fees and books at CAD $30,269.55-30,669.55/year
+      (varying by program year), higher than the tuition-only figure used here; kept to
+      tuition-only for methodological consistency with how this dataset's other Canadian entries
+      are computed. Living costs: same IRCC CAD $23,448/year figure as this dataset's Guelph/TMU
+      entries. Total CAD $48,410.70/year, converted to USD at the same approximate 0.71 USD/CAD
+      rate = USD $34,372/year. Confidence low: tuition-only convention likely understates true
+      cost relative to VIU's own total-cost estimate, and the exchange rate is approximate.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not applicable. netPrice is a US/IPEDS-specific metric (see lib/cost.ts) and doesn't apply
+      to non-US institutions, consistent with this dataset's other international entries.

@@ -1,0 +1,152 @@
+slug: buas
+name: BA Hotel Management
+institution: Breda University of Applied Sciences — Academy for Hotel & Facility Management
+country: Netherlands
+region: Europe
+website: https://www.buas.nl/en/programmes/hotel-management
+degreeName: BA Hotel Management
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: Not yet researched for v1.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  recruiterReputationScore:
+    value: 45.7
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2026 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://xuanxiao.org/en/rankings/qs/subject/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data mirror, xuanxiao.org; QS's own site returns HTTP 403 to automated fetch)
+      asOfDate: "2026-03-25"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      BUas ranked #35 overall (score 53.9) in QS's 2026 Hospitality & Leisure Management subject
+      table per the mirror; Employer Reputation sub-score specifically is 45.7 (Academic
+      Reputation 61.6, Citations per Paper 66.3, same release) — not independently cross-checked
+      against QS's own site directly.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: Not yet researched for v1.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: Not yet researched for v1.
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not applicable. BUas's Hotel Management program uses capacity-limited selection (max 220
+      students per intake) via an online intake assessment and interview, not a numerus-fixus
+      national lottery or an admit-rate concept — no acceptance-rate figure is published anywhere
+      checked. Same convention this project already uses for UK/Australia/NZ programs.
+  satActEquivalent:
+    unit: "percentile, national test-taking cohort"
+    confidence: low
+    notes: >-
+      Not applicable. Dutch admission for this program does not use SAT/ACT or any standardized
+      test score — eligibility runs through secondary-diploma profile (havo/vwo with the right
+      subject profile, or mbo-4) plus the intake assessment/interview above. No standardized-test-
+      based percentile exists to record.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: Not yet researched for v1.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: Not yet researched for v1.
+  hasPhDProgram:
+    value: 0
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Dutch higher-education system structure (binary system: doctorates restricted to research universities, not universities of applied sciences/hogescholen)"
+      url: https://eurydice.eacea.ec.europa.eu/eurypedia/netherlands/third-cycle-phd-programmes
+      publisher: Eurydice (European Commission) / Government of the Netherlands
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      No BUas-specific PhD program was found. Recorded as "no" on structural grounds: the
+      Netherlands has a binary higher-education system where only research universities (WO)
+      award doctorates — BUas is a hogeschool (university of applied sciences) and structurally
+      cannot award one under current law. One caveat: an NL Times report (2026-03-30) says the
+      Dutch government is working on legislation to allow a form of doctorate at universities of
+      applied sciences, not yet confirmed in force — a reasoned absence under current rules, not
+      an explicit BUas statement.
+
+academicQuality:
+  sixYearGraduationRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  retentionRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  facultyStudentRatio:
+    value: 18.5
+    unit: students per faculty
+    source:
+      label: "BUas Jaarverslag (Annual Report) 2025 — 'Student-docent ratio' / student-lecturer ratio table"
+      url: https://www.buas.nl/over-ons/governance/jaarverslag2025
+      publisher: Breda University of Applied Sciences
+      asOfDate: "2025-12-31"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      BUas doesn't appear in Times Higher Education's standard World University Rankings "Key
+      Stats" (only its Impact Rankings 2023, band 1001+, which carries no students-per-staff
+      figure) — resolved the same way this dataset's Glion/Les Roches entries resolve it, by using
+      the institution's own published figure instead. BUas's 2025 annual report states
+      "Student-docent ratio: 18,5 (2025) / 17,2 (2024)," defined in-document as students ÷ FTE in
+      the primary-process teaching staff category — the closest analog to THE's "students per
+      staff" definition. University-wide, not program-specific.
+  facultyDoctorateRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+
+costOfAttendance:
+  totalCost:
+    value: 29429
+    unit: USD/year
+    source:
+      label: "BA Hotel Management — study-costs page, combined with IND (Dutch immigration service) 2026 required-income norm for study"
+      url: https://www.buas.nl/en/programmes/hotel-management/study-costs
+      publisher: Breda University of Applied Sciences; Immigratie- en Naturalisatiedienst (IND)
+      asOfDate: "2026-11-01"
+    lastVerified: "2026-12-09"
+    confidence: low
+    notes: >-
+      Composite, not a single published total. Tuition: €13,680/year non-EU/EEA institutional fee
+      for 2027-2028 (vs. €2,771/year EU/EEA statutory fee) per BUas's own study-costs page. Living
+      costs: IND's published 2026 "norm amount" for students at HBO/university level, €1,130.77/
+      month × 12 = €13,569.24/year (corroborated identically across several independent secondary
+      pages quoting IND's own 2026 news item; ind.nl's own page 404'd on direct fetch, so not
+      independently re-confirmed there). €13,680 + €13,569.24 = €27,249.24/year, converted to USD
+      at an approximate rate of 1.08 USD/EUR ≈ $29,429/year. The tuition (2027-2028) and living-
+      cost (2026) figures are from different academic years — treat as broadly indicative, not a
+      single clean year's sticker price. Excludes visa/residence-permit fees, health insurance, and
+      BUas's own Bachelor Scholarship (€5,000 year 1 / €2,500 subsequent years) for non-EU
+      students, which would reduce the effective price for an eligible student.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not applicable. netPrice is a US/IPEDS-specific metric (see lib/cost.ts) and doesn't apply
+      to non-US institutions, consistent with this dataset's other international entries.

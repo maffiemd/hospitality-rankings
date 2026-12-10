@@ -1,0 +1,157 @@
+slug: guelph-hftm
+name: Bachelor of Commerce — Hospitality and Tourism Management
+institution: University of Guelph — School of Hospitality, Food and Tourism Management, Gordon S. Lang School of Business and Economics
+country: Canada
+region: Canada
+website: https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/hospitality-tourism-management-htm/
+degreeName: B.Comm. Hospitality and Tourism Management
+
+outcomes:
+  startingSalary:
+    unit: USD/year
+    confidence: low
+    notes: Not yet researched for v1.
+  employmentRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  recruiterReputationScore:
+    value: 36.6
+    unit: "0-100"
+    source:
+      label: "QS World University Rankings by Subject 2026 — Hospitality & Leisure Management, Employer Reputation indicator"
+      url: https://xuanxiao.org/en/rankings/qs/subject/hospitality-leisure-management
+      publisher: QS Quacquarelli Symonds (figure relayed via a third-party QS-data mirror, xuanxiao.org; QS's own site returns HTTP 403 to automated fetch)
+      asOfDate: "2026-03-25"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      QS's Employer Reputation sub-score (not overall rank) for the 2026 Hospitality & Leisure
+      Management subject table, where Guelph sits in the 51-100 band (no precise rank published
+      at that band; other sub-scores on the same row: Academic Reputation 50.0, Citations per
+      Paper 59.2). Read via the xuanxiao.org mirror across all 4 paginated pages of the
+      174-institution table to confirm no higher/duplicate entry exists.
+  internshipPlacementRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  requiredInternshipHours:
+    unit: hours
+    confidence: low
+    notes: Not yet researched for v1.
+  industryLeadershipCount:
+    unit: "named C-suite/EVP executives, 45-company sample"
+    confidence: low
+    notes: Not yet researched for v1.
+
+admissions:
+  acceptanceRate:
+    unit: "%"
+    confidence: low
+    notes: >-
+      Not publicly disclosed as a US-style applicant-to-admit rate. Ontario undergraduate
+      admission (OUAC) operates on a minimum/competitive high-school-average threshold rather
+      than an acceptance rate — see satActEquivalent below for the Canada-equivalent figure this
+      project records instead.
+  satActEquivalent:
+    value: 80
+    unit: "%, Ontario high-school admission average (estimated cutoff midpoint, non-co-op stream)"
+    source:
+      label: "HFTM Admission Requirements"
+      url: https://www.uoguelph.ca/hftm/node/7169
+      publisher: University of Guelph — School of Hospitality, Food and Tourism Management
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: low
+    notes: >-
+      Guelph's own HFTM admission page gives an "Estimated Cutoff Range" of 78-82% (top-six-course
+      Ontario high-school average, non-co-op stream) rather than a single figure; recorded here as
+      the 80% midpoint. The page gives no entry year and explicitly describes this as a reference
+      based on prior years' averages, not a guarantee — co-op applicants' averages typically run
+      higher. This is Ontario's OUAC-average admission mechanism, analogous in spirit to how this
+      project records UK A-Level/UCAS Tariff and Australian ATAR under this same field; it is not
+      an SAT/ACT score and Canada does not use those tests for admission.
+
+academicResearch:
+  facultyPubCitationIndex:
+    unit: "total career citations, current named faculty (OpenAlex)"
+    confidence: low
+    notes: Not yet researched for v1.
+  researchFundingUSD:
+    unit: USD/year
+    confidence: low
+    notes: Not yet researched for v1.
+  hasPhDProgram:
+    value: 1
+    unit: boolean (1=yes, 0=no)
+    source:
+      label: "Tourism and Hospitality — Graduate Programs (MSc)"
+      url: https://calendar.uoguelph.ca/graduate-calendar/graduate-programs/tourism-hospitality/
+      publisher: University of Guelph
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Guelph doesn't offer a standalone "PhD in Hospitality/Tourism" title. Doctoral-level
+      research in this field runs through the general PhD in Management (Services Management
+      field); the school's own graduate calendar page describes the HFTM MSc's thesis option as
+      able to "serve as a foundation for the pursuit of a PhD," and several HFTM graduate courses
+      are explicitly restricted to "Management PhD students." Recorded as 1 (yes) at medium
+      confidence, same convention as this dataset's JCU entry.
+
+academicQuality:
+  sixYearGraduationRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  retentionRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+  facultyStudentRatio:
+    value: 29.3
+    unit: students per faculty
+    source:
+      label: "Times Higher Education — World University Rankings 2027, University of Guelph profile ('Students per staff')"
+      url: https://www.timeshighereducation.com/world-university-rankings/university-guelph
+      publisher: Times Higher Education
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: University-wide figure; not broken out for HFTM specifically.
+  facultyDoctorateRate:
+    unit: "%"
+    confidence: low
+    notes: Not yet researched for v1.
+
+costOfAttendance:
+  totalCost:
+    value: 43008
+    unit: USD/year
+    source:
+      label: "Guelph Undergraduate Tuition and Fees, Fall 2025/Winter 2026 (international, Arts & Sciences – Main Campus rate), combined with IRCC study-permit cost-of-living requirement"
+      url: "https://www.uoguelph.ca/registrar/finances-fees/tuition-fees/guelph-undergrad/F25-W26-S26"
+      publisher: University of Guelph Registrar; Immigration, Refugees and Citizenship Canada
+      asOfDate: "2026-11-27"
+    lastVerified: "2026-12-09"
+    confidence: low
+    notes: >-
+      Tuition: CAD $37,127/year (2025-26 international rate) — HFTM isn't listed as a separate
+      fee line on Guelph's own fee table; per that table's own instruction, any Guelph-campus
+      program not listed separately (which includes HTM/B.Comm.) falls under the "Arts &
+      Sciences – Main Campus" international rate, so this is a reasonable but not program-specific
+      primary figure. Excludes compulsory ancillary fees, UHIP health insurance, and books. Living
+      costs: IRCC's current study-permit proof-of-financial-support minimum for a single applicant
+      outside Quebec, CAD $23,448/year (effective for applications on/after 2026-09-01, confirmed
+      directly from canada.ca's own "Proof of financial support" page, superseding the prior CAD
+      $22,895 figure that applied Jan 2025-Aug 2026). Total CAD $60,575/year, converted to USD at
+      an approximate rate of 0.71 USD/CAD (within the ~0.70-0.72 range seen across sources in late
+      Nov/Dec 2026) = USD $43,008/year. Confidence kept low: tuition figure is a campus-wide proxy
+      not confirmed HTM-specific, and the exchange rate is an approximation across a ~2-cent
+      spread.
+  netPrice:
+    unit: USD/year
+    confidence: low
+    notes: >-
+      Not applicable. netPrice is a US/IPEDS-specific metric (see lib/cost.ts) and doesn't apply
+      to non-US institutions, consistent with this dataset's other international entries.
