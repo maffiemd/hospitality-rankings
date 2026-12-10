@@ -170,7 +170,7 @@ describe("scorePrograms", () => {
     const sparseEntry = rankings.find((r) => r.program.slug === "sparse")!;
     const wellDocumentedEntry = rankings.find((r) => r.program.slug === "well-documented")!;
 
-    expect(sparseEntry.compositeScore).toBe(100); // still computed/shown...
+    expect(sparseEntry.compositeScore).toBeCloseTo(100, 5); // still computed/shown...
     expect(sparseEntry.rank).toBeNull(); // ...but not eligible for a numeric rank
     expect(wellDocumentedEntry.rank).toBe(1);
   });
