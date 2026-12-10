@@ -8,13 +8,44 @@ degreeName: Bachelor of Hotel Management (BHM)
 
 outcomes:
   startingSalary:
+    value: 4202
     unit: USD/year
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "WGSHA (Hotel Management, Manipal) AICTE Mandatory Disclosure, 14 May 2024 — Programme/Fee/Placement Details table, BHM row"
+      url: https://cia.manipal.edu/content/dam/manipal/mu/wgsha/Documents/2024-aicte-mandatory-disclosure/WGSHA%20AICTE%20Mandatory%20disclosure%2014th%20may_All%20faculty.pdf
+      publisher: "Welcomgroup Graduate School of Hotel Administration (WGSHA), Manipal Academy of Higher Education — AICTE mandatory disclosure"
+      asOfDate: "2024-05-14"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      The AICTE mandatory disclosure's BHM placement table gives "Avg Salary: 3.6 Lakhs/annum" for
+      the 2022-23 batch (the most recent year with complete data at filing time; 2023-24 was marked
+      "Course Completion in June 2024" with no salary yet). Converted ₹3,60,000 to USD at an
+      approximate rate of 85.7 INR/USD (Wise.com, accessed 2026-12-09) ≈ $4,202/year. Cross-checked
+      against two other official pages: manipal.edu/wgsha-manipal states "Average CTC for BHM: 3.6
+      LPA" (undated, matches exactly), while the BHM-specific program page
+      (manipal.edu/academics/programs/bachelor-of-hotel-management-bhm-wgsha-manipal) states
+      "Average CTC ₹3.45 LPA" (close but not identical, also undated) — used the AICTE/2022-23
+      figure as primary since it's the only one with an explicit batch year. "CTC" (cost-to-company)
+      in Indian hiring convention can include non-cash components, not pure cash salary.
   employmentRate:
+    value: 79.1
     unit: "%"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "WGSHA (Hotel Management, Manipal) AICTE Mandatory Disclosure, 14 May 2024 — Section 16, 'Enrolment and placement details of students in the last 3 years', BHM row"
+      url: https://cia.manipal.edu/content/dam/manipal/mu/wgsha/Documents/2024-aicte-mandatory-disclosure/WGSHA%20AICTE%20Mandatory%20disclosure%2014th%20may_All%20faculty.pdf
+      publisher: "Welcomgroup Graduate School of Hotel Administration (WGSHA), Manipal Academy of Higher Education — AICTE mandatory disclosure"
+      asOfDate: "2024-05-14"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Computed directly from the disclosure's own enrolment/placement table: BHM 2022-23 — "Number
+      of Students Enrolled: 139," "Number of Placed Students: 110" → 110/139 = 79.1%. The prior
+      year (2021-22) was lower and more volatile: 81/163 = 49.7%. The 2023-24 cohort's placement
+      count isn't in the disclosure yet ("Course Completion in June 2024"). Program-specific (BHM
+      only, not MHM or university-wide), but note the underlying "placed" count's exact definition
+      (e.g. whether it requires an accepted offer vs. just an interview) isn't defined in the
+      document itself.
   recruiterReputationScore:
     unit: "0-100"
     confidence: low
@@ -28,13 +59,40 @@ outcomes:
     confidence: low
     notes: Not yet researched for v1.
   requiredInternshipHours:
+    value: 960
     unit: hours
+    source:
+      label: "WGSHA BHM program page ('24 weeks of immersive industry experience' / 'a 24-weeks internship'), combined with the Jaipur-campus MAHE Bachelor of Hotel Management Course Structure 2024-28 (contact-hours figure for the equivalent semester)"
+      url: https://www.manipal.edu/academics/programs/bachelor-of-hotel-management-bhm-wgsha-manipal
+      publisher: Manipal Academy of Higher Education — WGSHA
+      asOfDate: "2026-01-01"
+    lastVerified: "2026-12-09"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Composite, not a single published hours figure — flagged low confidence accordingly. The
+      official WGSHA (Manipal campus) BHM program page states the internship is "24 weeks" (no
+      weekly-hours figure given). No Manipal-campus-specific document stating a weekly-hours load
+      for that placement could be found. As a structural analog only, the Jaipur-campus BHM Course
+      Structure 2024-28 PDF (jaipur.manipal.edu/fomca/img/programs/hotel-management/BHM
+      Curriculum-2024.pdf — a different MAHE-group campus/school, not confirmed identical to the
+      Manipal WGSHA curriculum) lists the equivalent fifth-semester "Hospitality Industry Exposure
+      Training" block at "Total Contact Hours (L+T+P): 40" per week. 24 weeks × 40 hours/week =
+      960 hours. This multiplies a Manipal-specific duration by a sibling-campus weekly-hours
+      figure — a disclosed estimate, not an officially stated WGSHA-Manipal hours total.
   industryLeadershipCount:
     unit: "named C-suite/EVP executives, 45-company sample"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found as a currently-sitting C-suite/EVP hit. Checked WGSHA's own alumni/news pages
+      (Chronicle newsletters, "Alumni Inspirations" webinar announcements) and ran several web
+      searches pairing "WGSHA"/"Manipal" alumnus with "CEO," "president," "vice president," "chief
+      operating officer," and named major hospitality groups (Taj/IHCL, ITC, Oberoi, Marriott,
+      Hyatt, Accor). Found WGSHA alumni at General Manager level (e.g. Anoop Pandey, GM of The
+      Westin Sohna Resort & Spa) and one 2018-dated mention of "General Manager & Vice President,
+      Oberoi Hotels & Resorts" (Visheshwar Raj Singh) that could not be confirmed as still current
+      in 2026. No named, currently-sitting C-suite/EVP executive at a major company with a public
+      bio crediting this specific WGSHA degree was confirmed — a genuine "no confirmed hit," not an
+      exhaustive census or a confirmed zero.
 
 admissions:
   acceptanceRate:
@@ -55,13 +113,50 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
+    value: 3757
     unit: "total career citations, current named faculty (OpenAlex)"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "WGSHA (Hotel Management) AICTE Mandatory Disclosure, 14 May 2024 — Section 7 Faculty roster (for the named-faculty list), cross-referenced against the OpenAlex Authors API"
+      url: https://cia.manipal.edu/content/dam/manipal/mu/wgsha/Documents/2024-aicte-mandatory-disclosure/WGSHA%20AICTE%20Mandatory%20disclosure%2014th%20may_All%20faculty.pdf
+      publisher: "Welcomgroup Graduate School of Hotel Administration (WGSHA), Manipal Academy of Higher Education — AICTE mandatory disclosure; OpenAlex"
+      asOfDate: "2024-05-14"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Roster = all 14 faculty whose title is "Dr." (or "Dr.(Dt)") in the AICTE disclosure's 69-row
+      Hotel Management faculty list (spanning the BHM/MHM/DAN/BACA programs under the same
+      department — a department-wide roster, not BHM-only, same caveat as this file's
+      facultyStudentRatio). Each of the 14 names was queried once against
+      api.openalex.org/authors?search=. 8 produced a confident institution(Manipal Academy of
+      Higher Education)-and-topic-matched profile, summed here: Rajasekharan Pillai K (887 cites),
+      Vidya Patwardhan (1,178), Partho Pratim Seal (497), Shreelatha Rao (262), P Senthil Kumaran
+      (908, found under the name-variant "Senthilkumaran Piramanayagam" — confirmed as the same
+      person via this AICTE document's own publication list, which cites both "Kumaran
+      Piramanayagam, S." and "Senthil Kumaran, P." for identical papers), Rajashree S Kini (16),
+      Preeti Agrawat (8), Anusha Priyadarsini (1, matched via the Manipal-affiliated "Anusha
+      Priyadarsini Kumaresan" profile). Excluded as ambiguous/not found per this task's rule: Parul
+      Gupta and Dilip Kumar (too many same-name candidates, no confident institution match in the
+      top results), P Rajshekhar and Bhasker Prabhu Narayan Matti (no confident Manipal-affiliated
+      hospitality match found), Reena Verma (a Manipal-affiliated profile exists but its topics —
+      cancer-care economics/healthcare policy — don't match her known role as a Dietetics faculty
+      member, so excluded as likely a different person). Two WGSHA-associated names queried before
+      this roster was found (Satish Jayaram, Satish Rao A B) were both ambiguous on OpenAlex and
+      also don't appear in this 2024 roster (plausibly a leadership change and a June-2024 hire,
+      respectively, per other pages found) — excluded on both grounds.
   researchFundingUSD:
     unit: USD/year
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found as a program-specific figure. Checked WGSHA's own news/announcement pages (a 2018
+      grant-application workshop, general FDP items) and the broader MAHE research-funding
+      ecosystem: the Manipal Research Board's own internal seed-grant call (up to ₹10 lakh,
+      university-wide, not WGSHA-specific) and a ₹10-crore DST PURSE grant that went to the Manipal
+      University Jaipur campus, not WGSHA. The AICTE mandatory disclosure (Section 17, "List of
+      Research Projects/Consultancy Works") does list several small named projects for Hotel
+      Management faculty — e.g. "World Skill Training" (₹20,00,000, funded by THSC) and a few
+      ₹1-3 lakh skill-competition/consultancy projects — but these are one-off project grants tied
+      to named individuals, not a stated "USD/year" departmental research-funding figure, so
+      recorded as a negative rather than forced into this field's shape.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)
@@ -87,11 +182,23 @@ academicQuality:
   sixYearGraduationRate:
     unit: "%"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found. MAHE's NIRF (National Institutional Ranking Framework, India's government ranking
+      exercise) submission reports a "Graduation Outcome" parameter, but only as institution-wide
+      aggregates spanning wildly different program types and durations (3-year, 4-year and 5-year
+      UG, plus PG, medical, etc., across the whole university) with no WGSHA/Hotel Management
+      breakout — computing a single percentage from it would misrepresent an institution-wide,
+      cross-discipline composite as a BHM-specific figure, so left blank rather than forced. No
+      India-specific public disclosure equivalent to the Dutch "Studie in Cijfers" rendement data
+      used for BUas was found for this program.
   retentionRate:
     unit: "%"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found. Same NIRF-data limitation as academicQuality.sixYearGraduationRate above — no
+      WGSHA/BHM-specific first-to-second-year retention figure is broken out from MAHE's
+      institution-wide submission, and no other public source (official or third-party) was found
+      disclosing this specifically for the BHM program.
   facultyStudentRatio:
     value: 9.1
     unit: students per faculty
@@ -107,26 +214,56 @@ academicQuality:
       overall). Not broken out for WGSHA or the BHM program specifically — same university-wide-
       proxy caveat this project already uses elsewhere in this dataset.
   facultyDoctorateRate:
+    value: 20.3
     unit: "%"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "WGSHA (Hotel Management) AICTE Mandatory Disclosure, 14 May 2024 — Section 7, Faculty roster"
+      url: https://cia.manipal.edu/content/dam/manipal/mu/wgsha/Documents/2024-aicte-mandatory-disclosure/WGSHA%20AICTE%20Mandatory%20disclosure%2014th%20may_All%20faculty.pdf
+      publisher: "Welcomgroup Graduate School of Hotel Administration (WGSHA), Manipal Academy of Higher Education — AICTE mandatory disclosure"
+      asOfDate: "2024-05-14"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Of the 69 named faculty rows listed for the Hotel Management department (spanning BHM/MHM/
+      DAN/BACA — a department-wide roster, not BHM-only, same caveat as facultyStudentRatio and
+      facultyPubCitationIndex above), 14 carry the title "Dr." (one as "Dr.(Dt)," a dietician) =
+      14/69 = 20.3%. This is a title-based count straight from the official roster's own "Title"
+      column, not an inferred figure. One caveat on currency: this disclosure's named Principal
+      ("Dr.Chef.K.Thirugnanasambantham") differs from the Principal named on WGSHA's current
+      website (Professor Satish Jayaram), suggesting some leadership turnover since this document
+      was filed — the roster may not be 100% current as of 2026. A separate, smaller convenience
+      sample built earlier from individually-findable faculty bio pages (skewed toward PhD holders,
+      since those are the ones with public profile pages) would have suggested a much higher rate —
+      this AICTE-roster-based figure, counting every listed name rather than only the easily
+      searchable ones, is preferred as the less biased estimate.
 
 costOfAttendance:
   totalCost:
+    value: 4383
     unit: USD/year
-    confidence: low
+    source:
+      label: "WGSHA (Hotel Management) AICTE Mandatory Disclosure, 14 May 2024 — Programme/Fee/Placement Details table, BHM row"
+      url: https://cia.manipal.edu/content/dam/manipal/mu/wgsha/Documents/2024-aicte-mandatory-disclosure/WGSHA%20AICTE%20Mandatory%20disclosure%2014th%20may_All%20faculty.pdf
+      publisher: "Welcomgroup Graduate School of Hotel Administration (WGSHA), Manipal Academy of Higher Education — AICTE mandatory disclosure"
+      asOfDate: "2024-05-14"
+    lastVerified: "2026-12-09"
+    confidence: medium
     notes: >-
-      Not found to this project's required standard. Manipal's official fee PDFs are hosted under
-      manipal.edu/content/dam/..., but the domain serves its Next.js SPA shell (navigation only,
-      no PDF content) to every URL tried — a technical/structural access barrier, not a
-      403/paywall. Third-party aggregators disagree substantially and don't resolve into one
-      number: Collegedekho ~₹2.98 lakh/year; Collegeandfees.com's 2026-27 breakdown implies
-      ~₹4.99 lakh/year; Careers360 implies ~₹2.3-4.1 lakh/year; Collegedunia gives a 2026
-      total-course figure of ₹21.1 lakh (~₹5.3 lakh/year), up from ₹16.5 lakh in 2025. No official
-      NRI/foreign-student fee figure could be confirmed either (same SPA-shell problem). Given the
-      size of this spread, picking any one aggregator's figure would misrepresent an unsettled
-      number as confirmed — left blank, same logic this dataset's Les Roches entry already uses
-      for its own conflicting-official-pages case.
+      Retried per instructions: (1) web.archive.org has no archived snapshot of the current
+      manipal.edu fee PDFs (checked via the Wayback Machine's availability API — none found); (2) a
+      WGSHA-specific fee circular wasn't located separately from the general MAHE fee schedule;
+      (3) the domestic-vs-NRI split did resolve the previous spread for the domestic case: this
+      official AICTE mandatory disclosure (a regulatory filing, not a third-party aggregator) gives
+      a single, unambiguous "Fee: 15,02,000" for BHM — read as a total 4-year figure (it closely
+      matches a previously-found 2022 official PDF's "total of 14,98,000" for the same program,
+      confirming the "total," not "per-year," reading). ₹15,02,000 / 4 years = ₹3,75,500/year,
+      converted to USD at an approximate rate of 85.7 INR/USD (Wise.com, accessed 2026-12-09) ≈
+      $4,383/year. This appears to be tuition/institutional fees only (per the AICTE disclosure
+      format), not room & board — likely an undercount of true total cost of attendance, flagged
+      the same way this project already flags composite/incomplete cost figures elsewhere (e.g.
+      BUas's own totalCost note). The NRI/international-student fee remains unconfirmed: the
+      official manipal.edu NRI fee PDF still serves the same Next.js SPA shell as the general fee
+      PDF, with no archived snapshot available either.
   netPrice:
     unit: USD/year
     confidence: low

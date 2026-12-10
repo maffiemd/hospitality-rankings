@@ -8,13 +8,41 @@ degreeName: Bachelor of Tourism Management (BTM)
 
 outcomes:
   startingSalary:
+    value: 34035
     unit: USD/year
+    source:
+      label: "B.C. Baccalaureate Outcomes — 2023 Survey of 2021 Baccalaureate Graduates, CIP 52.0903 (Tourism and travel services management), Vancouver Island University"
+      url: "https://outcomes.bcstats.gov.bc.ca/app/uploads/sites/873/pdfs/1715126075/2023_CIP6_VIU_52.0903.pdf"
+      publisher: "BC Student Outcomes (BC Ministry of Post-Secondary Education and Future Skills / BC Stats)"
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-12-09"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Genuinely program-specific (CIP 52.0903 matches this program) and institution-specific —
+      the strongest sourcing tier this project looks for. Median annual income (full-time) = CAD
+      $47,936 (average CAD $57,337), converted to USD at the same approximate 0.71 USD/CAD rate
+      used elsewhere in this dataset. Confidence kept low despite the direct match because the
+      underlying sample is tiny: the survey cohort was only 24 graduates, 12 responded overall, and
+      only 8 of those provided usable income data — well below what would normally support a
+      reliable program-level average.
   employmentRate:
+    value: 92
     unit: "%"
+    source:
+      label: "B.C. Baccalaureate Outcomes — 2023 Survey of 2021 Baccalaureate Graduates, CIP 52.0903 (Tourism and travel services management), Vancouver Island University"
+      url: "https://outcomes.bcstats.gov.bc.ca/app/uploads/sites/873/pdfs/1715126075/2023_CIP6_VIU_52.0903.pdf"
+      publisher: "BC Student Outcomes (BC Ministry of Post-Secondary Education and Future Skills / BC Stats)"
+      asOfDate: "2023-01-01"
+    lastVerified: "2026-12-09"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Same program-specific survey as startingSalary above. "Employment Rate" (total employed ÷
+      total respondents) = 92% (11 of 12 respondents), unemployment rate 0.0%. VIU's own marketing
+      pages separately cite "87% of Tourism grads are employed full time" (citing this same 2023
+      survey) and a broader, non-program-specific "93% working full-time" figure from a newer
+      2023-2025 survey rollup — both in a similar range but not identical to the 92% recorded here,
+      most likely because "employed" and "employed full-time" are different measures in the
+      underlying data. Confidence kept low given the n=12 base.
   recruiterReputationScore:
     unit: "0-100"
     confidence: low
@@ -29,7 +57,14 @@ outcomes:
   requiredInternshipHours:
     unit: hours
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      A mandatory work placement is confirmed but no specific hours figure could be found. VIU's
+      own program page states "Students in the third year of the degree will participate in either
+      a Co-operative Education work term or an Internship" and that students "must perform
+      satisfactorily in work placement activities in order to graduate" (minimum 2.33 GPA to
+      qualify) — but neither that page nor the linked co-op-services pages (several returned HTTP
+      404) states a specific hours-per-term or total-hours requirement the way Guelph's calendar
+      does. Left unresearched as a number rather than guessed.
   industryLeadershipCount:
     unit: "named C-suite/EVP executives, 45-company sample"
     confidence: low
@@ -58,13 +93,40 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
+    value: 541
     unit: "total career citations, current named faculty (OpenAlex)"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "OpenAlex Authors API, queried against VIU's Recreation, Tourism and Hospitality faculty roster"
+      url: https://api.openalex.org/authors
+      publisher: "OpenAlex; faculty roster cross-referenced from VIU's own faculty directory (management.viu.ca/meet-faculty)"
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Roster (10 names, all titled "Professor, Recreation, Tourism and Hospitality" on VIU's own
+      faculty directory) from management.viu.ca/meet-faculty (paged through its full listing):
+      Jenn Houtby-Ferguson, Amanda Johnson, Sharon Karsten, Jonelle Knowles, Janet McKeown, Farhad
+      Moghimehfar, Jaylene Murray, Jean-Guy Robichaud, Joanne Schroeder, Ashraf Hassib. Each name
+      was queried once against OpenAlex. Confirmed matches: Sharon Karsten 20; Farhad Moghimehfar
+      521; Jonelle Knowles 0 (1 indexed work, 0 citations). Sum = 541. Jean-Guy Robichaud returned
+      two separate OpenAlex profiles ("J.G. Robichaud," 5 citations, 2 works; "Jean-Guy Robichaud,"
+      0 citations, 1 work) that couldn't be confirmed as the same or different real people —
+      excluded as ambiguous per this project's instructions. Houtby-Ferguson, Johnson, McKeown,
+      Murray, Schroeder, and Hassib returned zero OpenAlex results on the queries run (several
+      included disambiguating keywords that may have suppressed a real match); not retried per the
+      one-query-per-name rule. This total should be read as a floor (3 of 10 roster members
+      resolved), not a complete citation count for the department.
   researchFundingUSD:
     unit: USD/year
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      No program/department-specific aggregate figure found. VIU's research office reports an
+      institution-wide research-revenue figure (~CAD $7M/year) with no department breakout, and
+      the only department-linked figure found was a single named faculty member's individual
+      SSHRC Insight Development Grant (Suzanne de la Barre, CAD $65,000) — a one-off award to one
+      professor, not a departmental annual total, so it wasn't used as a stand-in for one. Per
+      this project's convention, neither the university-wide total nor the single-grant figure was
+      recorded as the value.
   hasPhDProgram:
     value: 0
     unit: boolean (1=yes, 0=no)
@@ -85,13 +147,33 @@ academicResearch:
 
 academicQuality:
   sixYearGraduationRate:
+    value: 51
     unit: "%"
+    source:
+      label: "VIU Strategic Plan Dashboard — Measuring Progress (bachelor's degree six-year graduation rate)"
+      url: https://gov.viu.ca/strategic-planning/measuring-progress
+      publisher: Vancouver Island University
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-09"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      University-wide (not program-specific), from VIU's own strategic-plan dashboard: "Percentage
+      of bachelor's degree students who have graduated after six years," most recent reported value
+      51% (2023-24). VIU does not appear to publish a program-level breakdown of this figure.
   retentionRate:
+    value: 79
     unit: "%"
+    source:
+      label: "VIU Strategic Plan Dashboard — Measuring Progress (fall-to-fall bachelor's retention rate)"
+      url: https://gov.viu.ca/strategic-planning/measuring-progress
+      publisher: Vancouver Island University
+      asOfDate: "2024-01-01"
+    lastVerified: "2026-12-09"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      University-wide (not program-specific), from the same VIU dashboard: "Percentage of fall
+      entry bachelor's degree students returning for a second fall," most recent reported value 79%
+      for the 2023-24 entry cohort.
   facultyStudentRatio:
     unit: students per faculty
     confidence: low
@@ -102,9 +184,25 @@ academicQuality:
       former name "Malaspina University-College") — none used, per the no-fabrication rule. VIU's
       own "key facts" page gives only raw headcounts, without a stated ratio.
   facultyDoctorateRate:
+    value: 50
     unit: "%"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "Individual VIU faculty profile pages (Credentials field), cross-referenced against the department's faculty directory"
+      url: https://management.viu.ca/meet-faculty
+      publisher: Vancouver Island University
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Of the same 10-person roster used for facultyPubCitationIndex, 5 hold a confirmed doctorate
+      per each person's own VIU profile "Credentials" field: Amanda Johnson (PhD, University of
+      Waterloo), Janet McKeown (PhD), Farhad Moghimehfar (PhD, titled "Dr." on VIU's own pages),
+      Jaylene Murray (PhD), and Jean-Guy Robichaud (titled "Dr." on VIU's own pages). Not holding a
+      doctorate: Jenn Houtby-Ferguson (MA; a Royal Roads University bio lists her as a current
+      Doctor of Social Sciences student, not yet completed), Jonelle Knowles (MBA), Joanne
+      Schroeder (MA), and Ashraf Hassib (B.Sc./M.Sc., no doctorate found). Sharon Karsten's
+      credential wasn't stated in any source found and was conservatively not counted toward the
+      doctorate side. 5/10 = 50%.
 
 costOfAttendance:
   totalCost:

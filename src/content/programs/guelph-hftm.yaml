@@ -10,11 +10,36 @@ outcomes:
   startingSalary:
     unit: USD/year
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found at HFTM/HTM-specific granularity. Guelph's own Institutional Research and
+      Planning office runs the Ontario University Graduate Survey (OUGS), and its published Key
+      Performance Indicators page breaks results out by broad program-area category, not by
+      individual major — HTM falls inside "Business & Commerce," which covers the whole B.Comm.
+      portfolio, and that category table (see employmentRate) does not include a salary column.
+      A Gordon S. Lang School "Employment Report" exists for Lang B.Comm. graduates generally
+      (issuu.com/uofg_business) but is a marketing flipbook with no quantified salary/major
+      breakdown visible via automated fetch. Province-wide OUGS salary figures exist for the
+      "Business & Commerce" category as a whole (e.g. ~CAD $50,666-61,269 for the 2018 graduating
+      class, Ontario system-wide) but those are Ontario-system averages across every university's
+      B.Comm. programs, not Guelph- or HTM-specific, so per this project's convention they were
+      not used.
   employmentRate:
+    value: 94.9
     unit: "%"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "2020-2021 Key Performance Indicators — Ontario University Graduate Survey, Business & Commerce program-area category"
+      url: https://irp.uoguelph.ca/2020-2021-key-performance-indicators
+      publisher: University of Guelph, Institutional Research and Planning
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Guelph's own IRP office publishes Ontario University Graduate Survey results by broad
+      program-area category rather than by individual major; Hospitality and Tourism Management
+      (a B.Comm. major) falls under "Business & Commerce," not a standalone HTM row — so this is
+      a category-level proxy, not HTM-specific. 6-month employment rate for the 2017 graduating
+      class (surveyed 2020): 94.9%; 2-year employment rate for the same cohort: 92.1% (recorded
+      here for reference, not as the chosen value). Recorded value is the 6-month figure.
   recruiterReputationScore:
     value: 36.6
     unit: "0-100"
@@ -36,9 +61,24 @@ outcomes:
     confidence: low
     notes: Not yet researched for v1.
   requiredInternshipHours:
+    value: 1200
     unit: hours
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "Hospitality and Tourism Management (HTM) — Undergraduate Calendar"
+      url: https://calendar.uoguelph.ca/undergraduate-calendar/programs-majors-minors/hospitality-tourism-management-htm/
+      publisher: University of Guelph, Office of the Registrar
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: high
+    notes: >-
+      Guelph's own undergraduate calendar states plainly: "1200 hours of verified work experience
+      in the hospitality and tourism industry is required" to graduate, for the non-co-op stream.
+      The co-op stream (a 5-year program with three work terms, COOP*1000/2000/3000) satisfies the
+      same underlying experiential requirement through structured placements rather than a
+      separately stated hour total. Students must also log 700 of the 1200 hours before enrolling
+      in the capstone course HTM*4080 (Experiential Learning and Leadership in the Service
+      Industry); transfer students' requirement is pro-rated by transfer credits received toward
+      the major.
   industryLeadershipCount:
     unit: "named C-suite/EVP executives, 45-company sample"
     confidence: low
@@ -74,13 +114,39 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
+    value: 8024
     unit: "total career citations, current named faculty (OpenAlex)"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "OpenAlex Authors API, queried against HFTM's named faculty roster"
+      url: https://api.openalex.org/authors
+      publisher: "OpenAlex; faculty roster cross-referenced from https://experts.uoguelph.ca/departments/School%20of%20Hospitality,%20Food%20and%20Tourism%20Management"
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Roster (9 names) taken from the University of Guelph's own "experts" department directory
+      for HFTM: Riley Bennett, Hwan-Suk Chris Choi, Lianne Foti, WooMi Jo, Bruce McAdams, Sadaf
+      Mollaei, William Murray, Kelsey Taylor, Erna van Duren. Each name was queried once against
+      OpenAlex per this project's methodology. Confirmed Guelph-affiliated matches and their
+      career citation counts: Choi 5,831; WooMi Jo 644 (disambiguated by Guelph institutional
+      affiliation from three other OpenAlex profiles sharing the name, including a different
+      "WooMi Jo Phillips" at Kansas State/North Dakota State); Foti 651; McAdams 393; Mollaei 94;
+      van Duren 411 (now Professor Emerita/retired, still listed on the current department
+      directory). Sum = 8,024. Bennett and William Murray returned zero OpenAlex results; Kelsey
+      Taylor returned 21 results for a common name with no way to isolate the correct profile with
+      confidence, so she was excluded as ambiguous per this project's instructions rather than
+      guessed at. This total should be read as a floor (6 of 9 roster members resolved), not a
+      complete career-citation count for the school.
   researchFundingUSD:
     unit: USD/year
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      No program/department-specific figure found. News coverage of Guelph research funding
+      (SSHRC Partnership Engage Grants, Tri-Agency awards, etc.) is reported at the university-wide
+      or college-wide (CSAHS, Gordon S. Lang School) level only — e.g. "more than 30 University of
+      Guelph researchers" receiving "nearly $3 million from SSHRC" in the 2025-2026 cycle — with no
+      breakout naming HFTM's own share. Per this project's convention, a university/college-wide
+      total was not used as a proxy for a program-specific figure.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)
@@ -101,13 +167,40 @@ academicResearch:
 
 academicQuality:
   sixYearGraduationRate:
+    value: 83.8
     unit: "%"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "2020-2021 Key Performance Indicators — Business & Commerce program-area category"
+      url: https://irp.uoguelph.ca/2020-2021-key-performance-indicators
+      publisher: University of Guelph, Institutional Research and Planning
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Same "Business & Commerce" category caveat as employmentRate above — not HTM-specific, but
+      it is Guelph's own IRP figure rather than a third-party proxy. Cohort: first-time, full-time
+      first-year students from the Fall 2011 entering cohort, tracked against degrees awarded
+      2012-2018 (a 7-year completion window, close to but not identical to the IPEDS "150% of
+      normal time"/6-year definition this field otherwise tracks). Rates shown understate true
+      completion because students who transfer out and graduate elsewhere are counted as
+      non-graduates.
   retentionRate:
+    value: 92.3
     unit: "%"
+    source:
+      label: "Common University Data Ontario (CUDO) 2016 — Other Useful Information, K3. Retention Rates, 2015"
+      url: https://irp.uoguelph.ca/data-statistics/cudo/2016/other-useful-information-cudo-2016
+      publisher: University of Guelph, Institutional Research and Planning
+      asOfDate: "2016-01-01"
+    lastVerified: "2026-12-09"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      University-wide Year-1-to-Year-2 retention rate for the 2015 entering cohort, not
+      HTM-specific — no program-level retention breakout was found on Guelph's IRP site. Confidence
+      kept low both for the university-wide scope and because this is the most recent figure found
+      with a confirmed primary source (2015 cohort); more recent CUDO years were referenced in
+      secondary/aggregator sources (e.g. Maclean's) but the Maclean's rankings page itself returned
+      an HTTP 403 to automated fetch and was not used.
   facultyStudentRatio:
     value: 29.3
     unit: students per faculty
@@ -120,9 +213,25 @@ academicQuality:
     confidence: medium
     notes: University-wide figure; not broken out for HFTM specifically.
   facultyDoctorateRate:
+    value: 77.8
     unit: "%"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "Individual faculty bio/credential pages, cross-referenced against the HFTM faculty roster (experts.uoguelph.ca)"
+      url: "https://experts.uoguelph.ca/departments/School%20of%20Hospitality,%20Food%20and%20Tourism%20Management"
+      publisher: University of Guelph
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Of the same 9-person roster used for facultyPubCitationIndex, 7 hold a doctorate: Hwan-Suk
+      Chris Choi (PhD, Texas A&M), Lianne Foti (DBA, University of Bradford), WooMi Jo (PhD, Kansas
+      State), Sadaf Mollaei ("Dr." title on her current Guelph faculty page; PhD work was in the
+      Sustainability Management program at Waterloo per an older, pre-defense profile), William
+      Murray (PhD Management, Saint Mary's University), Kelsey Taylor (PhD Operations Management,
+      Ivey Business School/Western — confirmed via her own Guelph profile independent of the
+      OpenAlex ambiguity noted above), and Erna van Duren (PhD, University of Guelph, 1990; now
+      Professor Emerita). Two without a doctorate: Riley Bennett (MBA, Certified Chef de Cuisine)
+      and Bruce McAdams (MA Leadership). 7/9 = 77.8%.
 
 costOfAttendance:
   totalCost:

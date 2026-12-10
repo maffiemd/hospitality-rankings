@@ -10,11 +10,33 @@ outcomes:
   startingSalary:
     unit: USD/year
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found. No starting-salary figure specific to the College of Tourism / Department of
+      Tourism and Hospitality Management was located. Japanese university-level or faculty-level
+      outcome surveys found in this search (Rikkyo's own graduation surveys, third-party
+      aggregators) report satisfaction and employment-rate data but not salary. Left blank.
   employmentRate:
+    value: 99.1
     unit: "%"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "進路(就職・進学)情報 — Faculty-level career outcomes table, 立教大学 観光学部 (College of Tourism), graduates of April 2024-March 2025"
+      url: https://passnavi.obunsha.co.jp/univ/3160/shinro/
+      publisher: "Obunsha PassNavi (third-party aggregator, compiling each university's own May-2025-conducted graduate survey)"
+      asOfDate: "2025-05-01"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Faculty-wide (College of Tourism, i.e. both 観光学科/Department of Tourism and Hospitality
+      Management and 交流文化学科/Department of Cross-Cultural Studies combined), not broken out for
+      this department specifically — same caveat shape as this file's facultyStudentRatio entry.
+      Figure follows the standard Japanese 就職率 convention (就職者数 ÷ 就職希望者数, employed ÷
+      job-seekers, excluding those advancing to further study or not seeking work): 340 employed of
+      343 job-seekers among 366 total graduates (9 advanced to further study), = 99.1%. On a
+      graduates-denominator basis instead it would be 92.9% (340/366) — the job-seeker-denominator
+      figure is used here as that is the convention Japanese universities themselves report under
+      "就職率." Sourced via a third-party aggregator relaying each university's self-reported May
+      2025 survey, not verified directly against Rikkyo's own official 就職状況 page (not located
+      in this search), hence medium rather than high confidence.
   recruiterReputationScore:
     unit: "0-100"
     confidence: low
@@ -29,11 +51,28 @@ outcomes:
   requiredInternshipHours:
     unit: hours
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found as an hours or credit figure. The department's curriculum is described (department
+      page and third-party program guides) as including internships ("観光の現場を体験するインターンシップ")
+      and overseas fieldwork as part of its hands-on curriculum, but no source found states a
+      specific required hour count or whether the internship is mandatory (vs. elective) for all
+      students. The 履修要項 (course handbook), linked from the department's own site, would likely
+      hold this detail but wasn't retrievable as page text in this search. Left blank.
   industryLeadershipCount:
     unit: "named C-suite/EVP executives, 45-company sample"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found. Searched (Japanese and English queries) for Rikkyo College of Tourism alumni in
+      current C-suite/EVP roles at major hospitality/hotel/travel companies, including Japanese
+      regional groups (not just Western chains). One close case was found and excluded: Shin
+      Katsumata (勝俣伸), Chairman (previously President/CEO) of Fujiya Hotel Co., graduated in 1976
+      from 立教大学社会学部観光学科 (the Department of Tourism within the Faculty of Sociology) — but
+      Rikkyo's Faculty of Tourism (観光学部) wasn't established as its own faculty until 1998/2009
+      per the department's own history pages, so this predates the degree this entry tracks and
+      isn't counted. No other named, currently-sitting executive credited to the current College of
+      Tourism / Department of Tourism and Hospitality Management degree was found. Also checked
+      this project's own research/executive-alumni.yaml (a 7-company Western-hotel-chain roster
+      compiled for a different purpose) — no Rikkyo mention there either.
 
 admissions:
   acceptanceRate:
@@ -60,9 +99,39 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
+    value: 49
     unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API — search for current named 観光学科 (Department of Tourism and Hospitality Management) faculty, cross-referenced against the department's own faculty-listing page"
+      url: "https://api.openalex.org/authors?search=Guoqing%20Du"
+      publisher: OpenAlex
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Severely partial coverage — only 2 of the department's 14 current named faculty (per the
+      department's own official page listing 観光学科 faculty with links to univdb.rikkyo.ac.jp
+      profiles) could be confidently matched: Guoqing Du / 杜国慶 (Professor; OpenAlex profile
+      affiliated with Rikkyo University + University of Tsukuba, matching his confirmed
+      urban-tourism/GIS research area: 39 cited_by_count, 20 works) and Takayuki Shoji / 庄司貴行
+      (Professor; profile affiliated with Rikkyo University + Mie University + Keio University/Keio
+      Research Institute at SFC, consistent with his confirmed secondary role directing Rikkyo's
+      Business Design Institute: 10 cited_by_count, 7 works). Sum: 49. Two other names were queried
+      and explicitly EXCLUDED as ambiguous per instruction: "Toshiya Hashimoto" (橋本俊哉) returned
+      two separate OpenAlex profiles both carrying a Rikkyo University affiliation (382 citations/32
+      works mixed with Hiroshima University and the Japan Weather Association — almost certainly an
+      unrelated meteorologist — versus a second, separate 8-citation/4-work Rikkyo-only profile),
+      which looks exactly like the "merges two different real people" case this task warned about,
+      so neither was used; "Ryo Nishikawa" (西川亮) returned only one Rikkyo-affiliated profile, but
+      it is bundled with Jikei University School of Medicine, Harvard, and Sapporo Medical Center
+      affiliations and 138 works in what reads as an oncology/medical field — inconsistent with our
+      Nishikawa's confirmed urban-planning/tourism-destination research area — so excluded as a
+      likely false merge rather than used. The remaining 10 of 14 faculty were not queried at all:
+      their univdb.rikkyo.ac.jp profile pages (which would have given a reliable romanized name)
+      were unreachable in this session (connection refused), and guessing their kanji-name
+      romanization risked querying the wrong reading. This total is a strict undercount of the
+      department's true aggregate citation count, not a complete roster sum. No OpenAlex query in
+      this session returned HTTP 429.
   researchFundingUSD:
     unit: USD/year
     confidence: low
@@ -87,11 +156,21 @@ academicQuality:
   sixYearGraduationRate:
     unit: "%"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found, matching this dataset's Korean entries (Kyung Hee, Sejong), where the equivalent
+      search also came up empty. Rikkyo publishes a FactBook (ファクトブック) and graduation-survey
+      PDFs, but the FactBook PDF could not be retrieved in this session (one attempt returned
+      HTTP 404, a second timed out), and the graduation surveys found cover satisfaction, not a
+      standard-duration completion-rate statistic broken out by faculty. 大学ポートレート
+      (the MEXT-affiliated institutional-data portal), which plausibly holds this figure, was not
+      located directly in this search.
   retentionRate:
     unit: "%"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found, matching this dataset's Korean entries. Japan's equivalent published metric would
+      be 中途退学率 (withdrawal rate); no faculty-level figure for the College of Tourism surfaced in
+      this search, for the same FactBook-retrieval reasons noted under sixYearGraduationRate.
   facultyStudentRatio:
     value: 13.5
     unit: students per faculty
@@ -108,7 +187,17 @@ academicQuality:
   facultyDoctorateRate:
     unit: "%"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found to a reliable department-wide percentage. The department's own faculty-listing
+      page names all 14 current 観光学科 faculty with links to univdb.rikkyo.ac.jp researcher-profile
+      pages, which would likely state each person's degree, but that site was unreachable in this
+      session (connection refused on every attempt) — no individual degree could be confirmed via
+      that route. No alternative source confirming degree status for this specific roster was found
+      in the time available. Japanese professorial ranks (教授/准教授) at research universities
+      typically require a doctorate, but at least one of this department's 14 is a 特任教授
+      (practitioner-track specially-appointed professor, e.g. Tomohiko Sawayanagi / 沢柳知彦, a hotel
+      industry executive) where that norm doesn't reliably apply — so no percentage is estimated
+      from rank-title patterns alone. Left blank rather than guessing.
 
 costOfAttendance:
   totalCost:

@@ -10,11 +10,31 @@ outcomes:
   startingSalary:
     unit: USD/year
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found at HTM-specific granularity. TMU's own graduate outcomes data (Graduation,
+      Employment and OSAP Loan Default Rates by Program Area) does not include a salary column at
+      all — only graduation and employment rates (see employmentRate below). Ted Rogers School
+      Business Career Hub newsletters ("ETI"/"Let's Talk Business") report only student
+      expectation-survey bands (e.g. HTM students polled in Feb 2026 skewing toward a $40,000-
+      $49,000 USD-equivalent expected starting-salary band) rather than actual confirmed graduate
+      outcomes, so these were not used as a substitute for a real earnings figure.
   employmentRate:
+    value: 90.9
     unit: "%"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "Graduation, Employment and OSAP Loan Default Rates: Toronto Metropolitan University by Program Area — Social Sciences category"
+      url: "https://www.torontomu.ca/content/dam/university-planning/Data-Statistics/Graduation-Employment-OSAP-Loan-Default-Rates.pdf"
+      publisher: Toronto Metropolitan University, Office of University Planning
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      TMU's own program-area table groups "Hospitality and Tourism Management" under "Social
+      Sciences" (alongside ~13 other majors including Criminology, Psychology, Sociology, Urban and
+      Regional Planning, etc.) — HTM is explicitly named in that category's program list, but the
+      rate itself is a category-wide average, not HTM-specific. 2-year employment rate for the
+      Class of 2022 graduates: 90.9%; 6-month rate for the same cohort: 85.2% (recorded here for
+      reference, not as the chosen value). Recorded value is the 2-year figure.
   recruiterReputationScore:
     unit: "0-100"
     confidence: low
@@ -30,7 +50,14 @@ outcomes:
   requiredInternshipHours:
     unit: hours
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found as a mandatory requirement, so no hours figure to record. TMU's own major page for
+      the program (currently reorganized as "Tourism, Hospitality and Event Management" under the
+      Ted Rogers School of Business Management) describes only an optional opportunity — students
+      "have the opportunity to gain industry experience by travelling and working at resort
+      destinations across Canada while studying" — with no co-op/practicum/internship hour
+      requirement stated anywhere on the page. Unlike Guelph's explicit 1200-hour requirement, this
+      program does not appear to mandate a specific experiential-hours threshold to graduate.
   industryLeadershipCount:
     unit: "named C-suite/EVP executives, 45-company sample"
     confidence: low
@@ -66,9 +93,28 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
+    value: 6782
     unit: "total career citations, current named faculty (OpenAlex)"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "OpenAlex Authors API, queried against the school's named faculty roster"
+      url: https://api.openalex.org/authors
+      publisher: "OpenAlex; faculty roster cross-referenced from the Institute for Hospitality and Tourism Research's 2023/24 annual report and individual TMU faculty bio pages"
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Roster (10 names) combines the Institute for Hospitality and Tourism Research's own 2023/24
+      annual report "Team Members and Affiliates" list (Sonya Graci, Tom Griffin, Frédéric
+      Dimanche, Karen Peesker, Rachel Dodds, Julie Kellershohn, Hyunghwa "Rick" Oh, Norman Shaw,
+      Wayne Smith — an eleventh name, Walter Jamieson, is Adjunct and excluded) with Chris Gibbs,
+      the department's current Chair, confirmed via his own individual bio page (not on the
+      Institute list). Each name was queried once against OpenAlex. Confirmed matches: Dimanche
+      4,719; Graci 1,807; Kellershohn 179; Oh 77. Sum = 6,782. Dodds, Gibbs, Griffin, Peesker,
+      Shaw, and Smith returned zero OpenAlex results on the queries run — several of those queries
+      included disambiguating keywords (added for common names) that may have suppressed a real
+      match rather than confirming none exists; per this project's one-query-per-name rule these
+      were not retried. This total should be read as a floor (4 of 10 roster members resolved), not
+      a complete citation count for the school.
   researchFundingUSD:
     unit: USD/year
     confidence: low
@@ -96,13 +142,33 @@ academicResearch:
 
 academicQuality:
   sixYearGraduationRate:
+    value: 68.9
     unit: "%"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "Graduation, Employment and OSAP Loan Default Rates: Toronto Metropolitan University by Program Area — Social Sciences category"
+      url: "https://www.torontomu.ca/content/dam/university-planning/Data-Statistics/Graduation-Employment-OSAP-Loan-Default-Rates.pdf"
+      publisher: Toronto Metropolitan University, Office of University Planning
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Same "Social Sciences" category caveat as employmentRate above (HTM is explicitly named in
+      the category's program list, but the rate is category-wide, not HTM-specific). Cohort: Fall
+      2016 entering students. Rates shown understate true completion because students who transfer
+      out and graduate elsewhere are counted as non-graduates.
   retentionRate:
     unit: "%"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found with a verifiable current figure. TMU's own FAQ/KPI materials describe a "percentage
+      of students continuing from one year to the next" retention metric (one cited example: 89%
+      for the Fall 2017 entering cohort), and Senate "Progress Indicators" documents (Indicator 5:
+      Retention and Graduation Rates) appear to track this, but the specific PDF links found
+      (Indicator-5-2022-23.pdf, TMU_Progress_Indicators_January_2026.pdf) returned HTTP 404 to
+      automated fetch, and the Key Performance Indicators landing page itself doesn't state the
+      figure directly. A third-party aggregator (Maclean's "Canada's Best Universities" retention
+      table) likely has it but returned HTTP 403. Left unresearched rather than using an unverified
+      number.
   facultyStudentRatio:
     value: 40.4
     unit: students per faculty
@@ -115,9 +181,26 @@ academicQuality:
     confidence: medium
     notes: University-wide figure; not broken out for the Ted Rogers School of Hospitality and Tourism Management specifically.
   facultyDoctorateRate:
+    value: 100
     unit: "%"
-    confidence: low
-    notes: Not yet researched for v1.
+    source:
+      label: "Hospitality and Tourism Research Institute (IHTR) Annual Report, 2023/24, and individual TMU faculty bio pages"
+      url: "https://www.torontomu.ca/content/dam/htmresearch/annual-report/2023-24-HTR_Institute_Annual_Report.pdf"
+      publisher: Ted Rogers School of Hospitality and Tourism Management, Toronto Metropolitan University
+      asOfDate: "2024-06-30"
+    lastVerified: "2026-12-09"
+    confidence: medium
+    notes: >-
+      Of the same 10-person roster used for facultyPubCitationIndex, all 10 hold a doctorate: the
+      Institute's own annual report prefixes every "Team Members and Affiliates" name with "Dr."
+      (Graci, Griffin, Dimanche, Peesker, Dodds, Kellershohn, Oh, Shaw, Smith), and Chris Gibbs
+      (department Chair, not on the Institute list) was independently confirmed via his own bio
+      page (PhD). 10/10 = 100%. This sample draws from research-active/Institute-affiliated faculty
+      plus individually addressable bio pages, not an independently enumerated full teaching
+      roster — the program's major page states it has roughly 10 faculty members in total, but its
+      official faculty-directory page is JavaScript-rendered and returned no names to automated
+      fetch, so sessional/adjunct instructors without an individual bio page aren't represented
+      here and could pull the true rate down.
 
 costOfAttendance:
   totalCost:

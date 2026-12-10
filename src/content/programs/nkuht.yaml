@@ -10,11 +10,25 @@ outcomes:
   startingSalary:
     unit: USD/year
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found. No department-specific starting-salary figure located. Checked: NKUHT's own
+      "旅館菁英實習計畫3.0" news coverage gives only internship-period stipends (NT$31,000-35,000/month,
+      pre-graduation), not post-graduation starting salary; a 2016 report of an older hotel-sponsored
+      cohort cites a NT$30,000/month starting figure but is a decade old and tied to one defunct
+      industry-partnership class, not the department generally; MOE's national graduate-outcomes
+      salary/employment linkage data (via insured-wage records) was searched for but no
+      department-level figure for this program surfaced. Left blank rather than using a stale or
+      non-representative figure.
   employmentRate:
     unit: "%"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found. No official 畢業生流向 (graduate destination survey) or MOE employment-linkage figure
+      specific to this department was located via search. NKUHT's own site and third-party education
+      news (unews.com.tw, 1111.com.tw, udn.com) cover admissions, internship placement volume (e.g. a
+      2026 internship fair drawing 115 companies/3,897 internship openings), and the "三明治教學"
+      (sandwich) curriculum structure, but none publish a post-graduation employment-rate percentage
+      for this specific department.
   recruiterReputationScore:
     value: 59.2
     unit: "0-100"
@@ -38,22 +52,45 @@ outcomes:
   requiredInternshipHours:
     unit: hours
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found. NKUHT's Department of Hotel Management runs a mandatory "三明治教學"
+      (sandwich-teaching) program — the department's own site states students alternate between
+      "一年期校內學習專業理論" (a year of on-campus theory) and "校外赴旅館產業實習" (off-campus hotel-industry
+      internship) — confirming a substantial, structurally mandatory internship component, but no
+      source found states it in hours or credits. The bachelor curriculum page states only total
+      graduation credits (128) broken out by category (university/college/department-required/
+      elective), with no internship-specific course or credit figure visible in the fetched page
+      content; the linked curriculum-standard tables render as non-extractable images. Left blank
+      rather than estimating hours from a credit-to-hour conversion the source itself doesn't state.
   industryLeadershipCount:
     unit: "named C-suite/EVP executives, 45-company sample"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found. Searched (Chinese and English queries) for NKUHT Hotel Management Department
+      alumni holding current C-suite/EVP roles at major hospitality/hotel/travel companies,
+      including Taiwanese/regional groups (not just Western chains) — no named individual surfaced
+      whose public bio credits this specific department's degree. Also checked this project's own
+      existing research/executive-alumni.yaml (a 7-company Western-hotel-chain executive roster
+      compiled for a different cross-referencing purpose) — none of those executives' bios mention
+      NKUHT. Coverage was not an exhaustive scan of all ~45 companies in the project's sample; this
+      is a negative result from the searches attempted, not a confirmed zero.
 
 admissions:
   acceptanceRate:
     unit: "%"
     confidence: low
     notes: >-
-      Not found for v1. The Department of Hotel Management recruits via Taiwan's 統測甄選
-      (Technological and Vocational Education Joint College Entrance Examination screening route)
-      sharing a combined quota (68 slots) with other departments in the "餐旅群" (hospitality
-      cluster) per 115學年度 (2026 cycle) data — no isolated applicant count or admit count
-      specific to this one department was found. No Western-style acceptance rate published.
+      Not found for v1, despite additional targeted searches. The Department of Hotel Management
+      recruits via two parallel routes with separate quotas: (1) 四技甄選 (recommendation/screening
+      route) sharing a 68-slot quota with other departments in the "餐旅群" (hospitality cluster) —
+      broken down as 3 general, 2 outlying-island, 1 indigenous, plus low-income reserved slots,
+      per 115學年度 (2026 cycle) data; (2) 統測分發 (score-based distribution route, "商業與管理群"
+      track) with a separate, much smaller 4-slot quota using weighted 統測 subject scores (114學年度
+      cutoff score 586). Neither route has a published applicant count paired with its admit count,
+      so no admit/applicant ratio can be computed from official or aggregator sources found. A
+      third-party site separately reports a freshman registration rate (not an acceptance rate) of
+      94.9% (93 of 98 incoming students registered, 115學年度) — a different metric, not used here.
+      No Western-style single acceptance rate exists for this department.
   satActEquivalent:
     unit: "percentile, national test-taking cohort"
     confidence: low
@@ -67,13 +104,42 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
+    value: 3715
     unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API — search for current named Department of Hotel Management faculty"
+      url: "https://api.openalex.org/authors?search=Jen-Te%20Yang"
+      publisher: OpenAlex
+      asOfDate: "2026-12-09"
+    lastVerified: "2026-12-09"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Severely partial coverage — only 1 of the department's 14 current named faculty (per the
+      department's own English faculty-roster page) could be confidently matched. Jen-Te Yang
+      (Professor and Director) matched a single unambiguous OpenAlex profile explicitly affiliated
+      with "National Kaohsiung University of Hospitality and Tourism" (plus Edith Cowan University):
+      3,715 cited_by_count, 30 works. The other 13 names are English nicknames as published on the
+      department's bio pages (e.g. "John Huang," "Sally Yu," "Jamie Lo") rather than their academic
+      publishing names, making an OpenAlex search for most of them unreliable without a confirmed
+      Chinese/pinyin name; only 3 of the 13 had a confirmed Chinese name available (from bio pages
+      with a 學歷 field), and none of those 3 (queried: Wen-Chin Hsieh, Chi-Yang Huang) returned an
+      OpenAlex profile affiliated with NKUHT — recorded as no-match rather than guessing among the
+      unrelated same-name results returned. Per instruction, no name was queried more than once, and
+      no ambiguous/merged-identity profile was used. This total should be read as a strict
+      undercount of the department's true aggregate citation count, not a complete roster sum.
   researchFundingUSD:
     unit: USD/year
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found as a department-specific research grant. Searched for 國科會/科技部 (NSTC/former MOST)
+      grants under the department's named faculty (including 楊仁德/Jen-Te Yang, 謝文欽/Wen-Chin
+      Hsieh) and under the department name directly — no program-specific research grant surfaced.
+      The only department-specific funding found is NT$4.486 million (~US$149,500 at the file's
+      ~156.77 JPY-equivalent-era TWD rate) contributed by four private companies over 3 years
+      (2023-2026) for smart-hotel/AI/service-robot teaching equipment — this is corporate
+      equipment/technology sponsorship, not a research grant, so per this field's own
+      schema-level exclusion of non-grant and non-program-specific funding, it is not recorded as
+      a value here.
   hasPhDProgram:
     value: 1
     unit: boolean (1=yes, 0=no)
@@ -96,11 +162,17 @@ academicQuality:
   sixYearGraduationRate:
     unit: "%"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found, matching this dataset's Korean entries (Kyung Hee, Sejong), where the equivalent
+      search also came up empty. No MOE-published completion-rate statistic specific to this
+      department surfaced in the searches run for this task.
   retentionRate:
     unit: "%"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found, matching this dataset's Korean entries. No department-specific retention or
+      attrition statistic was located; Taiwan's MOE occasionally publishes university-level (not
+      department-level) completion data, and none of that was found broken out for this department.
   facultyStudentRatio:
     unit: students per faculty
     confidence: low
@@ -112,7 +184,17 @@ academicQuality:
   facultyDoctorateRate:
     unit: "%"
     confidence: low
-    notes: Not yet researched for v1.
+    notes: >-
+      Not found to a reliable department-wide percentage. Checked the department's own bio page
+      for each of its 14 current named faculty, in both English and Chinese (學歷/education field) —
+      only 1 of 14 (Roger Sha, "Assistant Professor Rank Specialist") explicitly states a doctorate
+      (國立中興大學企業管理系博士, National Chung Hsing University, Dept. of Business Administration).
+      The other 13 bio pages (English and Chinese versions both checked) list only name, title,
+      contact details, and research specialty — no 學歷/education field is published for them at
+      all, so their degree status (PhD vs. not) cannot be confirmed from this source. Rank titles
+      alone aren't a reliable proxy (Sha holds a confirmed PhD despite being on the practitioner-
+      titled "Rank Specialist" track), so no percentage is estimated from title patterns. Left
+      blank rather than extrapolating from 1 of 14 confirmed data points.
 
 costOfAttendance:
   totalCost:
