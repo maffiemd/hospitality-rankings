@@ -110,17 +110,28 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
+    value: 77189
     unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: low
     notes: >-
-      Not sourced this check — OpenAlex's public API returned HTTP 429 (shared-IP free daily budget
-      exhausted, ~22-hour reset window) on every attempt against Rosen's 62-name faculty directory,
-      so no lookups could be completed. This is a tool-access block, not a confirmed absence; a
-      retry after the daily reset (or with an API key) against the pulled roster is the way to
-      complete this field. Faculty most likely to carry high totals, worth prioritizing on retry:
-      Cynthia Mejia (Dean), Manuel Rivera, Alan Fyall, Ady Milman, Abraham Pizam (Emeritus), Robertico
-      Croes (Emeritus), Stephen Pratt, Youcheng Wang, Murat Hancer, Nan Hua, Kevin S. Murphy, Denver
-      Severt.
+      Retry of a prior pass fully blocked by OpenAlex rate-limiting (see this field's prior note,
+      dated 2026-12-10), now completed after the daily budget reset. This program's full faculty
+      directory has 62 names; only the 12 the prior pass flagged as most likely to carry high totals
+      were ever queried. Sum of cited_by_count across all 12, each with a confirmed University of
+      Central Florida affiliation: Cynthia Mejia (1071), Manuel Antonio Rivera/"Manuel Rivera"
+      (2452), Alan Fyall (9657), Ady Milman (6941), Abraham Pizam (20557), Robertico R. Croes (5845),
+      Stephen Pratt (5726), Youcheng Wang (13066), Murat Hançer (4678), Nan Hua (4007), Kevin
+      Murphy/"Kevin S. Murphy" (1247), Denver Severt (1942). Two name-collision duplicates
+      deliberately not summed: a tiny "Abraham Pizam Dean" fragment (1 work, 40 citations, his own
+      title folded into the name field by OpenAlex) and a second, unrelated "Youcheng Wang" (936
+      citations, UCF-affiliated but in antenna-design/cardiac-electrophysiology engineering topics —
+      a different person sharing the name and institution).
   researchFundingUSD:
     unit: USD/year
     confidence: low

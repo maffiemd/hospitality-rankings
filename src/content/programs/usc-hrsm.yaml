@@ -100,12 +100,33 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 103230
+    unit: "total career citations, named PhD/EdD-holding faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API; HTMT faculty and staff directory"
+      url: https://api.openalex.org/authors
+      publisher: "OpenAlex; University of South Carolina, College of Hospitality, Retail and Sport Management"
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: low
     notes: >-
-      Not sourced — OpenAlex's public API returned HTTP 429 (shared-IP free daily budget
-      exhausted) on the one attempt made, and per this project's own no-retry rule the research
-      session stopped there.
+      This field was never queried in the prior pass — a single attempt hit OpenAlex rate-limiting
+      and the research session stopped (see this field's prior note, dated 2026-12-10). This pass
+      first re-pulled the HTMT faculty/staff directory and scoped to the 22 of 38 listed individuals
+      who hold a PhD or EdD — the same teaching/research-faculty subset this file's own
+      facultyDoctorateRate note already identifies, excluding administrative/kitchen/beverage-lab
+      staff and professional-certification-only instructors. Of those 22, 16 have a confirmed
+      University of South Carolina affiliation on OpenAlex: Estefania Basurto-Cedeno (157), Robin B.
+      DiPietro (5567), Rich Harrill (2681), Patrick J. Holladay (722), Miyoung Jeong (8906), Kawon
+      Kim (2265 — the largest of three same-person fragments under "Kawon Kim"/"Kathy Kim"/"Kawon
+      Kathy Kim", matching this file's own parenthetical "(Kathy)" nickname note; the other two
+      fragments total 158 additional citations, not summed separately), Markéta Kubíčková (1391),
+      Drew Martin (2915), Fang Meng (4646), Cortney L. Norris (253), Haemoon Oh (13121), Bendegül
+      Okumuş (5917), Fevzi Okumuş (36064), Lori A. Pennington-Gray (6112), Sandy Strick (377), Ercan
+      Sirakaya-Turk (12136). Edward Dramberger, George Hendry, Michael-Paul (Jack Kelly) James, Chang
+      (Evita) Ma, Scott Smith, and Scott Taylor, Jr.: no OpenAlex record lists a USC affiliation for
+      any plausible candidate — several (e.g. "Scott Taylor" and "Chang Ma") are extremely common
+      names whose only candidates are clearly unrelated people in unrelated fields.
   researchFundingUSD:
     unit: USD/year
     confidence: low

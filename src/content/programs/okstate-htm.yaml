@@ -103,17 +103,27 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
+    value: 32350
     unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: low
     notes: >-
-      Not sourced this check — OpenAlex's public API returned HTTP 429 (shared-IP free daily budget
-      exhausted, ~22-hour reset window) on every attempt against the School of HTM's 16-name faculty
-      directory (Kyle Bunds, Silvio Ceschini, Yeasun Chung, Mark Cochran, Tony Collins, Matt Coyne,
-      Jinyoung Im, Ashley Peterson, Hailin Qu, Courtney Suess Raeisinafchi, Steve Ruby, Bill Ryan,
-      Lisa Slevitch, Willie Tao, Brij Thapa, Steven West). A Semantic Scholar fallback was tried but
-      returned multiple same-named, unaffiliated author records too ambiguous to match reliably. A
-      retry after the daily reset (or with an API key) against this named roster is the way to
-      complete this field.
+      Retry of a prior pass fully blocked by OpenAlex rate-limiting (see this field's prior note,
+      dated 2026-12-10), now completed after the daily budget reset. Sum of cited_by_count across 10
+      of 16 named School of HTM faculty with a confirmed Oklahoma State University affiliation: Kyle
+      S. Bunds (1371), Silvio Ceschini (41), Yeasun Chung (1383), Jinyoung Im (2333), Hailin Qu
+      (17689), Courtney Suess/"Courtney Suess Raeisinafchi" (4987), Steve Ruby (0), Bill Ryan (1631),
+      Lisa Slevitch (2326), Chen-Wei Tao/"Willie Tao" (589). Mark Cochran, Tony Collins, Matt Coyne,
+      Ashley Peterson, Brij Thapa, and Steven West: no OpenAlex record lists an Oklahoma State
+      affiliation for any candidate under these names, so excluded rather than guessed. A second,
+      near-zero "Kyle Bunds" candidate (1 work, 1 citation, OSU-affiliated, unrelated
+      exercise-physiology topic) was excluded as a different person sharing the institution and a
+      shortened name.
   researchFundingUSD:
     unit: USD/year
     confidence: low

@@ -93,15 +93,36 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
+    value: 35553
     unit: "total career citations, current named faculty (OpenAlex)"
+    source:
+      label: "OpenAlex Authors API"
+      url: https://api.openalex.org/authors
+      publisher: OpenAlex
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: low
     notes: >-
-      Not sourced this check — OpenAlex's public API returned HTTP 429 (shared-IP free daily budget
-      exhausted) on every attempt against STHM's 26-name faculty directory. STHM's own site doesn't
-      label any individual as "hospitality" faculty specifically (titles span the combined Sport/
-      Tourism/Hospitality school), so even a successful OpenAlex pass would still need the same
-      ambiguous-name judgment calls used elsewhere in this dataset. A retry after the daily reset (or
-      with an API key) is the way to complete this field.
+      Retry of a prior pass fully blocked by OpenAlex rate-limiting (see this field's prior note,
+      dated 2026-12-10), now completed after the daily budget reset. STHM's own site still doesn't
+      label any individual as "hospitality" faculty specifically (titles span the combined
+      Sport/Tourism/Hospitality school), so the same ambiguous-name judgment calls used elsewhere in
+      this dataset applied here too. Sum of cited_by_count across 8 of 18 named STHM faculty with a
+      confirmed Temple University affiliation: Benjamin Altschuler (266), Bradley James Baker/
+      "Bradley Baker" (3648), George Diemer (30), Daniel C. Funk (18644), Jonathan E. Howe (177),
+      Thilo Kunkel (3383), Chihyung "Michael" Ok (4838), Laurie Luorong Wu (4567 — the dominant of 4
+      fragmented same-person OpenAlex profiles; the other 3 total 895 additional citations under
+      "Luorong Wu"/"Laurie Wu" variants, not summed to avoid double-counting one person). Betsy
+      Barber, Heather Blackburn, Debra Blair, Lu Lu, A. Jaime Morales, Yang Yang, and Lindsay
+      Martin-Bilbrey (confirmed non-doctorate in this file's own facultyDoctorateRate note): no
+      OpenAlex record lists a Temple affiliation for any plausible candidate. Two names excluded
+      despite a nominal Temple-affiliated candidate, flagged as likely conflated/merged profiles
+      rather than trusted: "Xiang Robert Li" (415 works mixing Boston College with Jiangxi University
+      of Traditional Chinese Medicine — an extremely common name with an incoherent institution
+      history) and "Lindsey Lee" (affiliations mixing a children's hospital with no clear
+      hospitality-field topic match). Elizabeth Taylor: two nominal matches found, both in unrelated
+      fields (veterinary medicine; parasitology) with no topic or institution coherence — excluded as
+      false positives.
   researchFundingUSD:
     unit: USD/year
     confidence: low
