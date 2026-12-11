@@ -103,12 +103,12 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 32350
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 35497
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API"
+      label: "OpenAlex Authors API; Web of Science Core Collection Researcher Profile for Brij Thapa"
       url: https://api.openalex.org/authors
-      publisher: OpenAlex
+      publisher: OpenAlex; Clarivate Web of Science
       asOfDate: "2026-12-11"
     lastVerified: "2026-12-11"
     confidence: low
@@ -120,10 +120,14 @@ academicResearch:
       (17689), Courtney Suess/"Courtney Suess Raeisinafchi" (4987), Steve Ruby (0), Bill Ryan (1631),
       Lisa Slevitch (2326), Chen-Wei Tao/"Willie Tao" (589). Mark Cochran, Tony Collins, Matt Coyne,
       Ashley Peterson, Brij Thapa, and Steven West: no OpenAlex record lists an Oklahoma State
-      affiliation for any candidate under these names, so excluded rather than guessed. A second,
+      affiliation for any candidate under these names, so excluded there rather than guessed.
+      Re-checked on Web of Science: Brij Thapa resolved cleanly — h-index 30, 3,147 citations, 88
+      publications, organization history Oklahoma State → University of Florida → Tshwane
+      University of Technology, all genuine tourism/recreation-research journals — added. Cochran,
+      Collins, Coyne, Peterson, and West remained no-match on Web of Science as well. A second,
       near-zero "Kyle Bunds" candidate (1 work, 1 citation, OSU-affiliated, unrelated
       exercise-physiology topic) was excluded as a different person sharing the institution and a
-      shortened name.
+      shortened name. 32350 + 3147 = 35497.
   researchFundingUSD:
     unit: USD/year
     confidence: low

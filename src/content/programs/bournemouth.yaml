@@ -80,17 +80,17 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 118710
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 119032
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API"
+      label: "OpenAlex Authors API; Web of Science Core Collection Researcher Profile for Philip Long"
       url: https://api.openalex.org/authors
-      publisher: OpenAlex
-      asOfDate: "2026-12-09"
-    lastVerified: "2026-12-09"
+      publisher: OpenAlex; Clarivate Web of Science
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: medium
     notes: >-
-      Sum across 18 of the department's 32 named staff (per the department's own staff page,
+      Sum across 19 of the department's 32 named staff (per the department's own staff page,
       microsites.bournemouth.ac.uk/tourism/staff/, no visible as-of date), each individually
       confirmed as Bournemouth-affiliated via OpenAlex's last_known_institutions rather than name
       alone: Dimitrios Buhalis 84408, Adele Ladkin 10072, Duncan Light 4864, Heather Hartwell 4158,
@@ -104,9 +104,14 @@ academicResearch:
       elsewhere (Philip Alford, Lorraine Brown, Viachaslau Filimonau, Barbara Neuhofer, Neelu
       Seetaram, Giampaolo Viglia — together ~52,841 more citations if any are confirmed still
       current faculty). 4 names excluded as ambiguous/merge-contaminated OpenAlex profiles (Shuang
-      Cang, Jonathan Edwards, Stephen Page, Derek Robbins). 4 names had no OpenAlex match at all
-      (Morris D'Cruz, Philip Long, Simon Thomas, Richard Ward). Partial-roster sum (18 of 32), not
-      a confirmed complete department total.
+      Cang, Jonathan Edwards, Stephen Page, Derek Robbins) — re-checked directly on Web of Science,
+      same merge problem confirmed there too for Edwards and Robbins, and Page turned out to have
+      moved to Hertfordshire, so none of the 4 were added. Of the 4 names with no OpenAlex match at
+      all (Morris D'Cruz, Philip Long, Simon Thomas, Richard Ward), Philip Long resolved cleanly on
+      Web of Science (ResearcherID, confirmed Bournemouth-coherent events/festival-tourism record):
+      h-index 7, 322 citations, 15 publications — added. D'Cruz, Thomas, and Ward remained no-match
+      on Web of Science as well. 118710 + 322 = 119032. Partial-roster sum (19 of 32), not a
+      confirmed complete department total.
   researchFundingUSD:
     unit: USD/year
     confidence: low

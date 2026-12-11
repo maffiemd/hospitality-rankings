@@ -100,12 +100,12 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 103230
-    unit: "total career citations, named PhD/EdD-holding faculty (OpenAlex)"
+    value: 103517
+    unit: "total career citations, named PhD/EdD-holding faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API; HTMT faculty and staff directory"
+      label: "OpenAlex Authors API; HTMT faculty and staff directory; Web of Science Core Collection Researcher Profile for Scott Taylor, Jr."
       url: https://api.openalex.org/authors
-      publisher: "OpenAlex; University of South Carolina, College of Hospitality, Retail and Sport Management"
+      publisher: "OpenAlex; University of South Carolina, College of Hospitality, Retail and Sport Management; Clarivate Web of Science"
       asOfDate: "2026-12-11"
     lastVerified: "2026-12-11"
     confidence: low
@@ -124,9 +124,15 @@ academicResearch:
       Drew Martin (2915), Fang Meng (4646), Cortney L. Norris (253), Haemoon Oh (13121), Bendegül
       Okumuş (5917), Fevzi Okumuş (36064), Lori A. Pennington-Gray (6112), Sandy Strick (377), Ercan
       Sirakaya-Turk (12136). Edward Dramberger, George Hendry, Michael-Paul (Jack Kelly) James, Chang
-      (Evita) Ma, Scott Smith, and Scott Taylor, Jr.: no OpenAlex record lists a USC affiliation for
-      any plausible candidate — several (e.g. "Scott Taylor" and "Chang Ma") are extremely common
-      names whose only candidates are clearly unrelated people in unrelated fields.
+      (Evita) Ma, and Scott Smith: no OpenAlex record lists a USC affiliation for any plausible
+      candidate — several (e.g. "Chang Ma") are extremely common names whose only candidates are
+      clearly unrelated people in unrelated fields; all 5 were re-checked on Web of Science too and
+      remained no-match. Scott Taylor, Jr. also had no OpenAlex match, but his Web of Science
+      Researcher Profile resolved cleanly: h-index 8, 287 citations, 21 publications, current
+      organization listed as University of South Carolina Columbia, every publication beverage-
+      management research (distilled spirits regulation, craft beer, bourbon labeling) in the
+      journal *Beverages* — a strong fit for this program's beverage-management focus — added.
+      103230 + 287 = 103517.
   researchFundingUSD:
     unit: USD/year
     confidence: low

@@ -89,14 +89,14 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 7914
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 8069
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API"
+      label: "OpenAlex Authors API; Web of Science Core Collection Researcher Profile for Cheri A. Young"
       url: https://api.openalex.org/authors
-      publisher: OpenAlex
-      asOfDate: "2026-12-02"
-    lastVerified: "2026-12-02"
+      publisher: OpenAlex; Clarivate Web of Science
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: low
     notes: >-
       Sum of OpenAlex cited_by_count across 4 Fritz Knoebel School faculty found via a follow-up
@@ -106,9 +106,11 @@ academicResearch:
       (4918, DU + UCF in affiliation history, matches the known researcher), Amrik Singh (346,
       picked from 2 same-name candidates by affiliation plausibility — a second candidate with
       2645 citations spans dozens of unrelated Indian institutions and was judged conflated, not
-      used). Two more names on that same faculty page (Jill Zimorski, Cheri A. Young) were not
-      queried. Not independently verified as the complete current faculty roster — partial-roster
-      sum, not a full department total.
+      used). Of the two more names on that same faculty page not originally queried on OpenAlex, Cheri A.
+      Young resolved cleanly on Web of Science: h-index 6, 155 citations, co-authored with this
+      program's own David Corsun — added. Jill Zimorski was also checked on Web of Science but no
+      match was found. 7914 + 155 = 8069. Not independently verified as the complete current
+      faculty roster — partial-roster sum, not a full department total.
   researchFundingUSD:
     unit: USD/year
     confidence: low

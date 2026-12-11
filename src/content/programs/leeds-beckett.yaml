@@ -94,26 +94,37 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 18313
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 20002
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex author records matched to this program's current faculty directory"
+      label: "OpenAlex author records matched to this program's current faculty directory; Web of Science Core Collection Researcher Profiles for Tian Ye and Miju Choi"
       url: https://openalex.org
-      publisher: OpenAlex (processed by this project's pipeline — see methodology)
-      asOfDate: "2026-11-30"
-    lastVerified: "2026-11-30"
+      publisher: OpenAlex (processed by this project's pipeline — see methodology); Clarivate Web of Science
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: medium
     notes: >-
       Sum of career cited_by_count across 20 of 26 current named Events, Tourism and Hospitality
       Management faculty (one university-wide research-support staff listing excluded from the
       27-name directory) matched to an OpenAlex author record by name + institution — covers ALL of
       each person's publications, not just hospitality-tagged ones. 2 had no Leeds Beckett OpenAlex
-      profile and were excluded, not counted as zero; 4 more (Tian Ye, Tim Yeardley, Chen Zheng,
-      Getrude Poku) couldn't be queried at all because OpenAlex's shared daily API budget ran out
-      mid-lookup — a tool-access gap, not a null result, also excluded rather than counted as zero.
-      Where a name returned multiple OpenAlex profiles, the single highest-citation
-      Leeds-Beckett-affiliated profile was used. Top contributors: Rhodri Thomas (3,887 citations);
-      Kate Dashper (2,761); Emma Wood (2,473); Thomas Fletcher (1,911); Neelu Seetaram (1,874).
+      profile and were excluded, not counted as zero. 4 more (Tian Ye, Tim Yeardley, Chen Zheng,
+      Getrude Poku) couldn't be queried on OpenAlex at all because its shared daily API budget ran
+      out mid-lookup — re-checked instead on Web of Science. Two resolved cleanly there: Tian Ye
+      (h-index 11, 351 citations, 24 pubs, claimed profile, co-authored with Anna S. Mattila; two
+      other WoS fragments under this name exist — one a clean duplicate not summed, one a confirmed
+      merged profile mixing in an unrelated medical researcher, not used) and Miju Choi (h-index 17,
+      1,338 citations, 24 pubs, organizations list explicitly includes Leeds Beckett, co-authored
+      with this program's own Rhodri Thomas confirming the affiliation, though she's since moved to
+      Gangneung-Wonju National University). Tim Yeardley, Chen Zheng, and Getrude Poku found no
+      match on Web of Science either. A related name, Youngjoon Choi, was also checked (h-index 28,
+      3,467 citations, confirmed via 11 shared co-authored documents with Miju Choi) but his own WoS
+      organization list does not include Leeds Beckett at all — likely a frequent collaborator
+      rather than resident faculty, so not added pending a clearer affiliation check. Where a name
+      returned multiple OpenAlex profiles, the single highest-citation Leeds-Beckett-affiliated
+      profile was used. 18313 + 351 + 1338 = 20002. Top contributors: Rhodri Thomas (3,887
+      citations); Miju Choi (1,338); Kate Dashper (2,761); Emma Wood (2,473); Thomas Fletcher
+      (1,911).
   researchFundingUSD:
     unit: USD/year
     confidence: low

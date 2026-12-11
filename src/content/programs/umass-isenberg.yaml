@@ -107,12 +107,12 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 61952
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 62011
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API"
+      label: "OpenAlex Authors API; Web of Science Core Collection Researcher Profile for Jennifer (Jiyoon) Han"
       url: https://api.openalex.org/authors
-      publisher: OpenAlex
+      publisher: OpenAlex; Clarivate Web of Science
       asOfDate: "2026-12-11"
     lastVerified: "2026-12-11"
     confidence: low
@@ -127,9 +127,12 @@ academicResearch:
       Peng/"Lavi Peng" (84 — the larger of two same-person fragments, a second "Zixi (Lavi) Peng"
       profile with 1 citation not summed separately), Atul Sheel (350), Erin Tierney (20), Muzaffer
       Uysal (39481), Rodney B. Warnick/"Rod Warnick" (739). Jennifer (Jiyoon) Han: no OpenAlex record
-      lists a UMass affiliation. Jenafer Andrén-Kazunas and Laurie Salame: no OpenAlex record found
-      at all, consistent with this file's own facultyDoctorateRate note that both hold a non-research
-      degree (MS and JD respectively).
+      lists a UMass affiliation, but a Web of Science search under her WoS-indexed first name
+      "Jiyoon" (rather than "Jennifer") resolved cleanly: h-index 3, 59 citations, 4 publications,
+      all in IJHM/IJCHM/Service Industries Journal, organization history UMass Amherst + Washington
+      State — added. Jenafer Andrén-Kazunas and Laurie Salame: no OpenAlex record found at all,
+      consistent with this file's own facultyDoctorateRate note that both hold a non-research degree
+      (MS and JD respectively). 61952 + 59 = 62011.
   researchFundingUSD:
     unit: USD/year
     confidence: low

@@ -116,12 +116,12 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 61369
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 61384
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API"
+      label: "OpenAlex Authors API; Web of Science Core Collection Researcher Profile for Jieun Song"
       url: https://api.openalex.org/authors
-      publisher: OpenAlex
+      publisher: OpenAlex; Clarivate Web of Science
       asOfDate: "2026-12-11"
     lastVerified: "2026-12-11"
     confidence: low
@@ -133,15 +133,18 @@ academicResearch:
       confirmed Florida State University affiliation: Adiyukh Berbekova (3970), Robert A. Brymer
       (3816), Tarik Doğru (7353), Lydia Hanks (5440), Kim Harris (2843), Woo Gon Kim/"Woody Kim"
       (28199), Nathan Discepoli Line (1678), Bingjie Liu-Lastres/"Becky Liu-Lastres" (3130), Sean P.
-      McGinley (2489), Millicent Njeri/"Milly Njeri" (61), Abhinav Sharma (2390). Don Farr, Danielle
-      Park, and Jieun Song: no OpenAlex record lists an FSU affiliation for any candidate under these
-      names, so excluded rather than guessed. Two name-collision duplicates deliberately not summed
-      to avoid double-counting the same person: a second, much smaller "Woody G. Kim" profile (3
-      works, 9 citations, FSU-only) likely a fragment of the same Woo Gon Kim identity, and a second,
-      smaller "Sean McGinley" profile (4 works, 41 citations, same FSU+Penn State pairing) likely the
-      same person's split identity. A second "Rhett Andrew Brymer" candidate (FSU-affiliated, 854
+      McGinley (2489), Millicent Njeri/"Milly Njeri" (61), Abhinav Sharma (2390). Don Farr and
+      Danielle Park: no OpenAlex record lists an FSU affiliation for any candidate under these names,
+      so excluded there, and neither was found on Web of Science either. Jieun Song had no OpenAlex
+      match, but her Web of Science Researcher Profile resolved cleanly (found by filtering 35
+      same-name candidates to the FSU affiliation facet): h-index 1, 15 citations, 1 publication —
+      thin but genuine, added. Two name-collision duplicates deliberately not summed to avoid
+      double-counting the same person: a second, much smaller "Woody G. Kim" profile (3 works, 9
+      citations, FSU-only) likely a fragment of the same Woo Gon Kim identity, and a second, smaller
+      "Sean McGinley" profile (4 works, 41 citations, same FSU+Penn State pairing) likely the same
+      person's split identity. A second "Rhett Andrew Brymer" candidate (FSU-affiliated, 854
       citations) was excluded as a clearly different person — different given name, unrelated
-      HR-management topic area — rather than the named Robert A. Brymer.
+      HR-management topic area — rather than the named Robert A. Brymer. 61369 + 15 = 61384.
   researchFundingUSD:
     unit: USD/year
     confidence: low

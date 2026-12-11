@@ -1591,3 +1591,2178 @@ profiles:
     otherAwards: null
     asOfDate: "2026-12-11"
     source: Web of Science Core Collection
+  - programSlug: aut
+    personName: David Williamson
+    wosResearcherId: GFU-3000-2022
+    orcid: null
+    organization: Auckland University of Technology
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, History, Oncology, Government & Law]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: merged_profile_risk
+    matchNotes: "Profile correctly includes real AUT hospitality/employment research (e.g. 'So How Did We Get Here? A Historical Case Study of Migrant Employment in the New Zealand Hotel Sector', co-authored with Harris C.A., Neill Lindsay, Ravenswood Katherine, Tregidga Helen, Berno T. — all plausible AUT hospitality/business faculty, including Peter B. Kim already in this cache), but the same record also absorbs at least two unrelated co-author clusters: a paleoclimate/paleoanthropology group (Bonnefille, Brugal, Thouveny, Barboni) and an apparent oncology/immunology clinical-research group (Robins, Weng, Grino, Wu, Kirsch, Clark, Zheng) — consistent with the profile's own 'Oncology' subject-category tag, which has no legitimate connection to a hospitality/tourism researcher. Aggregate metrics (h-index 7, 140 citations) are contaminated and should not be used as-is."
+    hIndex: 7
+    totalDocuments: 19
+    publicationsIndexedInWoS: 19
+    coreCollectionPublications: 18
+    preprints: 1
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 140
+    sumTimesCitedWithoutSelfCitations: 127
+    citingArticles: 123
+    citingArticlesWithoutSelfCitations: 115
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 50, last: 11, corresponding: 39 }
+    activePublicationYears: null
+    topCoAuthors: [Harris C.A., Neill Lindsay, Erling Rasmussen, Ravenswood Katherine, Tregidga Helen]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: bournemouth
+    personName: Morris D'Cruz
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "No WoS Researcher record found under 'D'Cruz, Morris' or 'Dcruz, Morris' (tried both spellings)."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: bournemouth
+    personName: Philip Long
+    wosResearcherId: QEJ-9183-2026
+    orcid: null
+    organization: Bournemouth University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Government & Law, International Relations, Arts & Humanities - Other Topics]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean single-institution match. Organizations include the International Festivals & Events Association Europe and Leeds Beckett University, both plausible for a festivals/events-tourism academic. Co-authors (Kim Sangkyun, Morpeth Nigel D., Lorraine Brown, Robinson Mike, Thurnell-Read Thomas) are recognizable tourism/events researchers — no unrelated-field mixing found."
+    hIndex: 7
+    totalDocuments: 15
+    publicationsIndexedInWoS: 15
+    coreCollectionPublications: 15
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 322
+    sumTimesCitedWithoutSelfCitations: 316
+    citingArticles: 304
+    citingArticlesWithoutSelfCitations: 300
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 53, last: 40, corresponding: 53 }
+    activePublicationYears: null
+    topCoAuthors: [Kim Sangkyun, Morpeth Nigel D., Lorraine Brown, Ana Savinovic, Robinson Mike]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: bournemouth
+    personName: Simon Thomas
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "46 candidates for 'Thomas, Simon' on WoS; checked the full Affiliations refine facet for 'Bournemouth' — zero matches ('NO OPTIONS MATCH'). Genuine no-match, not a merge/ambiguity problem."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: bournemouth
+    personName: Richard Ward
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "41 candidates for 'Ward, Richard' on WoS; checked the full Affiliations refine facet for 'Bournemouth' — zero matches ('NO OPTIONS MATCH'). Genuine no-match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: bu-sha
+    personName: Eleni Granas
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "No WoS Researcher record found under 'Granas, Eleni' (also tried last-name-only search). Genuine no-match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: bu-sha
+    personName: Seth Gerber
+    wosResearcherId: CRW-9875-2022
+    orcid: null
+    organization: null
+    subjectCategories: [Business & Economics, Religion, Government & Law, Health Care Sciences & Services, Arts & Humanities - Other Topics]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: no_match
+    matchNotes: "Single-result auto-navigated match is a different Seth Gerber entirely: a law/Holocaust-restitution scholar (Bingham McCutchen law firm, York University Canada, University of York UK; co-authors include Michael J. Bazyler, a well-known Holocaust reparations law scholar). No connection to BU-SHA's hospitality finance faculty member — not used."
+    hIndex: 2
+    totalDocuments: 7
+    publicationsIndexedInWoS: 7
+    coreCollectionPublications: 7
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 8
+    sumTimesCitedWithoutSelfCitations: 8
+    citingArticles: 8
+    citingArticlesWithoutSelfCitations: 8
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 86, last: 14, corresponding: 57 }
+    activePublicationYears: null
+    topCoAuthors: [Largeron Nathalie, Simmons Phil, Benard Sophie, Bazyler Michael J., Heinzl Steffen]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: denver-knoebel
+    personName: Jill Zimorski
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "No WoS Researcher record found under 'Zimorski, Jill'. Genuine no-match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: denver-knoebel
+    personName: Cheri A. Young
+    wosResearcherId: GDJ-2241-2022
+    orcid: null
+    organization: University of Denver
+    subjectCategories: [Social Sciences - Other Topics, Education & Educational Research, Psychology, Sociology]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean match, University of Denver Daniels College of Business. Co-authored with David L. Corsun — Denver-Knoebel's own listed faculty member already in this program's facultyPubCitationIndex — plus other recognizable hospitality researchers (Karen L. Xie, Manisha Singal, Melissa A. Baker, Li Miao). A second WoS record exists at UNLV Harrah College (10 docs, 1981-2010) under the same name — plausibly an earlier-career split identity (same real person, not a merge with someone unrelated) rather than a different person; not summed in here to avoid double-counting an unverified link."
+    hIndex: 6
+    totalDocuments: 20
+    publicationsIndexedInWoS: 20
+    coreCollectionPublications: 8
+    preprints: 12
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 155
+    sumTimesCitedWithoutSelfCitations: 154
+    citingArticles: 153
+    citingArticlesWithoutSelfCitations: 152
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 63, last: 38, corresponding: 25 }
+    activePublicationYears: null
+    topCoAuthors: [Corsun David L., Badiah Haffejee, Xie Karen L., Singal Manisha, Hughes Karen]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: fiu-chaplin
+    personName: Ivonne Yee
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "No WoS Researcher record found under 'Yee, Ivonne'. Genuine no-match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: fiu-chaplin
+    personName: Jinlin Zhao
+    wosResearcherId: RHH-1133-2026
+    orcid: null
+    organization: Florida International University
+    subjectCategories: [Social Sciences - Other Topics]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: ambiguous
+    matchNotes: "Two candidates under this name touch FIU's Chaplin School: a clean, unambiguous record at FIU Chaplin School of Hospitality & Tourism Management but with only 1 document (2022, Consumer Behavior in Tourism and Hospitality, 3 citations) — a severe undercount of her real output; and a larger 43-document record (Puyan Community Health Service Center, Hangzhou) whose top journals mix International Journal of Contemporary Hospitality Management with petroleum chemistry and pediatrics — itself a merged/conflated profile, not safely attributable to her either. Neither candidate gives a trustworthy full picture; not promoted to scored data."
+    hIndex: 1
+    totalDocuments: 1
+    publicationsIndexedInWoS: 1
+    coreCollectionPublications: 1
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 3
+    sumTimesCitedWithoutSelfCitations: 3
+    citingArticles: 3
+    citingArticlesWithoutSelfCitations: 3
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 0, last: 100, corresponding: 0 }
+    activePublicationYears: null
+    topCoAuthors: [Lu Lan]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: fsu-dedman
+    personName: Don Farr
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "No WoS Researcher record found under 'Farr, Don'. Genuine no-match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: fsu-dedman
+    personName: Danielle Park
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "11 candidates for 'Park, Danielle' on WoS — cancer biology, engineering, medieval history, etc. — none at Florida State University or in a hospitality-adjacent field. Genuine no-match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: fsu-dedman
+    personName: Jieun Song
+    wosResearcherId: PYQ-6975-2026
+    orcid: null
+    organization: Texas A&M University System
+    subjectCategories: [Social Sciences - Other Topics]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Found by filtering the 35 'Song, Jieun' candidates to the Florida State University affiliation facet (1 match). Profile lists organization history spanning both Florida State University and Texas A&M University System — plausible for an early-career researcher transitioning institutions. Single paper (2023, Journal of Outdoor Recreation and Tourism — a tourism-adjacent field) co-authored with Michael Schuett, a parks/recreation researcher. Coherent, not contaminated, but extremely thin — likely does not capture her full output if she has since moved again."
+    hIndex: 1
+    totalDocuments: 1
+    publicationsIndexedInWoS: 1
+    coreCollectionPublications: 1
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 15
+    sumTimesCitedWithoutSelfCitations: 15
+    citingArticles: 15
+    citingArticlesWithoutSelfCitations: 15
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 100, last: 0, corresponding: 100 }
+    activePublicationYears: null
+    topCoAuthors: [Schuett Michael]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: manchester-met
+    personName: Sonia Anderson
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "2 candidates for 'Anderson, Sonia' on WoS (Oregon State University biochemist; Merseycare NHS autism-services researcher) — neither at Manchester Metropolitan University. Genuine no-match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: manchester-met
+    personName: Cara Johnson
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "8 candidates for 'Johnson, Cara' on WoS, all US-based (medicine, anthropology, biology) — none at Manchester Metropolitan University. Genuine no-match; this project's earlier note that she has 'no bio page' independently corroborated."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: manchester-met
+    personName: Chiranjeewa Atapattu
+    wosResearcherId: LZG-1075-2025
+    orcid: null
+    organization: Manchester Metropolitan University
+    subjectCategories: []
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Single exact-match, claimed/verified WoS profile confirming Manchester Metropolitan University affiliation — but 0 total documents, 0 citations, h-index 0; only 8 verified peer reviews recorded. This is a confirmed-zero for a real, correctly-identified person, not an unresolved ambiguity: she is a genuine WoS-registered researcher here with no indexed publication output yet."
+    hIndex: 0
+    totalDocuments: 0
+    publicationsIndexedInWoS: 0
+    coreCollectionPublications: 0
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 0
+    sumTimesCitedWithoutSelfCitations: 0
+    citingArticles: 0
+    citingArticlesWithoutSelfCitations: 0
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 8
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: manchester-met
+    personName: Stewart Morrell
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "No WoS Researcher record found under 'Morrell, Stewart'. Genuine no-match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: leeds-beckett
+    personName: Tian Ye
+    wosResearcherId: HGC-8039-2022
+    orcid: "0000-0001-8478-6837"
+    organization: Leeds Beckett University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Sociology, Environmental Sciences & Ecology, Transportation]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Dominant/claimed profile: 17 pubs, 2016-2025, co-authored with recognizable hospitality faculty (Anna S. Mattila, Penn State) and tourism-geography scholar Xu Honggang (Sun Yat Sen University) — clean career history (Sun Yat Sen -> Penn State -> Leeds Beckett). Two other WoS fragments exist for this name at Leeds Beckett: PMD-2590-2026 (5 docs, 2026-2027, same co-authors — confirmed duplicate/continuation of this profile, not summed to avoid double-counting) and JYQ-9369-2024 (8 docs, merged_profile_risk — mixes in an unrelated medical researcher 'Ye, Tianhang' from several Chinese hospitals; not usable)."
+    hIndex: 11
+    totalDocuments: 17
+    publicationsIndexedInWoS: 17
+    coreCollectionPublications: 17
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 351
+    sumTimesCitedWithoutSelfCitations: 345
+    citingArticles: 325
+    citingArticlesWithoutSelfCitations: 320
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 31
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 41, last: 24, corresponding: 41 }
+    activePublicationYears: "2016-2025"
+    topCoAuthors: [Mattila Anna S., Xu Honggang, Chan David, Yang Bi, Xue Joanne, Luo Anqi Angie]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: leeds-beckett
+    personName: Tim Yeardley
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero Web of Science researcher records exist for this surname at all, tried both with and without a first name."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: leeds-beckett
+    personName: Chen Zheng
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Tried both name-order variants (Last=Zheng/First=Chen gave 0 results; Last=Chen/First=Zheng gave 1,111 candidates). Neither Leeds Beckett nor any other Leeds-based institution appears anywhere in that candidate pool — confirmed via the affiliation search-within-facet returning 'no options match' for both 'Leeds Beckett' and bare 'Leeds'."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: leeds-beckett
+    personName: Getrude Poku
+    wosResearcherId: NGR-4424-2025
+    orcid: "0000-0001-9414-2701"
+    organization: University of Cape Coast
+    subjectCategories: [Business & Economics, Social Sciences - Other Topics]
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Only exact-name match found anywhere in WoS is at University of Cape Coast, Ghana — not Leeds Beckett. Treated as a different person rather than assumed to have moved, since nothing else on the profile points to Leeds Beckett."
+    hIndex: 1
+    totalDocuments: 5
+    publicationsIndexedInWoS: 3
+    coreCollectionPublications: 1
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 2
+    sumTimesCited: 19
+    sumTimesCitedWithoutSelfCitations: 19
+    citingArticles: 19
+    citingArticlesWithoutSelfCitations: 19
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 2
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: leeds-beckett
+    personName: Miju Choi
+    wosResearcherId: GXZ-8044-2022
+    orcid: "0000-0002-4581-0029"
+    organization: Gangneung-Wonju National University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Organizations list explicitly includes Leeds Beckett University, alongside Kangwon National University, Gangneung-Wonju National University (her current primary institution), Chinese University of Hong Kong, and Hong Kong Polytechnic University. Co-authored 11 docs with 'CHOI, Youngjoon' (also named on this program's faculty list, see below) and 1 doc with Rhodri Thomas (Leeds Beckett, already confirmed in this cache) — confirms a genuine Leeds Beckett affiliation during part of her career even though she has since moved on."
+    hIndex: 17
+    totalDocuments: 24
+    publicationsIndexedInWoS: 24
+    coreCollectionPublications: 24
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 1338
+    sumTimesCitedWithoutSelfCitations: 1297
+    citingArticles: 1203
+    citingArticlesWithoutSelfCitations: 1186
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 4
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: [Choi Youngjoon, Heo Cindy Yoonjoung, Law Rob, Kim Seongseop (Sam), Glyptou Kyriaki, Thomas Rhodri]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: leeds-beckett
+    personName: Youngjoon Choi
+    wosResearcherId: AHA-6059-2022
+    orcid: "0000-0001-6888-3952"
+    organization: Ewha Womans University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Sociology, Science & Technology - Other Topics]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Identity confirmed via 11 shared co-authored docs with Miju Choi (this program's other entry above). CAUTION for the program-edit decision: this profile's own Organizations list (Ewha Womans University [current], Hong Kong Polytechnic University, Pennsylvania State University, Yonsei University) does NOT include Leeds Beckett at all — he appears to have collaborated with Miju Choi while she was there but may never have held a Leeds Beckett appointment himself. This project's original named-faculty note only places him 'in a grant note,' consistent with a collaborator rather than resident faculty."
+    hIndex: 28
+    totalDocuments: 57
+    publicationsIndexedInWoS: 57
+    coreCollectionPublications: 57
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 3467
+    sumTimesCitedWithoutSelfCitations: 3413
+    citingArticles: 3061
+    citingArticlesWithoutSelfCitations: 3033
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 99
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 21, last: 32, corresponding: 40 }
+    activePublicationYears: null
+    topCoAuthors: [Kim Seongseop (Sam), Lee Choong-Ki, Choi Miju, Mehraliyev Fuad, Hickerson Benjamin]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: manipal-wgsha
+    personName: P Rajshekhar
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "2 candidates found under 'Rajshekhar, P': Patil Kanchan Rajshekhar (Central University of Karnataka, toxicology/infectious disease) and Rajshekhar Pujar Shashikant (no data). Neither is Manipal-affiliated or hospitality-adjacent."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: manipal-wgsha
+    personName: Bhasker Prabhu Narayan Matti
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero Web of Science researcher records found, tried as 'Matti, Bhasker' and as the fuller surname 'Prabhu Narayan Matti, Bhasker'."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: msu-hospitality
+    personName: Adam Roy
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "2 candidates (an orthopedic surgeon at Brigham & Women's/Harvard; a music-perception researcher at Western Ontario) — neither MSU-affiliated nor hospitality-adjacent."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: msu-hospitality
+    personName: Ariel Backus
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero Web of Science researcher records found for this name."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: msu-hospitality
+    personName: Michael Behan
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero Web of Science researcher records found for this name."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: msu-hospitality
+    personName: Jan Brintnall
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero Web of Science researcher records found for this name."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: msu-hospitality
+    personName: Richard Bruner
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero Web of Science researcher records found for this name."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: msu-hospitality
+    personName: Gregory Denton
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero Web of Science researcher records found for this name."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: msu-hospitality
+    personName: William Salem
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero Web of Science researcher records found for this name."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: msu-hospitality
+    personName: Ward Sutton
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero Web of Science researcher records found for this name."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: nkuht
+    personName: Wen-Chin Hsieh
+    wosResearcherId: CVD-2833-2022
+    orcid: null
+    organization: National Taiwan University of Science & Technology
+    subjectCategories: [Biochemistry & Molecular Biology, Toxicology, Food Science & Technology, Parasitology, Tropical Medicine]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Organizations list explicitly includes National Kaohsiung University of Hospitality & Tourism, alongside National Taiwan University of Science & Technology (current), Centers For Disease Control - Taiwan, National Taiwan University, and National Taiwan University Hospital. CAUTION: every subject category is food-science/biochemistry/toxicology/parasitology, not hospitality-management research — consistent with culinary/food-science teaching faculty at NKUHT rather than the program's core management discipline. Internally coherent, no unrelated-field mixing — just a different specialty."
+    hIndex: 6
+    totalDocuments: 12
+    publicationsIndexedInWoS: 12
+    coreCollectionPublications: 12
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 181
+    sumTimesCitedWithoutSelfCitations: 177
+    citingArticles: 174
+    citingArticlesWithoutSelfCitations: 170
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 0, last: 17, corresponding: 0 }
+    activePublicationYears: null
+    topCoAuthors: [Liu Chien-Hsin, Liu Chien-Chun, Hsiao Yung-Chin, Jau-Song Yu, Po-Jung Wang]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: nkuht
+    personName: Chi-Yang Huang
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "6 candidates under various Huang/Yuang spellings — all Taiwan-based but in engineering, fisheries/aquaculture, cancer biology, or condensed-matter physics at National Taiwan Ocean University, I-Shou University, National Taiwan University, and National Chung Cheng University. None affiliated with NKUHT."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: nyu-tisch
+    personName: Donna Kelly
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "8 candidates found; one promising on-topic match (Kelly, Donna M., University of Queensland Business School, published in Tourism Management / Marketing Intelligence & Planning) but her only organizations are University of Technology-Jamaica and University of Queensland — no NYU connection, and her co-authors (Fairley Sheranne, O'Brien Danny) are Australian sport-tourism researchers, confirming she's a different person."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: nyu-tisch
+    personName: Brian Barker
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "2 candidates (a remote-sensing scientist at University of Maryland; a pharmacotherapy researcher at East Texas A&M) — neither NYU-affiliated nor hospitality-adjacent."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: nyu-tisch
+    personName: Sean Hennessey
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "3 candidates; the closest topical match (Hennessey, Sean M., Pentara Corp / University of Prince Edward Island, published in Journal of Hospitality Marketing & Management) is itself a merged_profile_risk — mixes a PEI tourism-marketing researcher's work with an unrelated Alzheimer's-clinical-trial 'Sean Hennessey' at Pentara Corp (a clinical-trial company) — and regardless, his institution is University of Prince Edward Island, not NYU. No NYU-affiliated candidate exists."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: temple-sthm
+    personName: Betsy Barber
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "56 candidates under 'Barber, Betsy' and variants; none affiliated with Temple University. The nominal top relevance match (ResearcherID ELO-3625-2022) is a Biola University psychiatry/cardiology researcher — wrong field and wrong institution. No Temple-affiliated candidate exists among any of the 56."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: temple-sthm
+    personName: Heather Blackburn
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Only 2 candidates under this exact name: a Windber Research Institute (PA) cancer/molecular-biology researcher, and a Saint Francis Xavier University (Canada) sexual-violence-prevention advocate with 1 document. Neither is affiliated with Temple University; no match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: temple-sthm
+    personName: Debra Blair
+    wosResearcherId: ORI-4566-2025
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: claimed
+    matchConfidence: ambiguous
+    matchNotes: "2 candidates. Candidate 1 (Hampshire Cty Dialysis/Fresenius Kidney Care, MA) is clearly a different person. Candidate 2 is a claimed-but-blank profile (0 documents, 0 everything, no organization displayed) — the search results page's Affiliations facet showed exactly one 'Temple University' hit among the 2 candidates, which by elimination should be this blank profile, but the profile itself doesn't display an institution to confirm it. Even if this is the right Debra Blair, there is zero usable citation/publication data on Web of Science."
+    hIndex: 0
+    totalDocuments: 0
+    publicationsIndexedInWoS: 0
+    coreCollectionPublications: 0
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 0
+    sumTimesCitedWithoutSelfCitations: 0
+    citingArticles: 0
+    citingArticlesWithoutSelfCitations: 0
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 0
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: temple-sthm
+    personName: Lu Lu
+    wosResearcherId: AAR-8010-2021
+    orcid: "0000-0001-9852-3560"
+    organization: Temple University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Sociology, Chemistry]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Clean, single coherent profile. Organizations: Temple University, Washington State University (consistent with her top co-author Dogan Gursoy, a WSU hospitality researcher). All 64 publications are genuine hospitality/tourism-technology research (AI/robots in hospitality, home-sharing, restaurant service failure) in top-tier journals (IJHM, JHTR, IJCHM, Tourism Management). A second, separate WoS profile (RMN-7614-2026) with only 1 document was not summed in to avoid double-counting."
+    hIndex: 27
+    totalDocuments: 64
+    publicationsIndexedInWoS: 64
+    coreCollectionPublications: 64
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 4537
+    sumTimesCitedWithoutSelfCitations: 4478
+    citingArticles: 3932
+    citingArticlesWithoutSelfCitations: 3903
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 125
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 33, last: 33, corresponding: 30 }
+    activePublicationYears: "2018-2026"
+    topCoAuthors: [Dogan Gursoy, Christina G. Chi, Ruiying Cai, Tingting Zhang, Wangoo Lee, Laurie Wu, Oscar Hengxuan Chi, Rong Zou, Nathaniel Line, Xiang (Robert) Li]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: 82
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: temple-sthm
+    personName: A. Jaime Morales Jr.
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "27 candidates under 'A. J. Morales' and variants; none affiliated with Temple University. The top-relevance candidate (ResearcherID OLG-4560-2025) is an El Salvador agricultural-research institute (CENTA) author in plant genetics/food security — wrong field and wrong institution."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: temple-sthm
+    personName: Yang Yang
+    wosResearcherId: N-4296-2015
+    orcid: "0000-0001-9436-964X"
+    organization: Temple University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Sociology, Public, Environmental & Occupational Health]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Clean match: Temple University School of Sport Tourism and Hospitality Management. Largest single WoS citation find in this project's research pass to date. All recent publications are genuine tourism/hospitality research (restaurant revenue, hotel quality, tourism demand, event studies) in top journals (Tourism Management, Annals of Tourism Research, JTR, IJCHM). 2 other candidates at Temple excluded: a newer fragment profile (ResearcherID PPK-6639-2026, 5 docs, same STHM dept, likely a duplicate/continuation of this same person, not summed to avoid double-counting) and a Civil & Environmental Engineering 'Yang, Yang' (different person, different department)."
+    hIndex: 46
+    totalDocuments: 170
+    publicationsIndexedInWoS: 166
+    coreCollectionPublications: 165
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 4
+    sumTimesCited: 6910
+    sumTimesCitedWithoutSelfCitations: 6586
+    citingArticles: 5458
+    citingArticlesWithoutSelfCitations: 5342
+    awardedGrants: 0
+    editorRecords: 6
+    peerReviews: 242
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 36, last: 29, corresponding: 39 }
+    activePublicationYears: "2007-2027"
+    topCoAuthors: [Zhang Honglei, Mao Zhenxing (Eddie), Li Xiang (Robert)]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: 80
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: temple-sthm
+    personName: Xiang (Robert) Li
+    wosResearcherId: ABA-5599-2022
+    orcid: "0000-0001-6968-5958"
+    organization: Chinese University of Hong Kong
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Sociology, Government & Law]
+    claimedStatus: unclaimed_unknown
+    matchConfidence: ambiguous
+    matchNotes: "Clean, coherent profile (not a merge) — organization history is Chinese University of Hong Kong Business School (listed first, likely current), Temple University, University of South Carolina Columbia, Texas A&M, all plausible career stops for one hospitality/tourism researcher; all publications are genuine tourism/hospitality research in top journals (JTR, Tourism Management, JHTR, IJCHM). This resolves the prior OpenAlex-side exclusion, which was a genuinely different problem (that candidate mixed in Boston College and Jiangxi University of Traditional Chinese Medicine — a real merge on OpenAlex's side, confirmed not reproduced here). However: his current listed organization is CUHK, not Temple, so it's unclear whether he should still count as 'current named Temple faculty' for this file's facultyPubCitationIndex — same open question as Stephen Page at Bournemouth. Recommend the supervisor confirm current Temple STHM faculty-page listing before adding this citation count."
+    hIndex: 45
+    totalDocuments: 134
+    publicationsIndexedInWoS: 133
+    coreCollectionPublications: 129
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 1
+    sumTimesCited: 6365
+    sumTimesCitedWithoutSelfCitations: 6175
+    citingArticles: 5384
+    citingArticlesWithoutSelfCitations: 5300
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 3
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 19, last: 50, corresponding: 26 }
+    activePublicationYears: "2006-2026"
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: 83
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: temple-sthm
+    personName: Lindsey Lee
+    wosResearcherId: DVK-6570-2022
+    orcid: null
+    organization: Temple University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Psychology, Sociology]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean match. Organizations: Temple University, University of Houston, Rosen College (UCF) — a plausible hospitality-academic career path. All 26 publications are genuine hospitality/tourism research (gig workers, service industry, hospitality HR) in journals including Journal of Hospitality & Tourism Research and IJCHM. Co-authors include two other names already confirmed at Temple this pass (Xiang (Robert) Li, Lu Lu), reinforcing the match. This resolves the prior exclusion, whose only OpenAlex candidate mixed in an unrelated children's-hospital affiliation — a genuine OpenAlex-side merge not reproduced here."
+    hIndex: 16
+    totalDocuments: 26
+    publicationsIndexedInWoS: 26
+    coreCollectionPublications: 26
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 895
+    sumTimesCitedWithoutSelfCitations: 856
+    citingArticles: 761
+    citingArticlesWithoutSelfCitations: 744
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 42, last: 12, corresponding: 35 }
+    activePublicationYears: null
+    topCoAuthors: [Juan Madera, Heyao Yu, Sandra Sun-Ah Ponting, Priyanko Guchait, Ceridwyn King]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: temple-sthm
+    personName: Lindsay Martin-Bilbrey
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero results for 'Bilbrey' as a last name anywhere in Web of Science (tried both the full hyphenated surname and 'Bilbrey' alone). Consistent with this file's own note that she holds a non-doctorate degree — likely a non-research instructor with no indexed publications."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: unt-cmht
+    personName: Eliecer Vargas Ortega
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero results on Web of Science for both 'Vargas Ortega'/'Eliecer' and 'Vargas'/'Eliecer'. Consistent with this file's own note that his specific degree-granting institution/year couldn't be located — likely a practitioner/industry-background faculty member with no WoS-indexed research output."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: uwstout
+    personName: Kristal Gerdes
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "393 'Gerdes' candidates checked via the Affiliations refine facet for any UW-Stout connection ('Stout' search returned zero matching affiliations) — no match at all, consistent with this file's own prior 'not found in OpenAlex' note."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: uwstout
+    personName: John Sobota
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "126 'Sobota' candidates checked; none named John, none with any UW-Stout affiliation ('Stout' search on the Affiliations refine facet returned zero matches). Consistent with this file's own OpenAlex note that the only matching record had no affiliation data to confirm an institution match — no usable data on WoS either."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: okstate-htm
+    personName: Mark Cochran
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "51 candidates under 'Cochran, M.' and variants; none with an Oklahoma State University affiliation. The closest name match (Mark A. Cochran, Next Coast Research Group, Houston) is a computer-security researcher — wrong field and wrong institution."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: okstate-htm
+    personName: Tony Collins
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Only 6 candidates under 'Collins, Tony'; none with an Oklahoma State affiliation (De Montfort, Minho, McMaster, Schlumberger, East Carolina, Nemours Children's Health) — no match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: okstate-htm
+    personName: Matt Coyne
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "417 'Coyne' candidates checked; zero Oklahoma-affiliated results on the Affiliations refine facet ('Oklahoma' search returned no matches) and no 'Matt'/'Matthew Coyne' candidate among the top results at all — no match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: okstate-htm
+    personName: Ashley Peterson
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "10 candidates under 'Peterson, Ashley'; none with an Oklahoma State affiliation (Penn State, Western Kentucky, Tufts, Stanford, UCLA, UC Irvine, Mayo Clinic, Vancouver Coastal Health, Peloton) — no match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: okstate-htm
+    personName: Brij Thapa
+    wosResearcherId: GGB-4972-2022
+    orcid: null
+    organization: Oklahoma State University - Stillwater
+    subjectCategories: [Social Sciences - Other Topics, Environmental Sciences & Ecology, Science & Technology - Other Topics, Business & Economics, Sociology]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean match (full name Brijesh Thapa). Organizations: Oklahoma State University - Stillwater (Spears School of Business), University of Florida, Tshwane University of Technology (South Africa) — a coherent career history for a known tourism/recreation scholar. All recent publications are genuine tourism/hospitality research (Journal of Hospitality and Tourism Management, Journal of Destination Marketing & Management, Journal of Ecotourism, Journal of Heritage Tourism)."
+    hIndex: 30
+    totalDocuments: 88
+    publicationsIndexedInWoS: 88
+    coreCollectionPublications: 88
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 3147
+    sumTimesCitedWithoutSelfCitations: 3051
+    citingArticles: 2859
+    citingArticlesWithoutSelfCitations: 2812
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 19, last: 44, corresponding: 30 }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: 63
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: okstate-htm
+    personName: Steven West
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "16 candidates under 'West, Steven' and variants; none with an Oklahoma State affiliation (Memphis, Arizona, Exeter, UCL, Stony Brook, NC State, Arizona State) — no match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: umass-isenberg
+    personName: Jennifer (Jiyoon) Han
+    wosResearcherId: FAK-0066-2022
+    orcid: null
+    organization: University of Massachusetts Amherst
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean match found by searching 'Han'/'Jiyoon' rather than 'Han'/'Jennifer' (her WoS-indexed first name is Jiyoon, with Jennifer as a parenthetical). Organizations: University of Massachusetts Amherst Isenberg School of Management, Washington State University. All 4 publications are genuine hospitality research (International Journal of Hospitality Management, IJCHM, Service Industries Journal)."
+    hIndex: 3
+    totalDocuments: 4
+    publicationsIndexedInWoS: 4
+    coreCollectionPublications: 4
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 59
+    sumTimesCitedWithoutSelfCitations: 59
+    citingArticles: 59
+    citingArticlesWithoutSelfCitations: 59
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 50, last: 0, corresponding: 50 }
+    activePublicationYears: "2022-2026"
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: 90
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: usc-hrsm
+    personName: Edward Dramberger
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero results for 'Dramberger' as a last name anywhere in Web of Science. Likely a practitioner/industry-background instructor with no indexed research output."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: usc-hrsm
+    personName: George Hendry
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Only 2 candidates named 'Hendry, George', both a historical George W. Hendry with single 1934/2014 publications in Phytopathology and California History — unrelated field and era, clearly a different person. No match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: usc-hrsm
+    personName: Michael-Paul (Jack Kelly) James
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "The only 'Michael-Paul James' candidate (ResearcherID FGF-0726-2022) is itself a merged_profile_risk (Indian Space Research Organisation, mixing dermatology/veterinary/physics topics) and has no University of South Carolina affiliation regardless. None of the 5 broader 'James, M.P.' matching-profile candidates list USC either. No match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: usc-hrsm
+    personName: Chang (Evita) Ma
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "113 'Ma, Chang' candidates checked; zero University of South Carolina affiliation on the Affiliations refine facet ('South Carolina' search returned no matches). Extremely common Chinese name with no plausible hospitality-field candidate among the top results either. No match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: usc-hrsm
+    personName: Scott Smith
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "100 'Smith, Scott' candidates checked (an extremely common name — Vanderbilt, UT Southwestern, NASA, Oak Ridge, Johns Hopkins, Cleveland Clinic among the top results); zero University of South Carolina affiliation on the Affiliations refine facet. No match."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: usc-hrsm
+    personName: Scott Taylor, Jr.
+    wosResearcherId: K-1019-2019
+    orcid: "0000-0001-7811-468X"
+    organization: University of South Carolina Columbia
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Food Science & Technology, Sociology, Agriculture]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Clean match — current organization listed first is University of South Carolina Columbia. Organizations also include California State University Fullerton and University of Houston (prior career stops) and University of South Carolina System. All publications are genuine beverage-management/hospitality-adjacent research (distilled spirits regulation, craft beer purchase decisions, bourbon label design) in the journal Beverages — a strong match for USC HRSM's beverage-management focus."
+    hIndex: 8
+    totalDocuments: 24
+    publicationsIndexedInWoS: 24
+    coreCollectionPublications: 21
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 287
+    sumTimesCitedWithoutSelfCitations: 268
+    citingArticles: 262
+    citingArticlesWithoutSelfCitations: 252
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 20
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 43, last: 24, corresponding: 48 }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: 55
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
