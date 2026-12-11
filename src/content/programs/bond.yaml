@@ -94,24 +94,32 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 1625
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 2325
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API"
+      label: "OpenAlex Authors API; Web of Science Core Collection Researcher Profile for Robert Nash"
       url: https://api.openalex.org/authors
-      publisher: OpenAlex
-      asOfDate: "2026-12-02"
-    lastVerified: "2026-12-02"
+      publisher: OpenAlex; Clarivate Web of Science
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: low
     notes: >-
-      Sum of OpenAlex cited_by_count across 2 of 4 named Bond Business School faculty: Carmen Cox
-      (1625, confirmed Bond University affiliation), Mike Raybould (0, only matching record but
-      with no affiliation data to confirm institution match). Robert Nash: the only
-      Bond-listing candidate also spans many unrelated US/UK institutions, suggesting a conflated
-      multi-person profile — excluded rather than trusted. Perry Hobson: 2 candidate profiles for
-      this known tourism academic, neither listing Bond University — excluded. Bond's full staff
-      directory is behind a login-gated intranet, so this partial 4-name list isn't confirmed to
-      be the program's complete faculty roster.
+      Sum across 3 of 4 named Bond Business School faculty: Carmen Cox (1625, OpenAlex
+      cited_by_count, confirmed Bond University affiliation), Mike Raybould (0, OpenAlex, only
+      matching record but with no affiliation data to confirm institution match), Robert Nash
+      (700, Web of Science Core Collection Sum of Times Cited, ResearcherID GDN-5108-2022).
+      Nash was previously excluded: his only OpenAlex candidate spans many unrelated US/UK
+      institutions (Boston University, University of Vermont, Mercer — a philosophy-of-education
+      scholar), a genuinely conflated multi-person profile on OpenAlex's end, confirmed by
+      independently inspecting that profile's topics. His Web of Science profile is a separate,
+      clean record: 16 publications, h-index 11, every title on-topic for tourism/hospitality
+      (destination competitiveness in Malta/Cyprus, hospitality internships, backpacker tourism
+      in Scotland, wine tourism), organization history (Robert Gordon University → University of
+      Malta → Grand Valley State University → Bond University) matching this file's own
+      facultyDoctorateRate note (PhD, Robert Gordon University, 2002). 1625 + 0 + 700 = 2325.
+      Perry Hobson: 2 candidate profiles for this known tourism academic, neither listing Bond
+      University — excluded. Bond's full staff directory is behind a login-gated intranet, so
+      this partial 4-name list isn't confirmed to be the program's complete faculty roster.
   researchFundingUSD:
     unit: USD/year
     confidence: low
