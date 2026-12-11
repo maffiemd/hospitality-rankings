@@ -1,0 +1,1015 @@
+# Durable cache of raw data pulled from Web of Science Core Collection researcher
+# profiles, keyed by (program, person) — NOT part of the scored schema in
+# src/lib/schema.ts. This is upstream raw material: every time a profile is visited
+# for any reason, capture everything below in one pass so a future "what if we
+# scored X" question can be answered by reading this file instead of re-querying
+# WoS. Promoting any field here into an actual scored program metric is a
+# separate, deliberate step done in the program's own YAML file.
+#
+# Field notes:
+# - matchConfidence: confident | ambiguous | no_match | merged_profile_risk
+#   ("merged_profile_risk" = a real person's profile mixes in citations/works
+#   from a different, unrelated person — e.g. via WoS's own algorithmic author
+#   clustering; do not trust aggregate numbers on such a profile at face value)
+# - claimedStatus: claimed | unclaimed_algorithmic | unclaimed_unknown
+# - highlyCitedResearcher.years/fields: as shown on the profile's Awards section
+# - otherAwards: any named award besides HCR status found under the (often
+#   collapsed) "Show more" link in the Awards section — not reliably checked yet
+# - citationPercentile: field-and-year-normalized impact from the "Author Impact
+#   Beamplot" — distinct from a raw citation count; "medianPercentile" is the
+#   summary number shown without opening the full beamplot view
+# - authorPosition: {first, last, corresponding} as %, from the "Author Position"
+#   chart — a rough proxy for PI/lead-author vs. contributor role
+# - sumTimesCited / sumTimesCitedWithoutSelfCitations: WoS Core Collection only —
+#   NOT directly comparable to an OpenAlex cited_by_count (WoS indexes a
+#   narrower set of journals for this field; see 2026-12-10 audit finding that
+#   WoS citation totals ran lower than OpenAlex in 16 of 18 clean matches)
+
+schemaVersion: 1
+lastUpdated: "2026-12-10"
+profiles:
+  - programSlug: aut
+    personName: Peter B. Kim
+    wosResearcherId: FXC-1038-2022
+    orcid: null
+    organization: Auckland University of Technology
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Sociology, Psychology]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Single clean AUT-affiliated match (Sch Hospitality & Tourism); co-authors include David Williamson, also on this program's roster"
+    hIndex: 26
+    totalDocuments: 76
+    publicationsIndexedInWoS: 76
+    coreCollectionPublications: 76
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 2054
+    sumTimesCitedWithoutSelfCitations: 1946
+    citingArticles: 1879
+    citingArticlesWithoutSelfCitations: 1831
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 11, last: 47, corresponding: 53 }
+    activePublicationYears: "2009-2027"
+    topCoAuthors: [Zhu Dan, Park In-Jo, Kim Chloe S, Doan Tin, Lin Brian]
+    existingFileCitationCount: 4630
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: bond
+    personName: Carmen Cox
+    wosResearcherId: DVU-7014-2022
+    orcid: null
+    organization: Bond University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Communication, Computer Science, Information Science & Library Science]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Single clean Bond Business School match"
+    hIndex: 9
+    totalDocuments: 14
+    publicationsIndexedInWoS: 14
+    coreCollectionPublications: 14
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 545
+    sumTimesCitedWithoutSelfCitations: 540
+    citingArticles: 533
+    citingArticlesWithoutSelfCitations: 528
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 36, last: 29, corresponding: 36 }
+    activePublicationYears: "2008-2022"
+    topCoAuthors: [Buultjens Jeremy, Sellitto Carmine, Burgess Stephen, Bingley Scott, Harrison Jennifer L]
+    existingFileCitationCount: 1625
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: bond
+    personName: Robert Nash
+    wosResearcherId: GDN-5108-2022
+    orcid: null
+    organization: Bond University
+    subjectCategories: [Social Sciences - Other Topics, Education & Educational Research, Environmental Sciences & Ecology, Business & Economics, Geography]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "New lead: this project's OpenAlex research previously excluded this name as a 'conflated multi-person profile'. The WoS profile is clean and coherent (Bond, University of Malta, Grand Valley State, Robert Gordon University, all plausible for a mobile tourism academic), with no unrelated-field mixing. Recommend re-evaluating the exclusion."
+    hIndex: 11
+    totalDocuments: 16
+    publicationsIndexedInWoS: 16
+    coreCollectionPublications: 16
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 699
+    sumTimesCitedWithoutSelfCitations: 694
+    citingArticles: 670
+    citingArticlesWithoutSelfCitations: 666
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 19, last: 56, corresponding: 75 }
+    activePublicationYears: null
+    topCoAuthors: [Stansbie Paul, Azzopardi Ernest A F, Sylvie Davies, Thyne Maree, Leith Craig]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: bournemouth
+    personName: Dimitrios Buhalis
+    wosResearcherId: C-2045-2008
+    orcid: "0000-0001-9148-6090"
+    organization: Bournemouth University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Computer Science, Sociology]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Confirmed Highly Cited Researcher; largest single contributor in Bournemouth's roster. Profile shows no co-authors list or author-position chart in the view captured."
+    hIndex: 74
+    totalDocuments: 254
+    publicationsIndexedInWoS: 234
+    coreCollectionPublications: 232
+    preprints: 1
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 20
+    sumTimesCited: 29165
+    sumTimesCitedWithoutSelfCitations: 28283
+    citingArticles: 20254
+    citingArticlesWithoutSelfCitations: 20079
+    awardedGrants: 0
+    editorRecords: 2327
+    peerReviews: 411
+    highlyCitedResearcher: { isHCR: true, years: [2022, 2021], fields: [Social Sciences] }
+    authorPosition: null
+    activePublicationYears: null
+    topCoAuthors: null
+    existingFileCitationCount: 84408
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: bu-sha
+    personName: Makarand Mody
+    wosResearcherId: AAC-7365-2020
+    orcid: "0000-0001-5775-5293"
+    organization: Boston University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Sociology, Science & Technology - Other Topics]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Clean single BU match, ORCID-verified"
+    hIndex: 31
+    totalDocuments: 60
+    publicationsIndexedInWoS: 60
+    coreCollectionPublications: 60
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 3228
+    sumTimesCitedWithoutSelfCitations: 3062
+    citingArticles: 2542
+    citingArticlesWithoutSelfCitations: 2495
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 202
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: null
+    activePublicationYears: null
+    topCoAuthors: null
+    existingFileCitationCount: 5374
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: cornell-sha
+    personName: Lei Yu
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: null
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "657 WoS profiles for this extremely common name; none Cornell-affiliated. Narrowed the Affiliations refine-facet to 'Cornell' directly — zero matches."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: null
+    authorPosition: null
+    activePublicationYears: null
+    topCoAuthors: null
+    existingFileCitationCount: 43807
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: cpp-collins
+    personName: Wan Yang
+    wosResearcherId: N-9498-2015
+    orcid: null
+    organization: California State Polytechnic University Pomona
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Sociology, Transportation]
+    claimedStatus: unclaimed_unknown
+    matchConfidence: confident
+    matchNotes: "Clean Cal Poly Pomona Collins College match"
+    hIndex: 24
+    totalDocuments: 50
+    publicationsIndexedInWoS: 47
+    coreCollectionPublications: 46
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 3
+    sumTimesCited: 1858
+    sumTimesCitedWithoutSelfCitations: 1802
+    citingArticles: 1640
+    citingArticlesWithoutSelfCitations: 1619
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 2
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: null
+    activePublicationYears: null
+    topCoAuthors: null
+    existingFileCitationCount: 3356
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: denver-knoebel
+    personName: H. G. Parsa
+    wosResearcherId: FRI-4216-2022
+    orcid: null
+    organization: University of Denver
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Sociology, Education & Educational Research, Environmental Sciences & Ecology]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean University of Denver Lodging Management match; co-authors with Vanja Bogicevic (NYU) and Cihan Cobanoglu, both relevant to this dataset"
+    hIndex: 19
+    totalDocuments: 42
+    publicationsIndexedInWoS: 42
+    coreCollectionPublications: 42
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 1310
+    sumTimesCitedWithoutSelfCitations: 1296
+    citingArticles: 1258
+    citingArticlesWithoutSelfCitations: 1247
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 17, last: 48, corresponding: 50 }
+    activePublicationYears: "1998-2026"
+    topCoAuthors: [Bujisic Milos, Hu Hsin-Hui (Sunny), Nusair Khaldoon, van der Rest Jean-Pierre, Smith Scott J]
+    existingFileCitationCount: 4918
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: ehl
+    personName: Christophe Schmitt
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: null
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "7 WoS profiles for this name; none at EHL. Closest candidates: Universite de Lorraine (entrepreneurship/business, Nancy/Metz) and Nestle Research (food science, Switzerland) -- plausible adjacent fields but confirmed-wrong institution, not used."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: null
+    authorPosition: null
+    activePublicationYears: null
+    topCoAuthors: null
+    existingFileCitationCount: 9395
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: griffith
+    personName: Susanne Becken
+    wosResearcherId: AFK-2875-2022
+    orcid: "0000-0002-3348-2750"
+    organization: Griffith University
+    subjectCategories: [Social Sciences - Other Topics, Environmental Sciences & Ecology, Science & Technology - Other Topics, Business & Economics, Sociology]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Clean Griffith match, ORCID-verified"
+    hIndex: 53
+    totalDocuments: 163
+    publicationsIndexedInWoS: 163
+    coreCollectionPublications: 163
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 8388
+    sumTimesCitedWithoutSelfCitations: 7888
+    citingArticles: 6362
+    citingArticlesWithoutSelfCitations: 6232
+    awardedGrants: 2
+    editorRecords: 1
+    peerReviews: 260
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: null
+    activePublicationYears: null
+    topCoAuthors: null
+    existingFileCitationCount: 12584
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: jcu
+    personName: Gianna Moscardo
+    wosResearcherId: M-4561-2015
+    orcid: null
+    organization: James Cook University
+    subjectCategories: [Social Sciences - Other Topics, Sociology, Environmental Sciences & Ecology, Business & Economics, Science & Technology - Other Topics]
+    claimedStatus: unclaimed_unknown
+    matchConfidence: confident
+    matchNotes: "Clean JCU match (College of Business, Law and Governance)"
+    hIndex: 33
+    totalDocuments: 118
+    publicationsIndexedInWoS: 118
+    coreCollectionPublications: 118
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 3997
+    sumTimesCitedWithoutSelfCitations: 3816
+    citingArticles: 3434
+    citingArticlesWithoutSelfCitations: 3378
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 0
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 54, last: 19, corresponding: 55 }
+    activePublicationYears: null
+    topCoAuthors: [Murphy Laurie, Benckendorff Pierre, Pearce Philip, Hughes Karen, Haipeng Jin]
+    existingFileCitationCount: 14530
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: jmu-hart
+    personName: Tony Kim (Tony Joo Ho Kim)
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: null
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "No WoS profile found under 'Kim, Tony Joo Ho' or 'Kim, Tony' at JMU or elsewhere. OpenAlex itself also could not resolve a single value for this name (two near-duplicate JMU records, 53 and 58 citations, excluded as a likely split identity rather than summed)."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: null
+    authorPosition: null
+    activePublicationYears: null
+    topCoAuthors: null
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: jwu-hospitality
+    personName: Isaac Sakyi Damoah
+    wosResearcherId: CLQ-7156-2022
+    orcid: null
+    organization: Bournemouth University
+    subjectCategories: [Business & Economics, Engineering, Environmental Sciences & Ecology, Construction & Building Technology, Science & Technology - Other Topics]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: ambiguous
+    matchNotes: "Only confirmed WoS profile shows Bournemouth University, 2017-2022, no JWU affiliation visible at all -- plausibly the same person in an earlier career phase (not yet at JWU), or possibly a different person; not confirmed either way. This project's own JWU file notes cross-check him against a Liverpool John Moores PhD, which this profile's 'Organizations' list also includes, as corroborating evidence."
+    hIndex: 12
+    totalDocuments: 17
+    publicationsIndexedInWoS: 17
+    coreCollectionPublications: 17
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 622
+    sumTimesCitedWithoutSelfCitations: 611
+    citingArticles: 576
+    citingArticlesWithoutSelfCitations: 566
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 65, last: 18, corresponding: 71 }
+    activePublicationYears: "2017-2022"
+    topCoAuthors: [Ayakwah Anthony, Tingbani Ishmael, Akwei Cynthia, Kumi Desmond Kwadjo, Amoako Isaac Oduro]
+    existingFileCitationCount: 933
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: kyunghee
+    personName: Chulmo Koo
+    wosResearcherId: Q-4573-2018
+    orcid: null
+    organization: Kyung Hee University
+    subjectCategories: [Social Sciences - Other Topics, Computer Science, Business & Economics, Information Science & Library Science, Environmental Sciences & Ecology]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Confirmed Highly Cited Researcher; dense co-author network overlapping Dimitrios Buhalis (this dataset's other HCR), Cihan Cobanoglu, Fevzi Okumus, Dogan Gursoy, Rob Law"
+    hIndex: 43
+    totalDocuments: 150
+    publicationsIndexedInWoS: 150
+    coreCollectionPublications: 150
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 6989
+    sumTimesCitedWithoutSelfCitations: 6785
+    citingArticles: 5707
+    citingArticlesWithoutSelfCitations: 5619
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 0
+    highlyCitedResearcher: { isHCR: true, years: [2026, 2025], fields: [Social Sciences] }
+    authorPosition: null
+    activePublicationYears: "2004-2027"
+    topCoAuthors: [Chung Namho, Kim Jungkeun, Shin Seunghun, Yhee Yerin, Lee Eunji]
+    existingFileCitationCount: 16407
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: leeds-beckett
+    personName: Rhodri Thomas
+    wosResearcherId: DVR-4288-2022
+    orcid: null
+    organization: Leeds Beckett University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Education & Educational Research, Science & Technology - Other Topics]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean Leeds Beckett match; co-authors with Xavier Font (this dataset's Surrey entry) and Stephen Page (a name Bournemouth excluded as merge-contaminated -- worth independent follow-up)"
+    hIndex: 16
+    totalDocuments: 61
+    publicationsIndexedInWoS: 61
+    coreCollectionPublications: 61
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 1353
+    sumTimesCitedWithoutSelfCitations: 1274
+    citingArticles: 1132
+    citingArticlesWithoutSelfCitations: 1102
+    awardedGrants: 2
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 67, last: 21, corresponding: 69 }
+    activePublicationYears: "1993-2024"
+    topCoAuthors: [Font Xavier, Wood Emma Harriet, Thomas Huw, Hahm Jeeyeon Jeannie, Koens Ko]
+    existingFileCitationCount: 3887
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: les-roches
+    personName: Rui Pinho
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: null
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "6 WoS profiles for this name; none at Les Roches or in hospitality. The two real candidates are earthquake engineering (University of Pavia, 124 docs) and pharmaceutical sciences (Lisbon, 12 docs) -- raises real doubt about whether the OpenAlex match (8,387 citations) is actually the right person."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: null
+    authorPosition: null
+    activePublicationYears: null
+    topCoAuthors: null
+    existingFileCitationCount: 8387
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: manchester-met
+    personName: Christopher Mitchell
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: null
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "28 WoS profiles for this name; none at Manchester Metropolitan University. Confirms this is a genuine cross-database negative, not just an OpenAlex gap."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: null
+    authorPosition: null
+    activePublicationYears: null
+    topCoAuthors: null
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: manipal-wgsha
+    personName: Vidya Patwardhan
+    wosResearcherId: FPH-3762-2022
+    orcid: null
+    organization: Manipal Academy of Higher Education (MAHE)
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Information Science & Library Science, Biochemistry & Molecular Biology, Cell Biology]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean MAHE match; co-authors with Rajasekharan Pillai K and Senthilkumaran Piramanayagam, both already on this program's roster -- cross-corroborates both"
+    hIndex: 10
+    totalDocuments: 17
+    publicationsIndexedInWoS: 17
+    coreCollectionPublications: 17
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 625
+    sumTimesCitedWithoutSelfCitations: 620
+    citingArticles: 612
+    citingArticlesWithoutSelfCitations: 608
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 35, last: 41, corresponding: 18 }
+    activePublicationYears: null
+    topCoAuthors: [Mallya Jyothi, Chowdhury Mesbahuddin, Payini Valsaraj, Prayag Girish, Woosnam Kyle]
+    existingFileCitationCount: 1178
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: msu-hospitality
+    personName: Bonnie J. Knutson
+    wosResearcherId: CZX-1809-2022
+    orcid: null
+    organization: Michigan State University's Broad College of Business
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Nuclear Science & Technology, Sociology, Chemistry]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean MSU match; co-authors with JaeMin Cha, also on this program's roster. Largest WoS-vs-OpenAlex gap found in this audit (~8x)."
+    hIndex: 11
+    totalDocuments: 19
+    publicationsIndexedInWoS: 19
+    coreCollectionPublications: 19
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 484
+    sumTimesCitedWithoutSelfCitations: 476
+    citingArticles: 460
+    citingArticlesWithoutSelfCitations: 454
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 26, last: 32, corresponding: 21 }
+    activePublicationYears: null
+    topCoAuthors: [Cha Jaemin, Kim MiRan, Beck Jeffrey, Kim SeungHyun James, Harris R Alan]
+    existingFileCitationCount: 3855
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: must-macau
+    personName: Jinkyung Jenny Kim
+    wosResearcherId: ABK-7005-2022
+    orcid: "0000-0002-1704-3272"
+    organization: Macau University of Science and Technology
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Science & Technology - Other Topics, Public, Environmental & Occupational Health]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Clean MUST Faculty of Hospitality and Tourism Management match, ORCID-verified. 135 peer reviews is unusually high for an otherwise-typical profile, suggesting partial claiming/self-reporting."
+    hIndex: 34
+    totalDocuments: 93
+    publicationsIndexedInWoS: 93
+    coreCollectionPublications: 93
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 3446
+    sumTimesCitedWithoutSelfCitations: 3251
+    citingArticles: 2576
+    citingArticlesWithoutSelfCitations: 2506
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 135
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: null
+    activePublicationYears: "2018-2026"
+    topCoAuthors: null
+    existingFileCitationCount: 5457
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: nyu-tisch
+    personName: Vanja Bogicevic
+    wosResearcherId: AAB-7007-2019
+    orcid: "0000-0002-3354-910X"
+    organization: New York University
+    subjectCategories: [Business & Economics, Social Sciences - Other Topics, Environmental Sciences & Ecology, Transportation, Sociology]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Clean NYU match, ORCID-verified; also appears as a co-author on H.G. Parsa's (Denver) profile"
+    hIndex: 16
+    totalDocuments: 21
+    publicationsIndexedInWoS: 20
+    coreCollectionPublications: 20
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 1
+    sumTimesCited: 1793
+    sumTimesCitedWithoutSelfCitations: 1787
+    citingArticles: 1685
+    citingArticlesWithoutSelfCitations: 1680
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 0
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: null
+    activePublicationYears: null
+    topCoAuthors: null
+    existingFileCitationCount: 3485
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: oxford-brookes
+    personName: Peter Lugosi
+    wosResearcherId: GAH-4500-2022
+    orcid: null
+    organization: Oxford Brookes University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Sociology, Environmental Sciences & Ecology, Geography]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean Oxford Brookes Business School match; prior Bournemouth affiliation reflects a career move, not a discrepancy with this dataset's Bournemouth entry"
+    hIndex: 27
+    totalDocuments: 76
+    publicationsIndexedInWoS: 76
+    coreCollectionPublications: 76
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 2437
+    sumTimesCitedWithoutSelfCitations: 2239
+    citingArticles: 2003
+    citingArticlesWithoutSelfCitations: 1945
+    awardedGrants: 1
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 50, last: 21, corresponding: 68 }
+    activePublicationYears: "2005-2026"
+    topCoAuthors: null
+    existingFileCitationCount: 3684
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: penn-state-shm
+    personName: Anna S. Mattila
+    wosResearcherId: AAA-2462-2021
+    orcid: "0000-0001-8872-5521"
+    organization: Pennsylvania State University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Sociology, Psychology, Environmental Sciences & Ecology]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Confirmed Highly Cited Researcher (Cross-Field category, distinct from the Social Sciences category this dataset's other two HCRs carry)"
+    hIndex: 62
+    totalDocuments: 294
+    publicationsIndexedInWoS: 294
+    coreCollectionPublications: 294
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 14876
+    sumTimesCitedWithoutSelfCitations: 14340
+    citingArticles: 11706
+    citingArticlesWithoutSelfCitations: 11504
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 24
+    highlyCitedResearcher: { isHCR: true, years: [2026], fields: [Cross-Field] }
+    authorPosition: null
+    activePublicationYears: null
+    topCoAuthors: null
+    existingFileCitationCount: 27897
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: polyu-shtm
+    personName: Haiyan Song
+    wosResearcherId: null
+    orcid: null
+    organization: "Fudan University School of Management (largest candidate profile, contaminated) / Hong Kong Polytechnic University (clean but tiny fragment)"
+    subjectCategories: null
+    claimedStatus: unclaimed_unknown
+    matchConfidence: merged_profile_risk
+    matchNotes: "The largest, right-field candidate profile (345 docs, Journal of Travel Research/Annals of Tourism Research, Fudan University) is itself merged with a different name ('Shen, Shujie') per WoS's own published-names list. A second, cleanly PolyU-labeled profile exists but is only 5 small recent docs (2021-2027) -- too small a fragment to represent her true total. Neither figure is usable without further disambiguation work (e.g. WoS's Merge Records tool)."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: 1
+    peerReviews: 75
+    highlyCitedResearcher: null
+    authorPosition: null
+    activePublicationYears: "1998-2026"
+    topCoAuthors: null
+    existingFileCitationCount: 19417
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: purdue-htm
+    personName: SooCheong (Shawn) Jang
+    wosResearcherId: L-3880-2019
+    orcid: null
+    organization: Purdue University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Sociology, International Relations]
+    claimedStatus: unclaimed_unknown
+    matchConfidence: confident
+    matchNotes: "Clean main Purdue profile (1 of 4 WoS records for this name, the other 3 being small fragments at the same or a prior institution). Dense co-author overlap with Heesup Han (Sejong, this dataset's third HCR... actually second), H.G. Parsa (Denver), Alastair Morrison, Xinran Lehto (also Purdue), and Seul Ki Lee (flagged elsewhere in this audit as having a possible WoS identity-collision at Kwangwoon University -- his co-authorship here is a data point suggesting the Kwangwoon affiliation may be a WoS tagging error rather than a different person)."
+    hIndex: 53
+    totalDocuments: 213
+    publicationsIndexedInWoS: 213
+    coreCollectionPublications: 213
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 12245
+    sumTimesCitedWithoutSelfCitations: 11925
+    citingArticles: 9666
+    citingArticlesWithoutSelfCitations: 9534
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 0
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: null
+    activePublicationYears: "2002-2026"
+    topCoAuthors: [Park Kwangmin, Lee Seul Ki, Kim DongHee, Jeong EunHa, Tang Chun-Hung (Hugo)]
+    existingFileCitationCount: 24689
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: surrey-htm
+    personName: Karen Kelly
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: null
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "14 WoS profiles for this name; all are medical/biomedical fields (oncology, cardiology, neurology, etc.), none at Surrey or in hospitality/tourism. This program's OpenAlex figure for her (21,066 citations, the single largest contributor in the file) is a strong false-positive/merge candidate worth independent follow-up."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: null
+    authorPosition: null
+    activePublicationYears: null
+    topCoAuthors: null
+    existingFileCitationCount: 21066
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: taylors
+    personName: Soo Yee Lee
+    wosResearcherId: AAK-4427-2020
+    orcid: "0000-0002-2997-7910"
+    organization: "Universiti Putra Malaysia (primary); Taylor's University Faculty of Social Sciences and Leisure Management (listed as secondary org)"
+    subjectCategories: [Chemistry, Biochemistry & Molecular Biology, Food Science & Technology, Plant Sciences, Pharmacology & Pharmacy]
+    claimedStatus: claimed
+    matchConfidence: merged_profile_risk
+    matchNotes: "ORCID-verified, but every co-author and subject category is food-chemistry/pharmacology at Universiti Putra Malaysia -- nothing hospitality- or leisure-management-related despite Taylor's University appearing as a secondary org. Likely either a different, same-named 'Soo Yee Lee' or an erroneous institutional cross-tag on her profile; probably not this program's Faculty of Social Sciences and Leisure Management researcher."
+    hIndex: 18
+    totalDocuments: 30
+    publicationsIndexedInWoS: 29
+    coreCollectionPublications: 29
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 1
+    sumTimesCited: 700
+    sumTimesCitedWithoutSelfCitations: 664
+    citingArticles: 624
+    citingArticlesWithoutSelfCitations: 609
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 1
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 17, last: 0, corresponding: 3 }
+    activePublicationYears: "2016-2025"
+    topCoAuthors: [Shaari Khozirah, Che Zain Mohamad Shazeli, Abas Faridah, Ismail Intan Safinar, Mediani Ahmed]
+    existingFileCitationCount: 797
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: udel-hrim
+    personName: Matthew Robinson
+    wosResearcherId: HOO-9816-2023
+    orcid: null
+    organization: "University of Delaware, Sport Management Program"
+    subjectCategories: [Social Sciences - Other Topics]
+    claimedStatus: unclaimed_unknown
+    matchConfidence: ambiguous
+    matchNotes: "Only WoS match at University of Delaware is tagged 'Sport Management Program,' not Hotel/Restaurant/Institutional Management; top journals (Journal of Sport Management, International Journal of Sports Marketing & Sponsorship) confirm a different department. Did not open the full profile since the department mismatch was already disqualifying -- only the results-list summary was captured, so most fields below are unavailable."
+    hIndex: null
+    totalDocuments: 6
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: null
+    authorPosition: null
+    activePublicationYears: "2005-2016"
+    topCoAuthors: null
+    existingFileCitationCount: 5207
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: uh-hilton
+    personName: Ki-Joon Back
+    wosResearcherId: EMJ-6008-2022
+    orcid: null
+    organization: University of Houston
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Psychology, Sociology, Environmental Sciences & Ecology]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean University of Houston Conrad N. Hilton College match; dense co-author overlap with Heesup Han (this dataset's Sejong HCR), WooMi Jo Phillips (Guelph), Tarik Dogru (FSU), and Namho Chung (Kyung Hee)"
+    hIndex: 39
+    totalDocuments: 100
+    publicationsIndexedInWoS: 100
+    coreCollectionPublications: 100
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 4018
+    sumTimesCitedWithoutSelfCitations: 3914
+    citingArticles: 3470
+    citingArticlesWithoutSelfCitations: 3422
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 12, last: 50, corresponding: 10 }
+    activePublicationYears: null
+    topCoAuthors: [Lee Choong-Ki, Ahn Jiseon, Lee Minwoo, Shin Minjung, park jungkun]
+    existingFileCitationCount: 7053
+    existingFileCitationSource: OpenAlex
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
