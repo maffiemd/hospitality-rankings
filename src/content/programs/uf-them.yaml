@@ -97,23 +97,28 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 37827
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 39843
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API"
+      label: "OpenAlex Authors API; Web of Science Core Collection Researcher Profile for Jinwon Kim"
       url: https://api.openalex.org/authors
-      publisher: OpenAlex
-      asOfDate: "2026-12-02"
-    lastVerified: "2026-12-02"
+      publisher: OpenAlex; Clarivate Web of Science
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: medium
     notes: >-
       Sum of OpenAlex cited_by_count across 7 of 8 named THEM faculty: Rachel J.C. Fu (225),
       Heather Gibson (13561, picked from 20 same-name candidates by UF affiliation match),
       Svetlana Stepchenkova (8751), Andrei Kirilenko (5370), Oscar (Hengxuan) Chi (5666), Nasim
-      Binesh (0), Yao-Chin Wang (4254). Jinwon Kim: 54 same-name candidates with scattered,
-      apparently-conflated affiliation histories — excluded as ambiguous rather than guessed. The
-      department's faculty page had a "Load More" control, so this list may not be the complete
-      current roster — partial-roster sum, not a full department total.
+      Binesh (0), Yao-Chin Wang (4254). Jinwon Kim's 54 same-name OpenAlex candidates had
+      scattered, apparently-conflated affiliation histories — excluded there as ambiguous rather
+      than guessed. His Web of Science Researcher Profile (ResearcherID GEI-5683-2022) resolves
+      this cleanly instead, despite the same 91-candidate name collision on WoS's side: a single
+      coherent career history (Kyung Hee University to Florida), h-index 27, 2,016 citations, 80
+      publications — the largest single addition from this project's Web of Science work so far.
+      13561 + 8751 + 5370 + 5666 + 4254 + 225 + 0 + 2016 = 39843. The department's faculty page
+      had a "Load More" control, so this list may not be the complete current roster — partial-
+      roster sum, not a full department total.
   researchFundingUSD:
     unit: USD/year
     confidence: low

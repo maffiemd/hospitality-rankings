@@ -69,23 +69,25 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 9997
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 10617
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API"
+      label: "OpenAlex Authors API; Web of Science Core Collection Researcher Profile for Patrick Lee"
       url: https://api.openalex.org/authors
-      publisher: OpenAlex
-      asOfDate: "2026-12-02"
-    lastVerified: "2026-12-02"
+      publisher: OpenAlex; Clarivate Web of Science
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: medium
     notes: >-
       Sum of OpenAlex cited_by_count across 6 of 7 named Collins College faculty (names found via
       the college's own bios/ pages): Ben Dewald (536), Myong Jae Lee (4615), Michelle "Myongjee"
       Yoo (779), Lea R. Dopson (538), Li Ge (173), Wan Yang (3356), all with confirmed Cal Poly
-      Pomona affiliation. Patrick Lee: 3 distinct OpenAlex records (297/327/27 citations) all show
-      Cal Poly Pomona but can't be disambiguated as the specific Collins College DBA professor —
-      excluded rather than guessed. Partial-roster sum, not a confirmed complete department
-      total.
+      Pomona affiliation. Patrick Lee's 3 distinct OpenAlex records (297/327/27 citations) all show
+      Cal Poly Pomona but couldn't be disambiguated as the specific Collins College DBA professor —
+      excluded there. His Web of Science Researcher Profile (ResearcherID KVG-7429-2024) is a
+      single clean match instead: h-index 13, 620 citations, 24 publications, on-topic journals —
+      added. 536 + 4615 + 779 + 538 + 173 + 3356 + 620 = 10617. Partial-roster sum (7 of 7 now
+      sourced), not independently confirmed as a complete department total beyond these 7 names.
   researchFundingUSD:
     unit: USD/year
     confidence: low

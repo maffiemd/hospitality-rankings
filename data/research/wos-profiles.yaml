@@ -26,7 +26,7 @@
 #   WoS citation totals ran lower than OpenAlex in 16 of 18 clean matches)
 
 schemaVersion: 1
-lastUpdated: "2026-12-10"
+lastUpdated: "2026-12-11"
 profiles:
   - programSlug: aut
     personName: Peter B. Kim
@@ -1012,4 +1012,582 @@ profiles:
     citationPercentile: null
     otherAwards: null
     asOfDate: "2026-12-10"
+    source: Web of Science Core Collection
+
+  - programSlug: bond
+    personName: Perry Hobson
+    wosResearcherId: CWA-0321-2022
+    orcid: null
+    organization: Southern Cross University
+    subjectCategories: [Social Sciences - Other Topics, Education & Educational Research, Business & Economics, Environmental Sciences & Ecology, Public Administration]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: no_match
+    matchNotes: "Only candidate profile found; lists Southern Cross University, Int Ctr Excellence Tourism & Hospitality Educ, and Acadia University — no Bond University affiliation anywhere. Only 6 docs/h-index 2, implausibly small for this well-known senior tourism academic, so likely a fragment of his identity rather than his main record. Does not resolve the original exclusion (2 OpenAlex candidates, neither listing Bond)."
+    hIndex: 2
+    totalDocuments: 6
+    publicationsIndexedInWoS: 6
+    coreCollectionPublications: 6
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 24
+    sumTimesCitedWithoutSelfCitations: 24
+    citingArticles: 24
+    citingArticlesWithoutSelfCitations: 24
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 33, last: 67, corresponding: 33 }
+    activePublicationYears: null
+    topCoAuthors: [Gu Huimin, Prideaux Bruce, Dwyer Larry, Braithwaite Richard, King Brian Edward Melville]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: bournemouth
+    personName: Shuang Cang
+    wosResearcherId: EQK-3732-2022
+    orcid: null
+    organization: Brunel University
+    subjectCategories: [General & Internal Medicine, Paleontology, Psychology, Public Environmental & Occupational Health, Physical Geography]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: no_match
+    matchNotes: "2 candidates found (Nottingham Trent University/automation-control, 71 docs; Brunel University, this one, 10 docs). Neither lists Bournemouth as an organization, and this Brunel profile's own subject mix (medicine/paleontology/psychology/geography) looks like its own internal merge of unrelated 'Shuang/Shuangxin Cang' identities. 'Bournemouth Univ' appears once in the affiliation refine facet across both candidates but neither profile's organization line shows it. Confirms original exclusion."
+    hIndex: 7
+    totalDocuments: 10
+    publicationsIndexedInWoS: 10
+    coreCollectionPublications: 10
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 304
+    sumTimesCitedWithoutSelfCitations: 302
+    citingArticles: 296
+    citingArticlesWithoutSelfCitations: 294
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 30, last: 10, corresponding: 20 }
+    activePublicationYears: null
+    topCoAuthors: [Li T G, Liu Z X, Sun Tao, Shu-E Zhang, Hisrich Robert D.]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: bournemouth
+    personName: Jonathan Edwards
+    wosResearcherId: MJZ-1836-2025
+    orcid: null
+    organization: Bournemouth University
+    subjectCategories: [Business & Economics, Social Sciences - Other Topics, Psychology, Agriculture]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: merged_profile_risk
+    matchNotes: "Clean single-institution match (Bournemouth University Business School), but the 15 documents split into at least 3 unrelated research threads under one WoS record: (1) tourism/hospitality papers with Moital/Vaughan/Wilkes (Turkmenistan tourism, Bournemouth-area tourism knowledge networks, backpacker/garden-visiting research, Portuguese hotels, e-commerce in travel) totaling ~129 of the 215 sum-cited; (2) financial-services compliance papers with Wolfe (Journal of Financial Regulation and Compliance x3, Corporate Governance review) totaling ~42; (3) one unrelated organizational-behavior/product-recall paper with Munyon/Jenkins/Harvey (44 citations alone). Could be one person's early-career field shift, or two+ different 'Jonathan Edwards' at the same Business School merged by WoS's algorithm — not confident either way. Do not use the 215 total at face value; if promoted, only the tourism-cluster subtotal (~129) would be defensible."
+    hIndex: 8
+    totalDocuments: 15
+    publicationsIndexedInWoS: 15
+    coreCollectionPublications: 15
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 215
+    sumTimesCitedWithoutSelfCitations: 212
+    citingArticles: 210
+    citingArticlesWithoutSelfCitations: 207
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 40, last: 33, corresponding: 33 }
+    activePublicationYears: null
+    topCoAuthors: [Moital Miguel, Vaughan Roger, Wolfe Simon, Vaughan David Roger, Wilkes Keith]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: bournemouth
+    personName: Stephen Page
+    wosResearcherId: KHC-1708-2024
+    orcid: null
+    organization: University of Hertfordshire
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Geography, Geriatrics & Gerontology]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "This is the well-known tourism scholar Stephen J. Page — profile is clean and coherent (no field mixing): organization history runs Bournemouth University -> University of Stirling -> Massey University -> London Metropolitan -> Canterbury Christ Church -> University of Hertfordshire (current), plus industry/policy affiliations (VisitScotland, UNWTO, OECD). Not a merge; the reason to exclude from Bournemouth's current roster is simply that his current WoS-listed institution is Hertfordshire, not Bournemouth — he is no longer there. Not usable for Bournemouth's facultyPubCitationIndex regardless."
+    hIndex: 40
+    totalDocuments: 136
+    publicationsIndexedInWoS: 136
+    coreCollectionPublications: 136
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 6290
+    sumTimesCitedWithoutSelfCitations: 6087
+    citingArticles: 5455
+    citingArticlesWithoutSelfCitations: 5398
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 49, last: 32, corresponding: 61 }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: bournemouth
+    personName: Derek Robbins
+    wosResearcherId: FSU-0273-2022
+    orcid: null
+    organization: University of East London
+    subjectCategories: [Sociology, Social Sciences - Other Topics, Philosophy, Business & Economics, Environmental Sciences & Ecology]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: merged_profile_risk
+    matchNotes: "WoS's own profile header displays this record as 'David Robbins' even though 'Derek Robbins'/'Derek M.' are among its published-name variants — a first-name-level identity conflation. Organizations mix Bournemouth University and University of East London (both plausible for a sociology-of-tourism academic) with Fate Therapeutics and Willow Photon Ltd (biotech/photonics companies, totally unrelated). Confirms the original 'merge-contaminated' exclusion."
+    hIndex: 14
+    totalDocuments: 71
+    publicationsIndexedInWoS: 71
+    coreCollectionPublications: 70
+    preprints: 1
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 1229
+    sumTimesCitedWithoutSelfCitations: 1193
+    citingArticles: 1014
+    citingArticlesWithoutSelfCitations: 994
+    awardedGrants: 1
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 77, last: 9, corresponding: 57 }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: jcu
+    personName: Tingzhen Chen
+    wosResearcherId: GDV-2176-2022
+    orcid: null
+    organization: James Cook University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Biodiversity & Conservation, Food Science & Technology]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "New lead, reverses prior exclusion: the OpenAlex 'merge-contaminated' flag does not hold up on WoS. This profile is clean and entirely on-topic for JCU ecotourism/hospitality research, with co-authors Philip Pearce, Laurie Murphy, Breda McCarthy, and Josephine Pryce — all recognizable JCU tourism faculty. A separate 1-document WoS record (PSB-3081-2026, also JCU College of Business Law and Governance, Tourism Review International) looks like a split-identity fragment of the same person, not a different person; not summed in here."
+    hIndex: 11
+    totalDocuments: 24
+    publicationsIndexedInWoS: 24
+    coreCollectionPublications: 24
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 633
+    sumTimesCitedWithoutSelfCitations: 622
+    citingArticles: 589
+    citingArticlesWithoutSelfCitations: 582
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 8, last: 46, corresponding: 13 }
+    activePublicationYears: null
+    topCoAuthors: [Pearce Philip, Xu Ding, Murphy Laurie, McCarthy Breda, Osmond Amy]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: cpp-collins
+    personName: Patrick Lee
+    wosResearcherId: KVG-7429-2024
+    orcid: null
+    organization: California State Polytechnic University Pomona
+    subjectCategories: [Social Sciences - Other Topics, Education & Educational Research, Business & Economics, Environmental Sciences & Ecology, Science & Technology - Other Topics]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "New lead, reverses prior exclusion: single clean organization (Cal Poly Pomona only), on-topic journals (Journal of Hospitality & Tourism Education, Journal of Teaching in Travel & Tourism). Reverses the original '3 ambiguous records' exclusion for Collins College."
+    hIndex: 13
+    totalDocuments: 24
+    publicationsIndexedInWoS: 24
+    coreCollectionPublications: 24
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 620
+    sumTimesCitedWithoutSelfCitations: 615
+    citingArticles: 598
+    citingArticlesWithoutSelfCitations: 593
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 42, last: 21, corresponding: 50 }
+    activePublicationYears: "2016-2025"
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: unt-cmht
+    personName: Harold S. Lee
+    wosResearcherId: NSV-1221-2025
+    orcid: "0000-0002-4764-4853"
+    organization: University of North Texas Denton
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Science & Technology - Other Topics, Education & Educational Research, Environmental Sciences & Ecology]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "New lead, reverses prior exclusion: claimed profile (ORCID-linked) with a single organization (UNT College of Merchandising, Hospitality and Tourism) and on-topic journals (Journal of Teaching in Travel & Tourism, Journal of Hospitality and Tourism Technology). Reverses the original 'split identity' exclusion."
+    hIndex: 5
+    totalDocuments: 10
+    publicationsIndexedInWoS: 10
+    coreCollectionPublications: 9
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 1
+    sumTimesCited: 124
+    sumTimesCitedWithoutSelfCitations: 122
+    citingArticles: 124
+    citingArticlesWithoutSelfCitations: 122
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 6
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: uwstout
+    personName: Jay Jones
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "12 candidates found, all biomedical/chemistry/forestry/physics/poetry — none at UW-Stout, none hospitality-related. Confirms the original '42 ambiguous candidates' exclusion; this is a genuine no-match, not a recoverable merge."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: oxford-brookes
+    personName: Gordon Yan
+    wosResearcherId: EIH-3103-2022
+    orcid: null
+    organization: BioVision Inc
+    subjectCategories: [Cell Biology, Biochemistry & Molecular Biology, Life Sciences & Biomedicine - Other Topics]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: no_match
+    matchNotes: "Only candidate under this exact name form is a biotech researcher (BioVision Inc, cell biology), clearly the wrong person. Could not identify an alternate first-name spelling to search further in the time available. Confirms the original no-match."
+    hIndex: 1
+    totalDocuments: 5
+    publicationsIndexedInWoS: 5
+    coreCollectionPublications: 5
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 1
+    sumTimesCitedWithoutSelfCitations: 1
+    citingArticles: 1
+    citingArticlesWithoutSelfCitations: 1
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 0, last: 100, corresponding: 0 }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: uf-them
+    personName: Jinwon Kim
+    wosResearcherId: GEI-5683-2022
+    orcid: null
+    organization: University of Florida
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Sociology, Environmental Sciences & Ecology, Science & Technology - Other Topics]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "New lead, reverses prior exclusion: clean, coherent, single-career-history profile (Kyung Hee University -> University of Florida Dept of Tourism, Hospitality & Event Management, current) despite extreme name commonality (91 candidates found total). Reverses the original '54 ambiguous candidates' exclusion and is a much larger/stronger record than any OpenAlex candidate found."
+    hIndex: 27
+    totalDocuments: 80
+    publicationsIndexedInWoS: 80
+    coreCollectionPublications: 80
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 2016
+    sumTimesCitedWithoutSelfCitations: 1756
+    citingArticles: 1604
+    citingArticlesWithoutSelfCitations: 1547
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 23, last: 31, corresponding: 30 }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: manipal-wgsha
+    personName: Parul Gupta
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Extremely common Indian name (67 candidates). Checked the top 20 by relevance: ophthalmology, psychology/HCI, biology, oncology, pathology, engineering — no Manipal/WGSHA affiliation, no hospitality topic, anywhere. Confirms the original ambiguous exclusion."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: manipal-wgsha
+    personName: Dilip Kumar
+    wosResearcherId: AAG-4291-2020
+    orcid: null
+    organization: Indian Institute of Management Kashipur
+    subjectCategories: []
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: no_match
+    matchNotes: "Extremely common Indian name (85 candidates). The closest topical match (Tourism Economics, IIMB Management Review journals) is affiliated with IIM Kashipur, not Manipal — institutionally wrong despite being topically close. No Manipal-affiliated candidate found among the top 20 by relevance. Confirms the original ambiguous exclusion."
+    hIndex: null
+    totalDocuments: 57
+    publicationsIndexedInWoS: 57
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: 12
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: "2012-2026"
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: manipal-wgsha
+    personName: Reena Verma
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Only 6 candidates, none at Manipal/WGSHA, none hospitality-related (malaria research, materials science, pharma). Confirms the original ambiguous exclusion."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: msu-hospitality
+    personName: Seung Hyun Kim
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Extremely common Korean name (90 candidates). Checked the top 20 by relevance: neurology, food chemistry, materials engineering, allergy/immunology, ophthalmology, pediatrics — no MSU affiliation, no hospitality topic. Confirms the original 'all 4 candidates wrong field' exclusion."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: polyu-shtm
+    personName: Yue Wang
+    wosResearcherId: FYA-3964-2022
+    orcid: null
+    organization: Nankai University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Transportation, Sociology]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: merged_profile_risk
+    matchNotes: "Published as 'Yitong Yu' / 'Yu, Yi-tong', not 'Yue Wang' as this dataset's note names them — tracked down via the journal match (International Journal of Contemporary Hospitality Management, Tourism Management) at Hong Kong Polytechnic University School of Hotel and Tourism Management. Confirms the original merge finding: organizations span 8 unrelated institutions (PolyU, Nankai, Beijing Univ of Chinese Medicine, Nanyang Technological, Peking Union Medical College, Zhongnan Univ of Economics & Law, Surrey, Zhejiang), and co-authors mix real hospitality names (Aysin Pasamehmetoglu, Haiyan Kong) into a much larger pool of unrelated Traditional-Chinese-Medicine researchers. Do not trust the aggregate numbers."
+    hIndex: 9
+    totalDocuments: 24
+    publicationsIndexedInWoS: 24
+    coreCollectionPublications: 23
+    preprints: 1
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 400
+    sumTimesCitedWithoutSelfCitations: 394
+    citingArticles: 366
+    citingArticlesWithoutSelfCitations: 362
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 35, last: 13, corresponding: 4 }
+    activePublicationYears: null
+    topCoAuthors: [Pasamehmetoglu Aysin, Kong Haiyan, Meadows Robert]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: kyunghee
+    personName: Won Seok Seo
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: merged_profile_risk
+    matchNotes: "Only 3 candidates, none headlined as Kyung Hee though it appears in the affiliation refine facet. Both plausible candidates are themselves internally merged: one (Univ of Fukui, urology) mixes in 'Tourism Review' journal articles; the other (Korea Polar Research Institute, ocean/atmosphere science) mixes in 'International Journal of Hospitality Management' articles. Confirms the original 'likely-merged OA fragments' judgment call — WoS has the same conflation problem here, not a clean alternative."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
     source: Web of Science Core Collection

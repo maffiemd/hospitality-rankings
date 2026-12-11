@@ -110,14 +110,14 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 13030
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 13154
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API"
+      label: "OpenAlex Authors API; Web of Science Core Collection Researcher Profile for Harold S. Lee"
       url: https://api.openalex.org/authors
-      publisher: OpenAlex
-      asOfDate: "2026-12-02"
-    lastVerified: "2026-12-02"
+      publisher: OpenAlex; Clarivate Web of Science
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: medium
     notes: >-
       The department's own faculty directory is JavaScript-rendered and still couldn't be fetched
@@ -127,10 +127,13 @@ academicResearch:
       of 2026, edging out UNT 2025, so she may have since moved; included with this flag), Jihye
       Min (1287), Soona Park (614), Birendra KC (1109), Xingyi Zhang (266, picked among several
       near-duplicate/unrelated same-name records), Luwis Mhlanga (33), Daniel L. Spears (692), all
-      with confirmed UNT affiliation. Harold S. Lee: two UNT-affiliated near-duplicate OpenAlex
-      records (39 and 9 citations), almost certainly a split identity for one person — excluded
-      rather than guessed. Eliecer Vargas Ortega: not found in OpenAlex. Partial-roster sum, not a
-      confirmed complete department total.
+      with confirmed UNT affiliation. Harold S. Lee's two UNT-affiliated near-duplicate OpenAlex
+      records (39 and 9 citations) were almost certainly a split identity for one person, excluded
+      there rather than guessed. His Web of Science Researcher Profile (claimed, ResearcherID
+      NSV-1221-2025, ORCID-linked) resolves this cleanly instead: h-index 5, 124 citations, 9
+      publications — added. Eliecer Vargas Ortega: still not found in OpenAlex or checked on WoS.
+      2262 + 6767 + 1287 + 614 + 1109 + 266 + 33 + 692 + 124 = 13154. Partial-roster sum (9 of 10
+      now sourced), not a confirmed complete department total.
   researchFundingUSD:
     unit: USD/year
     confidence: low

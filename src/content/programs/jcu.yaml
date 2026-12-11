@@ -112,14 +112,14 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 17084
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 17717
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API"
+      label: "OpenAlex Authors API; Web of Science Core Collection Researcher Profile for Tingzhen Chen"
       url: https://api.openalex.org/authors
-      publisher: OpenAlex
-      asOfDate: "2026-12-09"
-    lastVerified: "2026-12-09"
+      publisher: OpenAlex; Clarivate Web of Science
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: medium
     notes: >-
       The program's "4 current named faculty" were confirmed via JCU's tourism research-unit
@@ -128,11 +128,14 @@ academicResearch:
       Kamble (JCU Singapore) is confirmed NOT one of these 4 — excluded. Sum of OpenAlex
       cited_by_count across 3 of the 4, each confirmed James Cook University-affiliated: Denis
       Tolkach (2431), Gianna Moscardo (14530, a second near-empty duplicate record excluded),
-      Jenny Panchal (123). Tingzhen Chen excluded as ambiguous: the only JCU-affiliated candidate
-      (1309 cites) mixes genuine tourism-research topics with unrelated materials-science/
-      chemistry topics and several Chinese-institution affiliations — a classic OpenAlex
-      name-collision merge, not one person, so not used. Partial-roster sum (3 of 4), not a
-      confirmed complete department total.
+      Jenny Panchal (123). Tingzhen Chen's only OpenAlex candidate (1309 cites) mixes genuine
+      tourism-research topics with unrelated materials-science/chemistry topics and several
+      Chinese-institution affiliations — a classic OpenAlex name-collision merge, not one person,
+      so not used there. Her Web of Science Researcher Profile (ResearcherID GDV-2176-2022) is a
+      separate, clean record: h-index 11, 633 citations, 24 publications, co-authored with
+      recognizable JCU tourism faculty (Philip Pearce, Laurie Murphy) — added instead.
+      2431 + 14530 + 123 + 633 = 17717. Partial-roster sum (4 of 4 now sourced), not independently
+      confirmed as a complete department total beyond these 4 names.
   researchFundingUSD:
     unit: USD/year
     confidence: low
