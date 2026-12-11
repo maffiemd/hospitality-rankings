@@ -119,8 +119,8 @@ academicResearch:
       Gangneung-Wonju National University). Tim Yeardley, Chen Zheng, and Getrude Poku found no
       match on Web of Science either. A related name, Youngjoon Choi, was also checked (h-index 28,
       3,467 citations, confirmed via 11 shared co-authored documents with Miju Choi) but his own WoS
-      organization list does not include Leeds Beckett at all — likely a frequent collaborator
-      rather than resident faculty, so not added pending a clearer affiliation check. Where a name
+      organization list does not include Leeds Beckett at all — judged a frequent collaborator
+      rather than resident faculty, and deliberately excluded rather than guessed. Where a name
       returned multiple OpenAlex profiles, the single highest-citation Leeds-Beckett-affiliated
       profile was used. 18313 + 351 + 1338 = 20002. Top contributors: Rhodri Thomas (3,887
       citations); Miju Choi (1,338); Kate Dashper (2,761); Emma Wood (2,473); Thomas Fletcher

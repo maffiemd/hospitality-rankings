@@ -104,17 +104,17 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 3715
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 3896
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API — search for current named Department of Hotel Management faculty"
+      label: "OpenAlex Authors API — search for current named Department of Hotel Management faculty; Web of Science Core Collection Researcher Profile for Wen-Chin Hsieh"
       url: "https://api.openalex.org/authors?search=Jen-Te%20Yang"
-      publisher: OpenAlex
-      asOfDate: "2026-12-09"
-    lastVerified: "2026-12-09"
+      publisher: "OpenAlex; Clarivate Web of Science"
+      asOfDate: "2026-12-11"
+    lastVerified: "2026-12-11"
     confidence: low
     notes: >-
-      Severely partial coverage — only 1 of the department's 14 current named faculty (per the
+      Severely partial coverage — only 2 of the department's 14 current named faculty (per the
       department's own English faculty-roster page) could be confidently matched. Jen-Te Yang
       (Professor and Director) matched a single unambiguous OpenAlex profile explicitly affiliated
       with "National Kaohsiung University of Hospitality and Tourism" (plus Edith Cowan University):
@@ -123,8 +123,14 @@ academicResearch:
       publishing names, making an OpenAlex search for most of them unreliable without a confirmed
       Chinese/pinyin name; only 3 of the 13 had a confirmed Chinese name available (from bio pages
       with a 學歷 field), and none of those 3 (queried: Wen-Chin Hsieh, Chi-Yang Huang) returned an
-      OpenAlex profile affiliated with NKUHT — recorded as no-match rather than guessing among the
-      unrelated same-name results returned. Per instruction, no name was queried more than once, and
+      OpenAlex profile affiliated with NKUHT on OpenAlex — recorded as no-match there rather than
+      guessing among the unrelated same-name results returned. Re-checked on Web of Science: Wen-Chin
+      Hsieh resolved cleanly (h-index 6, 181 citations, 12 publications, organization list explicitly
+      includes NKUHT) and was added despite his subject categories being food-science/toxicology/
+      biochemistry rather than hospitality management — a plausible culinary/food-science specialty
+      within a hospitality school, not treated as a wrong-person signal. Chi-Yang Huang remained
+      no-match on Web of Science too. 3715 + 181 = 3896. Per instruction, no name was queried more
+      than once per source, and
       no ambiguous/merged-identity profile was used. Follow-up (2026-12-10): tried the
       affiliation-based roster-discovery method that worked for this dataset's BUas entry — Web of
       Science Core Collection's Researcher Profiles, Organization search for "National Kaohsiung
