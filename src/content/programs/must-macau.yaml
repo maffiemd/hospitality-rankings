@@ -95,14 +95,14 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 23456
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 23915
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex author records matched to this program's current faculty directory"
+      label: "OpenAlex author records matched to this program's current faculty directory; Web of Science Core Collection Researcher Profiles for Pan Su Ying, Yang Kaihan, and Zhou Yang"
       url: https://openalex.org
-      publisher: OpenAlex (processed by this project's pipeline — see methodology)
-      asOfDate: "2026-11-30"
-    lastVerified: "2026-11-30"
+      publisher: OpenAlex (processed by this project's pipeline — see methodology); Clarivate Web of Science
+      asOfDate: "2026-12-12"
+    lastVerified: "2026-12-12"
     confidence: medium
     notes: >-
       Sum of career cited_by_count across 23 of 51 current named FHTM academic staff matched to an
@@ -113,7 +113,13 @@ academicResearch:
       faculty member. 28 of 51 names were skipped as unmatched or ambiguous rather than guessed. Top
       contributors: Kim Jinkyung "Jenny" Kim (5,457 citations); Amr Al-Ansi (4,759); Dean Ben K. Goh
       (2,652); Wong Weng Chou "Jose" (2,451); Felix Elvis Otoo (1,459). Given the unmatched majority,
-      treat this total as a conservative lower bound, not a complete count.
+      treat this total as a conservative lower bound, not a complete count. Three more names, all
+      already individually bio-confirmed elsewhere in this file as doctorate holders, had no
+      OpenAlex match but resolved cleanly on Web of Science via an exact MUST/FHTM affiliation
+      match: Pan Su Ying (h-index 12, 457 citations — identity split across 3 WoS ResearcherIDs,
+      only the most complete fragment used, not summed); Yang Kaihan (h-index 1, 1 citation); Zhou
+      Yang (h-index 1, 1 citation, found via the Affiliations refine facet). 23456 + 457 + 1 + 1 =
+      23915.
   researchFundingUSD:
     unit: USD/year
     confidence: low

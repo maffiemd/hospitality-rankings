@@ -87,14 +87,14 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 65195
-    unit: "total career citations, current named faculty (OpenAlex)"
+    value: 66181
+    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex author records matched to this program's current faculty directory"
+      label: "OpenAlex author records matched to this program's current faculty directory; Web of Science Core Collection Researcher Profile for William Cannon Hunter"
       url: https://openalex.org
-      publisher: OpenAlex (processed by this project's pipeline — see methodology)
-      asOfDate: "2026-11-30"
-    lastVerified: "2026-11-30"
+      publisher: OpenAlex (processed by this project's pipeline — see methodology); Clarivate Web of Science
+      asOfDate: "2026-12-12"
+    lastVerified: "2026-12-12"
     confidence: medium
     notes: >-
       Sum of career cited_by_count across 13 of 19 current named faculty (from the department's own
@@ -107,7 +107,14 @@ academicResearch:
       university). One entry (Won Seok Seo, the dean) merges two OpenAlex author-ID fragments that
       both show Kyung Hee as last-known institution and near-identical topics — likely the same
       person split by OpenAlex's name disambiguation, a judgment call flagged here. Korean-name
-      disambiguation on OpenAlex is noisier than this project's typical Western-name matches.
+      disambiguation on OpenAlex is noisier than this project's typical Western-name matches. One of
+      the 6 unmatched names, William Cannon Hunter (already individually confirmed elsewhere in this
+      file as holding a PhD from Texas A&M), had no OpenAlex record but resolved cleanly on Web of
+      Science via an exact department/institution match: h-index 14, 986 citations. 65195 + 986 =
+      66181. A separate same-department WoS lead, Kang Kyung-ho (PhD, Temple University), was
+      checked and found to be a genuine merged-profile risk — his WoS record (h-index 18, 1,862
+      citations) mixes an unrelated agricultural/rice-science research thread with his real
+      hospitality work, so it was not added here pending a cleaner single-topic source.
   researchFundingUSD:
     unit: USD/year
     confidence: low

@@ -116,14 +116,14 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 61384
+    value: 62927
     unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
     source:
-      label: "OpenAlex Authors API; Web of Science Core Collection Researcher Profile for Jieun Song"
+      label: "OpenAlex Authors API; Web of Science Core Collection Researcher Profiles for Jieun Song and Kavitha Haldorai"
       url: https://api.openalex.org/authors
       publisher: OpenAlex; Clarivate Web of Science
-      asOfDate: "2026-12-11"
-    lastVerified: "2026-12-11"
+      asOfDate: "2026-12-12"
+    lastVerified: "2026-12-12"
     confidence: low
     notes: >-
       Retry of a prior pass fully blocked by OpenAlex rate-limiting (see this field's prior note,
@@ -145,6 +145,10 @@ academicResearch:
       person's split identity. A second "Rhett Andrew Brymer" candidate (FSU-affiliated, 854
       citations) was excluded as a clearly different person — different given name, unrelated
       HR-management topic area — rather than the named Robert A. Brymer. 61369 + 15 = 61384.
+      Kavitha Haldorai — previously one of the 8 names this program's facultyDoctorateRate note
+      flagged as unresolved — had no OpenAlex match but resolved cleanly on Web of Science (found
+      via a shared-co-author match with this program's own Woo Gon Kim): h-index 16, 1,543
+      citations, a confident, single-person profile. 61384 + 1543 = 62927.
   researchFundingUSD:
     unit: USD/year
     confidence: low

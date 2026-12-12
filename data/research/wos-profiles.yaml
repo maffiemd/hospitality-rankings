@@ -3766,3 +3766,581 @@ profiles:
     otherAwards: null
     asOfDate: "2026-12-11"
     source: Web of Science Core Collection
+
+  - programSlug: fsu-dedman
+    personName: Kavitha Haldorai
+    wosResearcherId: C-1956-2013
+    orcid: "0000-0003-0561-5138"
+    organization: Florida State University
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Sociology, Education & Educational Research]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Single clean FSU match (published name 'Haldorai, Kavitha'). Co-authored with Woo Gon Kim (this program's own 'Woody Kim') and M. Omar Parvez (also on this check list, though his own name has no browsable WoS researcher profile) — confirms a genuine FSU Dedman College connection. Clearly current, active research faculty, resolving her prior 'unresolved even for doctorate' status definitively."
+    hIndex: 16
+    totalDocuments: 41
+    publicationsIndexedInWoS: 34
+    coreCollectionPublications: 31
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 7
+    sumTimesCited: 1543
+    sumTimesCitedWithoutSelfCitations: 1508
+    citingArticles: 1470
+    citingArticlesWithoutSelfCitations: 1451
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 313
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 68, last: 10, corresponding: 0 }
+    activePublicationYears: null
+    topCoAuthors: [Kim Woo Gon, Li Jun (Justin), Phetvaroon Kullada, Gopalakrishna Pillai Souji, Agmapisarn Charoenchai]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: fsu-dedman
+    personName: Cynthia Johnson
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "16 candidates under 'Johnson, Cynthia'; none affiliated with Florida State University (closest fields: epilepsy/pediatrics at Cleveland Clinic, oncology/hematology at University of West Georgia, urology at UAB, library science at UC Irvine — no hospitality/tourism-adjacent candidate at all). Confirmed via full candidate review, not a spelling/variant miss."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: fsu-dedman
+    personName: Libby Lewis
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "2 candidates under 'Lewis, Libby' (Johns Hopkins University Applied Physics Laboratory; a 1-peer-review-only stub with no organization listed) and 26 candidates under the 'Elizabeth Lewis' variant — none Florida State-affiliated, confirmed via the Affiliations refine facet (searching 'Florida State' against all 26 Elizabeth Lewis candidates returned 'NO OPTIONS MATCH')."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: fsu-dedman
+    personName: Kerry McElroy
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Single candidate under 'McElroy, Kerry' resolves to Clemson University (ResearcherID FMK-5860-2022), not Florida State — wrong institution, and the profile itself shows zero documents/citations regardless."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: fsu-dedman
+    personName: Omar Parvez
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "No browsable WoS Researcher Profile exists under 'Parvez' at all (checked with first name Omar, first initial M, and blank first name — zero results each time). He does appear as a 1-document co-author on Kavitha Haldorai's own FSU profile (published as 'Parvez, M. Omar'), which is circumstantial evidence he is a real, currently active co-author — WoS simply hasn't generated a standalone profile page for him."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: fsu-dedman
+    personName: Matt Thompson
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero results under 'Thompson' with first name Matt or Matthew."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: fsu-dedman
+    personName: Zach Weston
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero results under 'Weston' with first name Zach or Zachary."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: fsu-dedman
+    personName: Aubrey Zurek
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero results under 'Zurek, Aubrey'."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: kyunghee
+    personName: Lee Gyu-min
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "9 candidates under 'Lee, Gyu-Min' (the direct romanization of 이규민); none affiliated with Kyung Hee University or in a tourism/hospitality field — all engineering, medicine, or biotechnology at other Korean institutions (Dong-A University, Gyeongsang National University, Catholic University of Korea, UNIST, etc.)."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: kyunghee
+    personName: Kang Kyung-ho
+    wosResearcherId: AAH-9141-2020
+    orcid: null
+    organization: "Kyung Hee University; National Institute of Crop Science; Yangjae Cheongwoo Korean Med Clin; Africa Rice Center; Rural Development Administration (RDA), Republic of Korea; Temple University"
+    subjectCategories: [Social Sciences - Other Topics, Business & Economics, Environmental Sciences & Ecology, Science & Technology - Other Topics, Agriculture]
+    claimedStatus: unclaimed_unknown
+    matchConfidence: merged_profile_risk
+    matchNotes: "Genuine merged/conflated profile: co-author list and organization history mix two unrelated research threads under the same name — agricultural/rice-breeding science (National Institute of Crop Science, Africa Rice Center, Rural Development Administration of Korea; co-authors doing rice-virus research like Brugidou/Pinel-Galzi) AND hospitality/tourism management (co-authors include this project's own Seoki Lee at Penn State, Manisha Singal at Virginia Tech, and Cindy Yoonjoung Heo — all recognizable hospitality academics). The aggregate metrics below blend both people's output and should NOT be used at face value for either. Same failure mode as other merged profiles flagged earlier in this project (e.g. Haiyan Song/PolyU)."
+    hIndex: 18
+    totalDocuments: 28
+    publicationsIndexedInWoS: 28
+    coreCollectionPublications: 28
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 1862
+    sumTimesCitedWithoutSelfCitations: 1822
+    citingArticles: 1595
+    citingArticlesWithoutSelfCitations: 1576
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 0
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 25, last: 57, corresponding: 61 }
+    activePublicationYears: null
+    topCoAuthors: [Lee Seoki, Song Hyoung Ju, Kim Joon Ho, Singal Manisha, Oppong Allen]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: kyunghee
+    personName: Jinsoo Han
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "5 candidates under 'Han, Jinsoo'; the Affiliations refine facet shows 2 of the 5 carry a Kyung Hee University tag somewhere in their history, but none of the 5 primary listed profiles are in a tourism/hospitality field or department (veterinary medicine at Konkuk University, telecom/electronics engineering at ETRI x3, business/service-systems at KAIST) — no safe match to promote without guessing which underlying candidate carries the Kyung Hee tag."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: kyunghee
+    personName: William Cannon Hunter
+    wosResearcherId: AFQ-5278-2022
+    orcid: null
+    organization: "Kyung Hee University; Jeju National University; Natl Chengchi Univ"
+    subjectCategories: [Social Sciences - Other Topics, Environmental Sciences & Ecology, Business & Economics, Science & Technology - Other Topics, Art]
+    claimedStatus: claimed
+    matchConfidence: confident
+    matchNotes: "Exact name and field match out of 28 same-surname candidates: Kyung Hee University College of Hotel & Tourism Management, top journals Tourism Management/Sustainability/International Journal of Tourism Research. A different profile also published as 'William Cannon' exists at UC San Diego's Jacobs School of Engineering (candidate #14 in the same search) — unrelated field (biomechanics/business research/petroleum engineering), explicitly a different person, noted to avoid future confusion. Claimed profile — resolves this project's prior 'unresolved even for doctorate' status definitively as current, active, self-verified faculty."
+    hIndex: 14
+    totalDocuments: 25
+    publicationsIndexedInWoS: 25
+    coreCollectionPublications: 25
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 986
+    sumTimesCitedWithoutSelfCitations: 944
+    citingArticles: 829
+    citingArticlesWithoutSelfCitations: 811
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 8
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: must-macau
+    personName: Pan Su Ying
+    wosResearcherId: ABC-6554-2021
+    orcid: "0000-0003-0911-3741"
+    organization: "Macau University of Science and Technology; National Taiwan University of Science & Technology"
+    subjectCategories: [Business & Economics, Social Sciences - Other Topics, Psychology, Environmental Sciences & Ecology]
+    claimedStatus: unclaimed_unknown
+    matchConfidence: confident
+    matchNotes: "Her identity is split across 3 separate WoS ResearcherIDs, all at Macau University of Science and Technology's Faculty of Hospitality and Tourism Management: this one (ABC-6554-2021, 15 docs, 457 citations, h-index 12, ORCID-linked, organizational-behavior/psychology-focused — co-authored with recognizable OB scholars Daniel McAllister and Remus Ilies) was used as the primary record since it's the most complete and cleanest. The other two fragments (IYD-2658-2023: 15 docs, mixes a 'Chinese Control Conference' engineering paper in with psychology work, possibly a further split identity rather than a merge; QVD-7146-2026: 2 docs, very recent/forthcoming) were NOT summed in, to avoid double-counting or including possibly-unrelated engineering work."
+    hIndex: 12
+    totalDocuments: 15
+    publicationsIndexedInWoS: 15
+    coreCollectionPublications: 15
+    preprints: 0
+    dissertationsOrTheses: 0
+    nonIndexedPublications: 0
+    sumTimesCited: 457
+    sumTimesCitedWithoutSelfCitations: 454
+    citingArticles: 444
+    citingArticlesWithoutSelfCitations: 443
+    awardedGrants: 0
+    editorRecords: 0
+    peerReviews: 138
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: [Yeh Ying-Jung, Lin Katrina Jia, Wong Jose Weng Chou, McAllister Daniel J, Chuang Pei-Ju]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: must-macau
+    personName: Yang Kaihan
+    wosResearcherId: PLI-4278-2026
+    orcid: null
+    organization: Macau University of Science and Technology
+    subjectCategories: [Construction & Building Technology, Social Sciences - Other Topics, Architecture, Sociology, Urban Studies]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean single match at MUST's Faculty of Hospitality and Tourism Management, top journals Sociology Compass/Journal of Asian Architecture and Building Engineering/Tourism Geographies — a junior researcher with a very thin record (4 docs, all 2026, h-index 1)."
+    hIndex: 1
+    totalDocuments: 4
+    publicationsIndexedInWoS: 4
+    coreCollectionPublications: 4
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 1
+    sumTimesCitedWithoutSelfCitations: 1
+    citingArticles: 1
+    citingArticlesWithoutSelfCitations: 1
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 25, last: 25, corresponding: 0 }
+    activePublicationYears: null
+    topCoAuthors: [Li Bin, Liu Huiming, Liang Fangting, Zeng Zehang, Hou Yiting]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: must-macau
+    personName: Zhou Yang
+    wosResearcherId: OVR-5629-2025
+    orcid: null
+    organization: "Macau University of Science and Technology; Shanghai Normal University"
+    subjectCategories: [Business & Economics, Social Sciences - Other Topics]
+    claimedStatus: unclaimed_algorithmic
+    matchConfidence: confident
+    matchNotes: "Clean single match at MUST's Faculty of Hospitality and Tourism Management, found via the Affiliations refine facet narrowing 1,686 same-name candidates down to the 3 at Macau University of Science and Technology, of which this is the clean hospitality-field one. Top journals Journal of Retailing and Consumer Services/Journal of General Management/Journal of Hospitality and Tourism Management — a junior researcher with a thin record (3 docs, 2025-2027, h-index 1)."
+    hIndex: 1
+    totalDocuments: 3
+    publicationsIndexedInWoS: 3
+    coreCollectionPublications: 3
+    preprints: 0
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: 1
+    sumTimesCitedWithoutSelfCitations: 1
+    citingArticles: 1
+    citingArticlesWithoutSelfCitations: 1
+    awardedGrants: 0
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: 67, last: 33, corresponding: 33 }
+    activePublicationYears: null
+    topCoAuthors: [Chiyin Chen, Yuan Jessica J, Liu Shengming, Amin M A Shariful, Yue Zhang]
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: must-macau
+    personName: Chau Shuk Mun
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero results under 'Chau, Shuk Mun' with or without a hyphen. No alternate romanization or native-script form was located via web search; proceeded with the romanized name only, per directive."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
+
+  - programSlug: nkuht
+    personName: Roger Sha
+    wosResearcherId: null
+    orcid: null
+    organization: null
+    subjectCategories: []
+    claimedStatus: unclaimed_unknown
+    matchConfidence: no_match
+    matchNotes: "Zero results under 'Sha, Roger'. A web search for a native-script or alternate romanized name on NKUHT's own faculty page did not surface one; proceeded with the romanized name only, per directive."
+    hIndex: null
+    totalDocuments: null
+    publicationsIndexedInWoS: null
+    coreCollectionPublications: null
+    preprints: null
+    dissertationsOrTheses: null
+    nonIndexedPublications: null
+    sumTimesCited: null
+    sumTimesCitedWithoutSelfCitations: null
+    citingArticles: null
+    citingArticlesWithoutSelfCitations: null
+    awardedGrants: null
+    editorRecords: null
+    peerReviews: null
+    highlyCitedResearcher: { isHCR: false, years: [], fields: [] }
+    authorPosition: { first: null, last: null, corresponding: null }
+    activePublicationYears: null
+    topCoAuthors: []
+    existingFileCitationCount: null
+    existingFileCitationSource: null
+    citationPercentile: null
+    otherAwards: null
+    asOfDate: "2026-12-11"
+    source: Web of Science Core Collection
