@@ -27,7 +27,6 @@ const { program } = ranking;
 
 <Layout title={program.institution}>
   <p class="back"><a href={href("/")}>&larr; Back to rankings</a></p>
-  <span class="eyebrow">{ranking.rank !== null ? `Ranked #${ranking.rank}` : "Not yet ranked"}</span>
   <h1 class="display">{program.institution}</h1>
   <p class="institution">{program.name} &middot; {program.country}</p>
   <p>
