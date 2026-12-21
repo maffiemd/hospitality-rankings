@@ -135,6 +135,14 @@ academicResearch:
       adjunct instructors or industry executives-in-residence, so this denominator is broader in
       composition than the prior "32," not a clean continuation of it. Flagged low confidence pending
       a pass that can isolate full-time research faculty specifically.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
   researchFundingUSD:
     unit: USD/year
     confidence: low

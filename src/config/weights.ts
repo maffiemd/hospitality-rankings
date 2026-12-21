@@ -76,7 +76,19 @@ export const CATEGORIES: CategoryConfig[] = [
       {
         path: "academicResearch.facultyPubCitationIndex",
         label: "Faculty Citations",
-        weight: 0.83,
+        weight: 0.5,
+        direction: "higherIsBetter",
+      },
+      {
+        path: "academicResearch.facultyCitationPercentile",
+        label: "Faculty Citation Percentile",
+        weight: 0.2,
+        direction: "higherIsBetter",
+      },
+      {
+        path: "academicResearch.facultyRealWorldImpact",
+        label: "Real-World Impact (Patents & Policy)",
+        weight: 0.13,
         direction: "higherIsBetter",
       },
       { path: "academicResearch.hasPhDProgram", label: "PhD Program", weight: 0.17, direction: "higherIsBetter" },

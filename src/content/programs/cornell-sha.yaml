@@ -120,6 +120,14 @@ academicResearch:
     confidence: medium
     notes: >-
       Sum of career cited_by_count across 62 of 71 current named faculty (sourced from the program's own official directory) matched to an OpenAlex author record by name + institution — covers ALL of each person's publications (any journal/field), not just hospitality-tagged ones, and their full career (not a fixed year window). Unmatched faculty (common names, no OpenAlex presence, etc.) are excluded from the sum, not counted as zero. Top contributors: Lei Yu (43807 citations, 571 works); Andrew Whitmore (14165 citations, 245 works); Tony Simons (8422 citations, 92 works); Bruce Tracey (6311 citations, 120 works); Ceridwyn King (6180 citations, 115 works).
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
   researchFundingUSD:
     unit: USD/year
     confidence: low

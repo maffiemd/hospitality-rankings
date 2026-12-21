@@ -142,6 +142,14 @@ academicResearch:
       plausible cross-academy collaboration). Recorded at low confidence since this is a roster of
       one confirmed name, not a complete faculty count — the true departmental total is almost
       certainly higher, so this is a floor, not a complete sum.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
   researchFundingUSD:
     unit: USD/year
     confidence: low

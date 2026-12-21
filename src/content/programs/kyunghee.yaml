@@ -115,6 +115,36 @@ academicResearch:
       checked and found to be a genuine merged-profile risk — his WoS record (h-index 18, 1,862
       citations) mixes an unrelated agricultural/rice-science research thread with his real
       hospitality work, so it was not added here pending a cleaner single-topic source.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    value: 78
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-14"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Average citation percentile across 2 of 2 WoS-matched named faculty with a computable
+      percentile: Chulmo Koo (77), William Cannon Hunter (79). This covers only faculty with a Web of
+      Science profile captured in this project's research cache, not the program's full faculty roster
+      — see data/research/wos-profiles.yaml.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 7
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-14"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Sum of distinct citing patents + citing policy documents across 2 of 2 WoS-matched named
+      faculty: Chulmo Koo (2 patent, 3 policy), William Cannon Hunter (0 patent, 2 policy). This
+      covers only faculty with a Web of Science profile captured in this project's research cache, not
+      the program's full faculty roster — see data/research/wos-profiles.yaml.
   researchFundingUSD:
     unit: USD/year
     confidence: low

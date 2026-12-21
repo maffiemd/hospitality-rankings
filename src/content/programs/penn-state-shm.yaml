@@ -117,6 +117,36 @@ academicResearch:
     confidence: medium
     notes: >-
       Sum of career cited_by_count across 14 of 19 current named faculty (sourced from the program's own official directory) matched to an OpenAlex author record by name + institution — covers ALL of each person's publications (any journal/field), not just hospitality-tagged ones, and their full career (not a fixed year window). Unmatched faculty (common names, no OpenAlex presence, etc.) are excluded from the sum, not counted as zero. Top contributors: Anna S. Mattila (27897 citations, 480 works); Seoki Lee (9727 citations, 206 works); Michael J. Tews (3587 citations, 95 works); John O'Neill (3369 citations, 99 works); Breffni Noone (2056 citations, 63 works).
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    value: 83
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-14"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Average citation percentile across 1 of 1 WoS-matched named faculty with a computable
+      percentile: Anna S. Mattila (83). This covers only faculty with a Web of Science profile
+      captured in this project's research cache, not the program's full faculty roster — see
+      data/research/wos-profiles.yaml.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 2
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-14"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Sum of distinct citing patents + citing policy documents across 1 of 1 WoS-matched named
+      faculty: Anna S. Mattila (1 patent, 1 policy). This covers only faculty with a Web of Science
+      profile captured in this project's research cache, not the program's full faculty roster — see
+      data/research/wos-profiles.yaml.
   researchFundingUSD:
     unit: USD/year
     confidence: low

@@ -133,6 +133,41 @@ academicResearch:
       management research (distilled spirits regulation, craft beer, bourbon labeling) in the
       journal *Beverages* — a strong fit for this program's beverage-management focus — added.
       103230 + 287 = 103517.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    value: 68
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-14"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Average citation percentile across 15 of 15 WoS-matched named faculty with a computable
+      percentile: Scott Taylor, Jr. (55), Estefania Basurto-Cedeno (40), Rich Harrill (57), Patrick J.
+      Holladay (84), Miyoung Jeong (91), Kawon (Kathy) Kim (48), Marketa Kubickova (69), Drew Martin
+      (53), Fang Meng (70), Cortney L. Norris (50), Haemoon Oh (88), Fevzi Okumus (81), Bendegul
+      Okumus (82), Lori A. Pennington-Gray (62), Ercan Sirakaya-Turk (85). This covers only faculty
+      with a Web of Science profile captured in this project's research cache, not the program's full
+      faculty roster — see data/research/wos-profiles.yaml.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 17
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-14"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Sum of distinct citing patents + citing policy documents across 15 of 15 WoS-matched named
+      faculty: Rich Harrill (0 patent, 4 policy), Fevzi Okumus (0 patent, 3 policy), Lori A.
+      Pennington-Gray (3 patent, 2 policy), Ercan Sirakaya-Turk (0 patent, 5 policy). 11 more checked
+      faculty show zero in both counts. This covers only faculty with a Web of Science profile
+      captured in this project's research cache, not the program's full faculty roster — see
+      data/research/wos-profiles.yaml.
   researchFundingUSD:
     unit: USD/year
     confidence: low

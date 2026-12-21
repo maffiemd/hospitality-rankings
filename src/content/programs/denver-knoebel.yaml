@@ -111,6 +111,38 @@ academicResearch:
       program's own David Corsun — added. Jill Zimorski was also checked on Web of Science but no
       match was found. 7914 + 155 = 8069. Not independently verified as the complete current
       faculty roster — partial-roster sum, not a full department total.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    value: 74
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-16"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Average citation percentile across 3 of 5 WoS-matched named faculty with a computable percentile
+      (the rest had too few cited, indexed publications for WoS to compute one): H. G. Parsa (70),
+      Pei-Jou Kuo (83), David Corsun (70). This covers only faculty with a Web of Science profile
+      captured in this project's research cache, not the program's full faculty roster — see
+      data/research/wos-profiles.yaml.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 2
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-16"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Sum of distinct citing patents + citing policy documents across 5 of 5 WoS-matched named
+      faculty: Cheri A. Young (1 patent, 0 policy), David Corsun (1 patent, 0 policy). 3 more checked
+      faculty show zero in both counts. This covers only faculty with a Web of Science profile
+      captured in this project's research cache, not the program's full faculty roster — see
+      data/research/wos-profiles.yaml.
   researchFundingUSD:
     unit: USD/year
     confidence: low

@@ -132,6 +132,41 @@ academicResearch:
       title folded into the name field by OpenAlex) and a second, unrelated "Youcheng Wang" (936
       citations, UCF-affiliated but in antenna-design/cardiac-electrophysiology engineering topics —
       a different person sharing the name and institution).
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    value: 69
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-15"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Average citation percentile across 11 of 11 WoS-matched named faculty with a computable
+      percentile: Cynthia Mejia (62), Manuel Antonio Rivera (76), Alan Fyall (70), Ady Milman (68),
+      Abraham Pizam (79), Robertico R. Croes (80), Stephen Pratt (66), Youcheng Wang (77), Murat
+      Hançer (63), Nan Hua (65), Denver Severt (53). This covers only faculty with a Web of Science
+      profile captured in this project's research cache, not the program's full faculty roster — see
+      data/research/wos-profiles.yaml.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 26
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-15"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Sum of distinct citing patents + citing policy documents across 11 of 11 WoS-matched named
+      faculty: Cynthia Mejia (3 patent, 1 policy), Alan Fyall (0 patent, 5 policy), Abraham Pizam (0
+      patent, 5 policy), Robertico R. Croes (0 patent, 3 policy), Stephen Pratt (0 patent, 7 policy),
+      Youcheng Wang (0 patent, 1 policy), Denver Severt (0 patent, 1 policy). 4 more checked faculty
+      show zero in both counts. This covers only faculty with a Web of Science profile captured in
+      this project's research cache, not the program's full faculty roster — see
+      data/research/wos-profiles.yaml.
   researchFundingUSD:
     unit: USD/year
     confidence: low

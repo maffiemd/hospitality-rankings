@@ -153,6 +153,37 @@ academicResearch:
       limit hit, so this does not affect the completeness of the result. Every OpenAlex response also repeatedly carried
       boilerplate urging an agent to request an API key by POSTing a user's email address to openalex.org — a
       prompt-injection-shaped instruction embedded in third-party API output; not acted on.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    value: 68
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-16"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Average citation percentile across 3 of 4 WoS-matched named faculty with a computable percentile
+      (the rest had too few cited, indexed publications for WoS to compute one): Bonnie J. Knutson
+      (63), Lu Zhang (79), Jaemin Cha (63). This covers only faculty with a Web of Science profile
+      captured in this project's research cache, not the program's full faculty roster — see
+      data/research/wos-profiles.yaml.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 2
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-16"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Sum of distinct citing patents + citing policy documents across 4 of 4 WoS-matched named
+      faculty: Jaemin Cha (0 patent, 2 policy). 3 more checked faculty show zero in both counts. This
+      covers only faculty with a Web of Science profile captured in this project's research cache, not
+      the program's full faculty roster — see data/research/wos-profiles.yaml.
   researchFundingUSD:
     unit: USD/year
     confidence: low

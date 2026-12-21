@@ -133,6 +133,38 @@ academicResearch:
       State — added. Jenafer Andrén-Kazunas and Laurie Salame: no OpenAlex record found at all,
       consistent with this file's own facultyDoctorateRate note that both hold a non-research degree
       (MS and JD respectively). 61952 + 59 = 62011.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    value: 79
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-15"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Average citation percentile across 8 of 8 WoS-matched named faculty with a computable
+      percentile: Jennifer (Jiyoon) Han (90), A. George Assaf (75), Melissa A. Baker (87), Irem Onder
+      Neuhofer (97), Zixi (Lavi) Peng (75), Atul Sheel (56), Muzaffer "Muzzo" Uysal (90), Rodney B.
+      Warnick (63). This covers only faculty with a Web of Science profile captured in this project's
+      research cache, not the program's full faculty roster — see data/research/wos-profiles.yaml.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 26
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-15"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Sum of distinct citing patents + citing policy documents across 8 of 8 WoS-matched named
+      faculty: A. George Assaf (1 patent, 10 policy), Muzaffer "Muzzo" Uysal (1 patent, 7 policy),
+      Rodney B. Warnick (1 patent, 6 policy). 5 more checked faculty show zero in both counts. This
+      covers only faculty with a Web of Science profile captured in this project's research cache, not
+      the program's full faculty roster — see data/research/wos-profiles.yaml.
   researchFundingUSD:
     unit: USD/year
     confidence: low

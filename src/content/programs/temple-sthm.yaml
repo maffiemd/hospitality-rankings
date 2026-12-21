@@ -123,6 +123,39 @@ academicResearch:
       hospitality-field topic match). Elizabeth Taylor: two nominal matches found, both in unrelated
       fields (veterinary medicine; parasitology) with no topic or institution coherence — excluded as
       false positives.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    value: 76
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-14"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Average citation percentile across 8 of 12 WoS-matched named faculty with a computable
+      percentile (the rest had too few cited, indexed publications for WoS to compute one): Lu Lu
+      (82), Yang Yang (80), Lindsey Lee (82), Benjamin Altschuler (76), George Diemer (29), Daniel C.
+      Funk (86), Thilo Kunkel (85), Laurie Luorong Wu (84). This covers only faculty with a Web of
+      Science profile captured in this project's research cache, not the program's full faculty roster
+      — see data/research/wos-profiles.yaml.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 9
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-14"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Sum of distinct citing patents + citing policy documents across 10 of 12 WoS-matched named
+      faculty: Lu Lu (1 patent, 2 policy), Yang Yang (0 patent, 3 policy), Daniel C. Funk (0 patent, 3
+      policy). 7 more checked faculty show zero in both counts. This covers only faculty with a Web of
+      Science profile captured in this project's research cache, not the program's full faculty roster
+      — see data/research/wos-profiles.yaml.
   researchFundingUSD:
     unit: USD/year
     confidence: low

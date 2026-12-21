@@ -133,6 +133,14 @@ academicResearch:
     confidence: medium
     notes: >-
       Sum of career cited_by_count across 44 of 51 current named faculty (sourced from the program's own official directory) matched to an OpenAlex author record by name + institution — covers ALL of each person's publications (any journal/field), not just hospitality-tagged ones, and their full career (not a fixed year window). Unmatched faculty (common names, no OpenAlex presence, etc.) are excluded from the sum, not counted as zero. Top contributors: Seyhmus Baloglu (15404 citations, 132 works); Billy Bai (6793 citations, 123 works); Hyelin Kim (4724 citations, 59 works); Rhonda Montgomery (4536 citations, 87 works); Christine Bergman (4039 citations, 92 works).
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
   researchFundingUSD:
     unit: USD/year
     confidence: low

@@ -126,6 +126,34 @@ academicResearch:
     confidence: medium
     notes: >-
       Sum of career cited_by_count across 32 of 33 current named faculty (sourced from the program's own official directory) matched to an OpenAlex author record by name + institution — covers ALL of each person's publications (any journal/field), not just hospitality-tagged ones, and their full career (not a fixed year window). Unmatched faculty (common names, no OpenAlex presence, etc.) are excluded from the sum, not counted as zero. Top contributors: Ki-Joon Back (7053 citations, 132 works); Juan M. Madera (5564 citations, 184 works); Minwoo Lee (3838 citations, 198 works); Priyanko Guchait (3823 citations, 98 works); Cristian Morosan (3679 citations, 78 works).
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    value: 84
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-15"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Average citation percentile across 1 of 1 WoS-matched named faculty with a computable
+      percentile: Ki-Joon Back (84). This covers only faculty with a Web of Science profile captured
+      in this project's research cache, not the program's full faculty roster — see
+      data/research/wos-profiles.yaml.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 0
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-15"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Checked 1 of 1 WoS-matched named faculty for patent/policy-document citations; none show any
+      nonzero count.
   researchFundingUSD:
     unit: USD/year
     confidence: low

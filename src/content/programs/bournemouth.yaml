@@ -112,6 +112,42 @@ academicResearch:
       h-index 7, 322 citations, 15 publications — added. D'Cruz, Thomas, and Ward remained no-match
       on Web of Science as well. 118710 + 322 = 119032. Partial-roster sum (19 of 32), not a
       confirmed complete department total.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    value: 77
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-14"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Average citation percentile across 17 of 17 WoS-matched named faculty with a computable
+      percentile: Dimitrios Buhalis (94), Stephen Page (76), Philip Long (94), Adele Ladkin (78),
+      Duncan Light (77), Heather Hartwell (66), Adam Blake (90), Avital Biran (84), Susanna Curtin
+      (77), Yeganeh Morakabati (88), Steve Richards (51), David Roger Vaughan (86), Sean Beer (38),
+      Hanaa Osman (77), Stephen Calver (99), Anya Chapman (62), Crispin Farbrother (70). This covers
+      only faculty with a Web of Science profile captured in this project's research cache, not the
+      program's full faculty roster — see data/research/wos-profiles.yaml.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 143
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-14"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Sum of distinct citing patents + citing policy documents across 17 of 17 WoS-matched named
+      faculty: Dimitrios Buhalis (47 patent, 28 policy), Stephen Page (30 patent, 14 policy), Philip
+      Long (0 patent, 1 policy), Adele Ladkin (0 patent, 7 policy), Heather Hartwell (0 patent, 7
+      policy), Adam Blake (1 patent, 7 policy), Susanna Curtin (0 patent, 1 policy). 10 more checked
+      faculty show zero in both counts. This covers only faculty with a Web of Science profile
+      captured in this project's research cache, not the program's full faculty roster — see
+      data/research/wos-profiles.yaml.
   researchFundingUSD:
     unit: USD/year
     confidence: low

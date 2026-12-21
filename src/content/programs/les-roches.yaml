@@ -185,6 +185,14 @@ academicResearch:
     confidence: medium
     notes: >-
       Sum of career cited_by_count across 12 of 22 current named faculty (sourced from the program's own official directory) matched to an OpenAlex author record by name + institution — covers ALL of each person's publications (any journal/field), not just hospitality-tagged ones, and their full career (not a fixed year window). Unmatched faculty (common names, no OpenAlex presence, etc.) are excluded from the sum, not counted as zero. Top contributors: Rui Pinho (8387 citations, 244 works); Matthias Schmidt (6772 citations, 264 works); Christophe Hurter (3979 citations, 322 works); Bilal Hassan (1508 citations, 80 works); Taran Patel (483 citations, 48 works).
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
   researchFundingUSD:
     unit: USD/year
     confidence: low

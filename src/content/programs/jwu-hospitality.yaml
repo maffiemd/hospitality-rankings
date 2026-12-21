@@ -169,6 +169,14 @@ academicResearch:
       Moussavi (0 citations, 1 work, tourism-education topic); John D. Varlaro (0 citations, 4 works).
       Flagged low confidence given the small matched fraction (6 of 21) and the one confirmed
       false-positive exclusion.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
   researchFundingUSD:
     unit: USD/year
     confidence: low

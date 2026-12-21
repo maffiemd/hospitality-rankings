@@ -120,6 +120,23 @@ academicResearch:
       since 2022), so it was treated as a different person. Left unsourced rather than reporting 0,
       since 0 would misleadingly imply confirmed zero research output rather than a matching
       failure across every name checked.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    confidence: low
+    notes: No WoS-matched faculty for this program have a computable citation percentile yet (too few cited, indexed publications).
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 0
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-15"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Checked 1 of 1 WoS-matched named faculty for patent/policy-document citations; none show any
+      nonzero count.
   researchFundingUSD:
     unit: USD/year
     confidence: low

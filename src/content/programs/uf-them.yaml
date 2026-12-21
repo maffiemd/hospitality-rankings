@@ -119,6 +119,39 @@ academicResearch:
       13561 + 8751 + 5370 + 5666 + 4254 + 225 + 0 + 2016 = 39843. The department's faculty page
       had a "Load More" control, so this list may not be the complete current roster — partial-
       roster sum, not a full department total.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    value: 75
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-15"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Average citation percentile across 7 of 7 WoS-matched named faculty with a computable
+      percentile: Jinwon Kim (78), Rachel J. C. Fu (38), Heather J. Gibson (87), Svetlana Stepchenkova
+      (86), Andrei P. Kirilenko (68), Nasim Binesh (83), Yao-Chin Wang (84). This covers only faculty
+      with a Web of Science profile captured in this project's research cache, not the program's full
+      faculty roster — see data/research/wos-profiles.yaml.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 36
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-15"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Sum of distinct citing patents + citing policy documents across 7 of 7 WoS-matched named
+      faculty: Jinwon Kim (0 patent, 1 policy), Rachel J. C. Fu (0 patent, 1 policy), Heather J.
+      Gibson (0 patent, 4 policy), Svetlana Stepchenkova (1 patent, 2 policy), Andrei P. Kirilenko (0
+      patent, 27 policy). 2 more checked faculty show zero in both counts. This covers only faculty
+      with a Web of Science profile captured in this project's research cache, not the program's full
+      faculty roster — see data/research/wos-profiles.yaml.
   researchFundingUSD:
     unit: USD/year
     confidence: low

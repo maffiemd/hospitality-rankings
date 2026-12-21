@@ -42,6 +42,16 @@ export const admissionsMetrics = z.object({
 
 export const academicResearchMetrics = z.object({
   facultyPubCitationIndex: metric, // normalized citation index from OpenAlex
+  // Average field/year-normalized citation percentile (0-100) across named faculty with a Web
+  // of Science Researcher Profile in data/research/wos-profiles.yaml (the "Author Impact
+  // Beamplot" median) — a quality-adjusted complement to facultyPubCitationIndex's raw volume,
+  // correcting for the fact that citation norms vary a lot by sub-field. Absent for a program
+  // means no WoS-matched faculty have a computed percentile yet, not a confirmed low score.
+  facultyCitationPercentile: metric,
+  // Distinct patents + policy documents citing named faculty's work (Web of Science Core
+  // Collection), summed across WoS-matched faculty — a real-world-impact signal distinct from
+  // academic citation count. Not universally zero; see wos-profiles.yaml's field notes.
+  facultyRealWorldImpact: metric,
   // USD/year. Must be a program-specific, self-reported or survey-based figure (e.g. a school's
   // own annual report or a dean's disclosure naming a figure for the hospitality unit itself).
   // University-wide federal R&D-expenditure totals (e.g. NSF HERD Survey data) were removed

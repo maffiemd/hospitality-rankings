@@ -15,6 +15,8 @@ function makeProgram(overrides: {
   acceptanceRate?: number;
   satActEquivalent?: number;
   facultyPubCitationIndex?: number;
+  facultyCitationPercentile?: number;
+  facultyRealWorldImpact?: number;
   researchFundingUSD?: number;
   hasPhDProgram?: number;
   sixYearGraduationRate?: number;
@@ -41,6 +43,8 @@ function makeProgram(overrides: {
     },
     academicResearch: {
       facultyPubCitationIndex: makeMetric(overrides.facultyPubCitationIndex, "index"),
+      facultyCitationPercentile: makeMetric(overrides.facultyCitationPercentile, "percentile"),
+      facultyRealWorldImpact: makeMetric(overrides.facultyRealWorldImpact, "count"),
       researchFundingUSD: makeMetric(overrides.researchFundingUSD, "USD/year"),
       hasPhDProgram: makeMetric(overrides.hasPhDProgram, "bool"),
     },
@@ -99,6 +103,27 @@ describe("scorePrograms", () => {
     // metrics should put them at the same outcomes score, not penalize the
     // one missing recruiterReputationScore down to a lower score.
     expect(missing.categories[0].score).toBeCloseTo(complete.categories[0].score ?? NaN, 5);
+  });
+
+  it("re-weights the academicResearch category when the WoS-derived metrics are absent (sparse program coverage)", () => {
+    const programs = [
+      makeProgram({
+        slug: "wos-covered",
+        facultyPubCitationIndex: 50000,
+        facultyCitationPercentile: 80,
+        facultyRealWorldImpact: 10,
+        hasPhDProgram: 1,
+      }),
+      makeProgram({ slug: "wos-uncovered", facultyPubCitationIndex: 50000, hasPhDProgram: 1 }),
+    ];
+    const { rankings } = scorePrograms(programs);
+    const covered = rankings.find((r) => r.program.slug === "wos-covered")!;
+    const uncovered = rankings.find((r) => r.program.slug === "wos-uncovered")!;
+    const academicResearch = (r: (typeof rankings)[number]) => r.categories.find((c) => c.key === "academicResearch")!;
+    // Both share the same facultyPubCitationIndex and hasPhDProgram; the program missing
+    // facultyCitationPercentile/facultyRealWorldImpact (a program not yet WoS-researched) should
+    // still land at the same academicResearch score via re-weighting, not a penalized lower one.
+    expect(academicResearch(uncovered).score).toBeCloseTo(academicResearch(covered).score ?? NaN, 5);
   });
 
   it("inverts direction for lower-is-better metrics (acceptance rate)", () => {

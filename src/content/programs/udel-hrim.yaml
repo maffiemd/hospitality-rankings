@@ -121,6 +121,14 @@ academicResearch:
     confidence: medium
     notes: >-
       Sum of career cited_by_count across 12 of 15 current named faculty (sourced from the program's own official directory) matched to an OpenAlex author record by name + institution — covers ALL of each person's publications (any journal/field), not just hospitality-tagged ones, and their full career (not a fixed year window). Unmatched faculty (common names, no OpenAlex presence, etc.) are excluded from the sum, not counted as zero. Top contributors: Matthew Robinson (5207 citations, 105 works); Markus Schuckert (4324 citations, 129 works); Zvi Schwartz (3455 citations, 104 works); Srikanth Beldona (2470 citations, 68 works); Sheryl F. Kline (1592 citations, 50 works).
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    confidence: low
+    notes: No Web of Science profile data captured yet for this program's faculty.
   researchFundingUSD:
     unit: USD/year
     confidence: low

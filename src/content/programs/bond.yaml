@@ -120,6 +120,36 @@ academicResearch:
       Perry Hobson: 2 candidate profiles for this known tourism academic, neither listing Bond
       University — excluded. Bond's full staff directory is behind a login-gated intranet, so
       this partial 4-name list isn't confirmed to be the program's complete faculty roster.
+  facultyCitationPercentile: # wos-aggregate-metrics:generated
+    value: 60
+    unit: "average field/year-normalized citation percentile (0-100), Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-14"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Average citation percentile across 3 of 3 WoS-matched named faculty with a computable
+      percentile: Carmen Cox (58), Robert Nash (78), Mike Raybould (43). This covers only faculty with
+      a Web of Science profile captured in this project's research cache, not the program's full
+      faculty roster — see data/research/wos-profiles.yaml.
+  facultyRealWorldImpact: # wos-aggregate-metrics:generated
+    value: 3
+    unit: "distinct patents + policy documents citing named faculty's work, Web of Science Core Collection"
+    source:
+      label: "Web of Science Core Collection Researcher Profiles"
+      url: https://www.webofscience.com
+      publisher: Clarivate
+      asOfDate: "2026-12-14"
+    lastVerified: "2026-12-21"
+    confidence: low
+    notes: >-
+      Sum of distinct citing patents + citing policy documents across 3 of 3 WoS-matched named
+      faculty: Carmen Cox (0 patent, 3 policy). 2 more checked faculty show zero in both counts. This
+      covers only faculty with a Web of Science profile captured in this project's research cache, not
+      the program's full faculty roster — see data/research/wos-profiles.yaml.
   researchFundingUSD:
     unit: USD/year
     confidence: low
