@@ -104,14 +104,14 @@ admissions:
 
 academicResearch:
   facultyPubCitationIndex:
-    value: 3896
-    unit: "total career citations, current named faculty (OpenAlex, plus Web of Science)"
+    value: 3715
+    unit: "total career citations, current named faculty (OpenAlex)"
     source:
-      label: "OpenAlex Authors API — search for current named Department of Hotel Management faculty; Web of Science Core Collection Researcher Profile for Wen-Chin Hsieh"
+      label: "OpenAlex Authors API — search for current named Department of Hotel Management faculty"
       url: "https://api.openalex.org/authors?search=Jen-Te%20Yang"
-      publisher: "OpenAlex; Clarivate Web of Science"
+      publisher: "OpenAlex"
       asOfDate: "2026-12-11"
-    lastVerified: "2026-12-11"
+    lastVerified: "2026-12-14"
     confidence: low
     notes: >-
       Severely partial coverage — only 2 of the department's 14 current named faculty (per the
@@ -125,12 +125,19 @@ academicResearch:
       with a 學歷 field), and none of those 3 (queried: Wen-Chin Hsieh, Chi-Yang Huang) returned an
       OpenAlex profile affiliated with NKUHT on OpenAlex — recorded as no-match there rather than
       guessing among the unrelated same-name results returned. Re-checked on Web of Science: Wen-Chin
-      Hsieh resolved cleanly (h-index 6, 181 citations, 12 publications, organization list explicitly
-      includes NKUHT) and was added despite his subject categories being food-science/toxicology/
-      biochemistry rather than hospitality management — a plausible culinary/food-science specialty
-      within a hospitality school, not treated as a wrong-person signal. Chi-Yang Huang remained
-      no-match on Web of Science too. 3715 + 181 = 3896. Per instruction, no name was queried more
-      than once per source, and
+      Hsieh initially appeared to resolve cleanly (h-index 6, 181 citations, 12 publications,
+      organization list explicitly includes NKUHT) and was added 2026-12-11 despite his subject
+      categories being food-science/toxicology/biochemistry rather than hospitality management, on
+      the judgment that this was a plausible culinary/food-science specialty within a hospitality
+      school rather than a wrong-person signal. REVERTED 2026-12-14: a field-completeness backfill
+      pass on this same WoS profile found it actually mixes in at least two unrelated people's work
+      — a materials-science nanowire paper and a veterinary-immunology paper — alongside the one
+      genuine NKUHT hospitality paper, and his listed active-publication-year range (1982-2026, 44
+      years) is implausible for one person. Reclassified in data/research/wos-profiles.yaml from
+      confident to merged_profile_risk; the "no unrelated-field mixing" premise this +181 addition
+      was made on is disproven, so the addition is removed and the value reverts to the clean
+      OpenAlex-only figure. Chi-Yang Huang remained no-match on Web of Science too. Per instruction,
+      no name was queried more than once per source, and
       no ambiguous/merged-identity profile was used. Follow-up (2026-12-10): tried the
       affiliation-based roster-discovery method that worked for this dataset's BUas entry — Web of
       Science Core Collection's Researcher Profiles, Organization search for "National Kaohsiung
